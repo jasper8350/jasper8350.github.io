@@ -1,0 +1,1808 @@
+# 어른 한자 모드 — 교육부 한문교육용 기초한자 1800자. 탭 구분 7열. 교육부 목록 순서다.
+# tools/build_hanja_adult_assets.py 가 만든다. 손으로 고치지 말고 원본을 고친다.
+# 출처: KANJIDIC2(EDRDG, CC BY-SA 4.0) · kyujipy(MIT) · Unihan(Unicode License).
+# 이 파일은 CC BY-SA 4.0 이다 — THIRD_PARTY_DATA.md. 훈음·부수·획수·급수는 hanja.tsv 에 있다.
+# char	band	jaChar	on	kun	english	word
+#   band     1 중학교용 900자 · 2 고등학교용 900자
+#   jaChar   일본 신자체가 다르면 그 글자(學→学). 같으면 빈칸
+#   on       음독(가타카나) · kun 훈독(히라가나, 送り仮名는 괄호)
+#   word     카드에 보여 줄 대표 낱말(adult_words.tsv 의 hanja). 없으면 빈칸
+佳	1		カ		excellent; beautiful; good; pleasing	佳作
+假	1	仮	カ·ケ	かり	sham; temporary; interim; assumed (name)	假定
+價	1	価	カ·ケ	あたい	value; price	價格
+加	1		カ	くわ(える)·くわ(わる)	add; addition; increase; join	追加
+可	1		カ·コク	べ(き)·べ(し)	can; passable; approval	不可
+家	1		カ·ケ	いえ·や·うち	house; home; family; professional	家族
+歌	1		カ	うた·うた(う)	song; sing	歌謠
+街	1		ガイ·カイ	まち	boulevard; street; town	商街
+各	1		カク	おのおの	each; every; either	各各
+脚	1		キャク·キャ·カク	あし	skids; leg; undercarriage; lower part	脚色
+角	1		カク	かど·つの	angle; corner; square; horn	視角
+干	1		カン	ほ(す)·ひ(る)	dry; parch; ebb; recede	若干
+看	1		カン	み(る)	watch over; see	看護
+間	1		カン·ケン	あいだ·ま·あい	interval; space	時間
+渴	1	渇	カツ	かわ(く)	thirst; dry up; parch	渴症
+感	1		カン		emotion; feeling; sensation	感謝
+敢	1		カン	あ(えて)·あ(えない)·あ(えず)	daring; brave; bold; sad	勇敢
+減	1		ゲン	へ(る)·へ(らす)	dwindle; decrease; reduce; decline	減少
+甘	1		カン	あま(い)·あま(える)·あま(やかす)·うま(い)	sweet; coax; pamper; be content	甘受
+甲	1		コウ·カン	きのえ	armor; high (voice); A grade; first class	掌甲
+強	1		キョウ·ゴウ	つよ(い)·つよ(まる)·つよ(める)·し(いる)·こわ(い)	strong	強盜
+江	1		コウ	え	creek; inlet; bay	江邊
+講	1		コウ		lecture; club; association	講義
+降	1		コウ·ゴ	お(りる)·お(ろす)·ふ(る)·ふ(り)·くだ(る)	descend; precipitate; fall; surrender	下降
+個	1		コ·カ		individual; counter for articles	個月
+改	1		カイ	あらた(める)·あらた(まる)	reformation; change; modify; mend	改革
+皆	1		カイ	みな·みんな	all; everything	皆勤
+開	1		カイ	ひら(く)·ひら(き)·ひら(ける)·あ(く)·あ(ける)	open; unfold; unseal	開發
+客	1		キャク·カク		guest; visitor; customer; client	顧客
+更	1		コウ	さら·さら(に)·ふ(ける)·ふ(かす)	grow late; night watch; sit up late; of course	變更
+去	1		キョ·コ	さ(る)	gone; past; quit; leave	過去
+居	1		キョ·コ	い(る)·お(る)	reside; to be; exist; live with	居室
+巨	1		キョ		gigantic; big; large; great	巨大
+擧	1	挙	キョ	あ(げる)·あ(がる)·こぞ(る)	raise; plan; project; behavior	選擧
+車	1		シャ	くるま	car	列車
+乾	1		カン·ケン	かわ(く)·かわ(かす)·ほ(す)·ひ(る)·いぬい	drought; dry; desiccate; drink up	乾燥
+建	1		ケン·コン	た(てる)·た(て)·た(つ)	build	建物
+堅	1		ケン	かた(い)	strict; hard; solid; tough	堅固
+犬	1		ケン	いぬ	dog	愛犬
+見	1		ケン	み(る)·み(える)·み(せる)	see; hopes; chances; idea	發見
+決	1		ケツ	き(める)·き(まる)·さ(く)	decide; fix; agree upon; appoint	決定
+潔	1		ケツ	いさぎよ(い)	undefiled; pure; clean; righteous	淸潔
+結	1		ケツ·ケチ	むす(ぶ)·ゆ(う)·ゆ(わえる)	tie; bind; contract; join	結婚
+京	1		キョウ·ケイ·キン	みやこ	capital; 10**16	上京
+庚	1		コウ	かのえ	7th; 7th calendar sign	庚戌
+慶	1		ケイ	よろこ(び)	jubilation; congratulate; rejoice; be happy	慶賀
+敬	1		ケイ·キョウ	うやま(う)	awe; respect; honor; revere	尊敬
+景	1		ケイ		scenery; view	風景
+競	1		キョウ·ケイ	きそ(う)·せ(る)·くら(べる)	emulate; compete with; bid; sell at auction	競技
+經	1	経	ケイ·キョウ·キン	へ(る)·た(つ)·たていと·はか(る)·のり	sutra; longitude; pass thru; expire	經驗
+耕	1		コウ	たがや(す)	till; plow; cultivate	耕作
+輕	1	軽	ケイ·キョウ·キン	かる(い)·かろ(やか)·かろ(んじる)	lightly; trifling; unimportant	輕油
+驚	1		キョウ	おどろ(く)·おどろ(かす)	wonder; be surprised; frightened; amazed	驚氣
+季	1		キ		seasons	季節
+溪	1	渓	ケイ	たに·たにがわ	mountain stream; valley	溪谷
+界	1		カイ		world; boundary	世界
+癸	1		キ	みずのと	10th calendar sign	癸酉
+計	1		ケイ	はか(る)·はか(らう)	plot; plan; scheme; measure	計畫
+鷄	1	鶏	ケイ	にわとり·とり	chicken	鷄卵
+古	1		コ	ふる(い)	old	古典
+告	1		コク	つ(げる)	revelation; tell; inform; announce	廣告
+固	1		コ	かた(める)·かた(まる)·かた(まり)·かた(い)	harden; set; clot; curdle	固執
+故	1		コ	ゆえ·ふる(い)·もと	happenstance; especially; intentionally; reason	事故
+考	1		コウ	かんが(える)·かんが(え)	consider; think over	考慮
+苦	1		ク	くる(しい)·くる(しむ)·くる(しめる)·にが(い)·にが(る)	suffering; trial; worry; hardship	苦生
+高	1		コウ	たか(い)·たか·たか(まる)·たか(める)	tall; high; expensive	最高
+曲	1		キョク	ま(がる)·ま(げる)·くま	bend; music; melody; composition	作曲
+穀	1		コク		cereals; grain	穀類
+谷	1		コク	たに·きわ(まる)	valley	幽谷
+困	1		コン	こま(る)	quandary; become distressed; annoyed	疲困
+坤	1		コン	つち·ひつじさる	divination sign; land; earth	乾坤
+骨	1		コツ	ほね	skeleton; bone; remains; frame	骨盤
+公	1		コウ·ク	おおやけ	public; prince; official; governmental	公園
+共	1		キョウ	とも·とも(に)	together; both; neither; all	公共
+功	1		コウ·ク	いさお	achievement; merits; success; honor	成功
+工	1		コウ·ク·グ		craft; construction; katakana e radical (no. 48)	工夫
+空	1		クウ	そら·あ(く)·あ(き)·あ(ける)·から	empty; sky; void; vacant	航空
+果	1		カ	は(たす)·はた(す)·は(てる)·は(て)	fruit; reward; carry out; achieve	沙果
+科	1		カ		department; course; section	內科
+課	1		カ		chapter; lesson; section; department	課長
+過	1		カ	す(ぎる)·す(ごす)·あやま(ち)·あやま(つ)·よぎ(る)	overdo; exceed; go beyond; error	通過
+官	1		カン		bureaucrat; the government; organ	長官
+觀	1	観	カン	み(る)·しめ(す)	outlook; look; appearance; condition	觀光
+關	1	関	カン	せき·かか(わる)·からくり·かんぬき	connection; barrier; gateway; involve	關係
+光	1		コウ	ひか(る)·ひかり	ray; light	光景
+廣	1	広	コウ	ひろ(い)·ひろ(まる)·ひろ(める)·ひろ(がる)·ひろ(げる)	wide; broad; spacious	廣範
+交	1		コウ	まじ(わる)·まじ(える)·ま(じる)·まじ(る)·ま(ざる)	mingle; mixing; association; coming & going	交通
+敎	1	教	キョウ	おし(える)·おそ(わる)	teach; faith; doctrine	敎育
+校	1		コウ·キョウ		exam; school; printing; proof	學校
+橋	1		キョウ	はし	bridge	陸橋
+久	1		キュウ·ク	ひさ(しい)	long time; old story	永久
+九	1		キュウ·ク	ここの·ここの(つ)	nine	九十
+口	1		コウ·ク	くち	mouth	出口
+句	1		ク		phrase; clause; sentence; passage	句節
+救	1		キュウ	すく(う)	salvation; save; help; rescue	救助
+求	1		キュウ·グ	もと(める)	request; want; wish for; require	要求
+究	1		キュウ·ク	きわ(める)	research; study	硏究
+舊	1	旧	キュウ	ふる(い)·もと	old times; old things; old friend; former	親舊
+國	1	国	コク	くに	country	國際
+君	1		クン	きみ	mister; you; ruler; male name suffix	君子
+軍	1		グン	いくさ	army; force; troops; war	軍人
+郡	1		グン	こおり	county; district	郡守
+弓	1		キュウ	ゆみ	bow; bow (archery, violin)	洋弓
+勸	1	勧	カン·ケン	すす(める)	persuade; recommend; advise; encourage	勸誘
+卷	1	巻	カン·ケン	ま(く)·まき·ま(き)	scroll; volume; book; part	卷數
+權	1	権	ケン·ゴン	おもり·かり·はか(る)	authority; power; rights	權威
+歸	1	帰	キ	かえ(る)·かえ(す)·おく(る)·とつ(ぐ)	homecoming; arrive at; lead to; result in	歸省
+貴	1		キ	たっと(い)·とうと(い)·たっと(ぶ)·とうと(ぶ)	precious; value; prize; esteem	貴下
+均	1		キン	なら(す)	level; average	平均
+極	1		キョク·ゴク	きわ(める)·きわ(まる)·きわ(まり)·きわ(み)·き(める)	extreme; pole; extremely; very	積極
+勤	1		キン·ゴン	つと(める)·つと(まる)·いそ(しむ)	diligence; become employed; serve	退勤
+根	1		コン	ね	root; radical; head (pimple)	根據
+近	1		キン·コン	ちか(い)	near; early; akin; tantamount	最近
+今	1		コン·キン	いま	now	只今
+禁	1		キン		prohibition; ban; forbid	禁止
+金	1		キン·コン·ゴン	かね	gold	料金
+及	1		キュウ	およ(ぶ)·およ(び)·および·およ(ぼす)	reach out; exert; exercise; cause	普及
+急	1		キュウ	いそ(ぐ)·いそ(ぎ)·せ(く)	hurry; emergency; sudden; steep	緊急
+給	1		キュウ	たま(う)·たも(う)	salary; wage; gift; allow	月給
+其	1		キ·ギ·ゴ	それ·その	that	其他
+基	1		キ	もと·もとい	fundamentals; radical (chem); counter for machines; foundation	基本
+己	1		コ·キ	おのれ·つちのと·な	self	自己
+幾	1		キ	いく(つ)·いく(ら)	how many; how much; how far; how long	幾微
+技	1		ギ	わざ	skill; art; craft; ability	技士
+旣	1	既	キ	すで(に)	previously; already; long ago	旣存
+期	1		キ·ゴ		period; time; date; term	期間
+氣	1	気	キ·ケ	いき·き	spirit; mind; air; atmosphere	電氣
+記	1		キ	しる(す)	scribe; account; narrative	記者
+起	1		キ	お(きる)·お(こる)·お(こす)·おこ(す)·た(つ)	rouse; wake up; get up	起源
+吉	1		キチ·キツ	よし	good luck; joy; congratulations	吉夢
+暖	1		ダン·ノン	あたた(か)·あたた(かい)·あたた(まる)·あたた(める)	warmth	暖房
+難	1		ナン	かた(い)·むずか(しい)·むづか(しい)·むつか(しい)	difficult; impossible; trouble; accident	非難
+南	1		ナン·ナ	みなみ	south	南山
+男	1		ダン·ナン	おとこ·お	male	男性
+乃	1		ナイ·ダイ·ノ·アイ	の·すなわ(ち)·なんじ	from; possessive particle; whereupon; accordingly	乃至
+內	1	内	ナイ·ダイ	うち	inside; within; between; among	案內
+女	1		ジョ·ニョ·ニョウ	おんな·め	woman; female	女性
+年	1		ネン	とし	year; counter for years	學年
+念	1		ネン		wish; sense; idea; thought	紀念
+怒	1		ド·ヌ	いか(る)·おこ(る)	angry; be offended	憤怒
+農	1		ノウ		agriculture; farmers	農業
+能	1		ノウ	よ(く)·あた(う)	ability; talent; skill; capacity	能力
+多	1		タ	おお(い)·まさ(に)·まさ(る)	many; frequent; much	多樣
+丹	1		タン	に	rust-colored; red; red lead; pills	丹粧
+但	1		タン	ただ(し)	however; but	但只
+單	1	単	タン	ひとえ	simple; one; single; merely	單純
+短	1		タン	みじか(い)	short; brevity; fault; defect	短期
+端	1		タン	はし·は·はた·はな	edge; origin; end; point	一端
+達	1		タツ·ダ	たち	accomplished; reach; arrive; attain	配達
+談	1		ダン		discuss; talk	弄談
+答	1		トウ	こた(える)·こた(え)	solution; answer	對答
+堂	1		ドウ		public chamber; hall	食堂
+當	1	当	トウ	あ(たる)·あ(たり)·あ(てる)·あ(て)·まさ(に)	hit; right; appropriate; himself	適當
+代	1		ダイ·タイ	か(わる)·かわ(る)·かわ(り)·か(わり)·か(える)	substitute; change; convert; replace	時代
+大	1		ダイ·タイ	おお(きい)	large; big	大學
+對	1	対	タイ·ツイ	あいて·こた(える)·そろ(い)·つれあ(い)·なら(ぶ)	vis-a-vis; opposite; even; equal	對話
+待	1		タイ	ま(つ)	wait; depend on	招待
+德	1	徳	トク		benevolence; virtue; goodness; commanding respect	德分
+刀	1		トウ	かたな·そり	sword; saber; knife	面刀
+到	1		トウ	いた(る)	arrival; proceed; reach; attain	到着
+圖	1	図	ズ·ト	え·はか(る)	map; drawing; plan; extraordinary	圖示
+島	1		トウ	しま	island	孤島
+度	1		ド·ト·タク	たび	degrees; occurrence; time; counter for occurrences	速度
+徒	1		ト	いたずら·あだ	on foot; junior; emptiness; vanity	敎徒
+道	1		ドウ·トウ	みち·いう	road-way; street; district; journey	道路
+都	1		ト·ツ	みやこ	metropolis; capital; all; everything	都市
+獨	1	独	ドク·トク	ひと(り)	single; alone; spontaneously; Germany	獨立
+讀	1	読	ドク·トク·トウ	よ(む)	read	讀書
+冬	1		トウ	ふゆ	winter	冬服
+動	1		ドウ	うご(く)·うご(かす)	move; motion; change; confusion	運動
+同	1		ドウ	おな(じ)	same; agree; equal	同時
+東	1		トウ	ひがし	east	東門
+洞	1		ドウ	ほら	den; cave; excavation	洞民
+童	1		ドウ	わらべ	juvenile; child	童話
+斗	1		ト·トウ		Big Dipper; ten sho (vol); sake dipper; dots and cross radical (no. 68)	泰斗
+豆	1		トウ·ズ	まめ	beans; pea; midget	豆腐
+頭	1		トウ·ズ·ト	あたま·かしら·かぶり	head; counter for large animals	頭痛
+得	1		トク	え(る)·う(る)	gain; get; find; earn	所得
+燈	1	灯	トウ	ひ·ともしび·とも(す)·あかり	lamp; a light; light; counter for lights	燃燈
+登	1		トウ·ト·ドウ·ショウ	のぼ(る)·あ(がる)	ascend; climb up	登山
+等	1		トウ	ひと(しい)·など	etc.; and so forth; class (first); quality	高等
+樂	1	楽	ガク·ラク·ゴウ	たの(しい)·たの(しむ)·この(む)	music; comfort; ease	音樂
+落	1		ラク	お(ちる)·お(ち)·お(とす)	fall; drop; come down; village	落葉
+卵	1		ラン	たまご	egg; ovum; spawn; roe	明卵
+浪	1		ロウ		wandering; waves; billows; reckless	浪費
+郞	1	郎	ロウ·リョウ	おとこ	son; counter for sons	新郞
+來	1	来	ライ·タイ	く(る)·きた(る)·きた(す)·き(たす)·き(たる)	come; due; next; cause	未來
+冷	1		レイ	つめ(たい)·ひ(える)·ひ(や)·ひ(ややか)·ひ(やす)	cool; cold (beer, person); chill	冷凍
+兩	1	両	リョウ	てる·ふたつ	both; old Japanese coin; counter for carriages (e.g., in a train); two	兩國
+涼	1		リョウ	すず(しい)·すず(む)·すず(やか)·うす(い)·ひや(す)	refreshing; nice and cool	淸涼
+良	1		リョウ	よ(い)·い(い)	good; pleasing; skilled	良心
+量	1		リョウ	はか(る)	quantity; measure; weight; amount	數量
+旅	1		リョ	たび	trip; travel	旅行
+力	1		リョク·リキ·リイ	ちから	power; strength; strong; strain	努力
+歷	1	歴	レキ·レッキ		curriculum; continuation; passage of time	歷史
+練	1		レン	ね(る)·ね(り)	practice; gloss; train; drill	練習
+連	1		レン	つら(なる)·つら(ねる)·つ(れる)	take along; lead; join; connect	連絡
+列	1		レツ·レ		file; row; rank; tier	陳列
+烈	1		レツ	はげ(しい)	ardent; violent; vehement; furious	劇烈
+令	1		レイ		orders; laws; command; decree	命令
+領	1		リョウ	えり	jurisdiction; dominion; territory; fief	領域
+例	1		レイ	たと(える)	example; custom; usage; precedent	次例
+禮	1	礼	レイ·ライ		salute; bow; ceremony; thanks	失禮
+勞	1	労	ロウ	ろう(する)·いたわ(る)·いた(ずき)·ねぎら·つか(れる)	labor; thank for; reward for; toil	勞動
+老	1		ロウ	お(いる)·ふ(ける)	old man; old age; grow old	老人
+路	1		ロ·ル	みち	path; route; road; distance	街路
+露	1		ロ·ロウ	つゆ	dew; tears; expose; Russia	露宿
+綠	1	緑	リョク·ロク	みどり	green	綠色
+論	1		ロン	あげつら(う)	argument; discourse	勿論
+料	1		リョウ		fee; materials	料理
+柳	1		リュウ	やなぎ	willow	花柳界
+流	1		リュウ·ル	なが(れる)·なが(れ)·なが(す)	current; a sink; flow; forfeit	流行
+留	1		リュウ·ル	と(める)·と(まる)·とど(める)·とど(まる)·るうぶる	detain; fasten; halt; stop	留學
+六	1		ロク·リク	む·む(つ)·むっ(つ)·むい	six	六十
+陸	1		リク·ロク	おか	land; six	陸地
+倫	1		リン		ethics; companion	倫理
+律	1		リツ·リチ·レツ		rhythm; law; regulation; gauge	法律
+利	1		リ	き(く)	profit; advantage; benefit	利用
+李	1		リ	すもも	plum	李朝
+理	1		リ	ことわり	logic; arrangement; reason; justice	理解
+里	1		リ	さと	ri; village; parent's home; league	海里
+林	1		リン	はやし	grove; forest	造林
+立	1		リツ·リュウ·リットル	た(つ)·た(てる)	stand up; rise; set up; erect	立場
+馬	1		バ·メ·マ·ボ	うま·ま	horse	馬賊
+莫	1		バク·ボ·マク·モ	くれ·なか(れ)·なし	must not; do not; be not	莫強
+晚	1	晩	バン		nightfall; night	晚年
+滿	1	満	マン·バン	み(ちる)·み(つ)·み(たす)	full; fullness; enough; satisfy	滿足
+萬	1	万	マン·バン	よろず	ten thousand; 10,000	千萬
+末	1		マツ·バツ	すえ·うら·うれ	end; close; tip; powder	年末
+亡	1		ボウ·モウ	な(い)·ほろ(びる)·ほろ(ぶ)·ほろ(ぼす)	deceased; the late; dying; perish	逃亡
+忙	1		ボウ·モウ	いそが(しい)·せわ(しい)·おそ(れる)·うれえるさま	busy; occupied; restless	忙中閑
+忘	1		ボウ	わす(れる)	forget	忘却
+望	1		ボウ·モウ	のぞ(む)·もち	ambition; full moon; hope; desire	希望
+妹	1		マイ	いもうと	younger sister	姊妹
+每	1	毎	マイ	ごと	every	每日
+買	1		バイ	か(う)	buy	豫買
+賣	1	売	バイ	う(る)·う(れる)	sell	販賣
+麥	1	麦	バク	むぎ	barley; wheat	麥酒
+免	1		メン	まぬか(れる)·まぬが(れる)	excuse; dismissal	免許
+勉	1		ベン	つと(める)	exertion; endeavour; encourage; strive	勤勉
+眠	1		ミン	ねむ(る)·ねむ(い)	sleep; die; sleepy	睡眠
+面	1		メン·ベン	おも·おもて·つら	mask; face; features; surface	面積
+名	1		メイ·ミョウ	な	name; noted; distinguished; reputation	有名
+命	1		メイ·ミョウ	いのち	fate; command; decree; destiny	生命
+明	1		メイ·ミョウ·ミン	あ(かり)·あか(るい)·あか(るむ)·あか(らむ)·あき(らか)	bright; light	說明
+鳴	1		メイ	な(く)·な(る)·な(らす)	chirp; cry; bark; sound	悲鳴
+暮	1		ボ	く(れる)·く(らす)	evening; twilight; season's end; livelihood	朝三暮四
+母	1		ボ	はは·も	mother	姑母
+毛	1		モウ	け	fur; hair; feather; down	陰毛
+木	1		ボク·モク	き	tree; wood	古木
+目	1		モク·ボク	め	eye; class; look; insight	目的
+卯	1		ボウ·モウ	う	sign of the hare or rabbit; fourth sign of Chinese zodiac; 5-7AM; east	己卯
+妙	1		ミョウ·ビョウ	たえ	exquisite; strange; queer; mystery	奇妙
+務	1		ム	つと(める)	task; duties	事務
+戊	1		ボ·ボウ	つちのえ	5th calendar sign	戊午
+武	1		ブ·ム	たけ·たけ(し)	warrior; military; chivalry; arms	武器
+無	1		ム·ブ	な(い)	nothingness; none; ain't; nothing	無料
+舞	1		ブ	ま(う)·まい	dance; flit; circle; wheel	舞臺
+茂	1		モ	しげ(る)	overgrown; grow thick; be luxuriant	茂盛
+墨	1		ボク	すみ	black ink; India ink; ink stick; Mexico	水墨
+問	1		モン	と(う)·と(い)·とん	question; ask; problem	問題
+文	1		ブン·モン	ふみ·あや	sentence; literature; style; art	文化
+聞	1		ブン·モン	き(く)·き(こえる)	hear; ask; listen	新聞
+門	1		モン	かど·と	gate; counter for cannons	正門
+勿	1		モチ·ブツ·ボツ	なか(れ)·なし	not; must not; do not; be not	勿論
+物	1		ブツ·モツ	もの	thing; object; matter	動物
+味	1		ミ	あじ·あじ(わう)	flavor; taste	意味
+尾	1		ビ	お	tail; end; counter for fish; lower slope of mountain	語尾
+未	1		ミ·ビ	いま(だ)·ま(だ)·ひつじ	un-; not yet; hitherto; still	未安
+米	1		ベイ·マイ·メエトル	こめ·よね	rice; USA; metre	玄米
+美	1		ビ·ミ	うつく(しい)	beauty; beautiful	美術
+民	1		ミン	たみ	people; nation; subjects	市民
+密	1		ミツ	ひそ(か)	secrecy; density (pop); minuteness; carefulness	祕密
+朴	1		ボク	ほう·ほお·えのき	crude; simple; plain; docile	素朴
+半	1		ハン	なか(ば)	half; middle; odd number; semi-	半指
+反	1		ハン·ホン·タン·ホ	そ(る)·そ(らす)·かえ(す)·かえ(る)	anti-	反對
+飯	1		ハン	めし	meal; boiled rice	飯器
+發	1	発	ハツ·ホツ	た(つ)·あば(く)·おこ(る)·つか(わす)·はな(つ)	departure; discharge; publish; emit	出發
+房	1		ボウ	ふさ	tassel; tuft; fringe; bunch	冊房
+放	1		ホウ	はな(す)·はな(つ)·はな(れる)·こ(く)·ほう(る)	set free; release; fire; shoot	放學
+方	1		ホウ	かた	direction; person; alternative	地方
+訪	1		ホウ	おとず(れる)·たず(ねる)·と(う)	call on; visit; look up; offer sympathy	訪問
+防	1		ボウ	ふせ(ぐ)	ward off; defend; protect; resist	豫防
+拜	1	拝	ハイ	おが(む)·おろが(む)	worship; adore; pray to	歲拜
+杯	1		ハイ	さかずき	counter for cupfuls; wine glass; glass; toast	乾杯
+白	1		ハク·ビャク	しろ·しろ(い)	white	告白
+百	1		ヒャク·ビャク	もも	hundred	百萬
+番	1		バン	つが(い)	turn; number in a series	番號
+伐	1		バツ·ハツ·カ·ボチ	き(る)·そむ(く)·う(つ)	fell; strike; attack; punish	伐木
+凡	1		ボン·ハン	およ(そ)·おうよ(そ)·すべ(て)	commonplace; ordinary; mediocre	平凡
+法	1		ホウ·ハッ·ホッ·フラン	のり	method; law; rule; principle	方法
+變	1	変	ヘン	か(わる)·か(わり)·か(える)	unusual; change; strange	變化
+別	1		ベツ	わか(れる)·わ(ける)	separate; branch off; diverge; fork	差別
+丙	1		ヘイ	ひのえ	third class; 3rd; 3rd calendar sign	丙子
+兵	1		ヘイ·ヒョウ	つわもの	soldier; private; troops; army	士兵
+病	1		ビョウ·ヘイ	や(む)·やまい	ill; sick	病院
+保	1		ホ·ホウ	たも(つ)	protect; guarantee; keep; preserve	保護
+報	1		ホウ	むく(いる)	report; news; reward; retribution	情報
+步	1	歩	ホ·ブ·フ	ある(く)·あゆ(む)	walk; counter for steps	步道
+伏	1		フク	ふ(せる)·ふ(す)	prostrated; bend down; bow; cover	潛伏
+復	1		フク	また	restore; return to; revert; resume	復習
+服	1		フク		clothing; admit; obey; discharge	韓服
+福	1		フク		blessing; fortune; luck; wealth	幸福
+本	1		ホン	もと	book; present; main; origin	資本
+奉	1		ホウ·ブ	たてまつ(る)·まつ(る)·ほう(ずる)	observance; offer; present; dedicate	奉仕
+逢	1		ホウ	あ(う)·むか(える)	meeting; tryst; date; rendezvous	逢着
+否	1		ヒ	いな·いや	negate; no; noes; refuse	否定
+夫	1		フ·フウ·ブ	おっと·それ	husband; man	夫人
+婦	1		フ	よめ	lady; woman; wife; bride	夫婦
+富	1		フ·フウ	と(む)·とみ	wealth; enrich; abundant	富者
+扶	1		フ	たす(ける)	aid; help; assist	扶助
+浮	1		フ	う(く)·う(かれる)·う(かぶ)·う(かべる)	floating; float; rise to surface	浮氣
+父	1		フ	ちち	father	父情
+部	1		ブ	べ	section; bureau; dept; class	部分
+北	1		ホク	きた	north	東北
+分	1		ブン·フン·ブ	わ(ける)·わ(け)·わ(かれる)·わ(かる)·わ(かつ)	part; minute of time; segment; share	充分
+不	1		フ·ブ		negative; non-; bad; ugly	不安
+佛	1	仏	ブツ·フツ	ほとけ	Buddha; the dead; France	佛敎
+朋	1		ホウ	とも	companion; friend	朋友
+備	1		ビ	そな(える)·そな(わる)·つぶさ(に)	equip; provision; preparation	準備
+比	1		ヒ	くら(べる)	compare; race; ratio; Philippines	比較
+悲	1		ヒ	かな(しい)·かな(しむ)	grieve; sad; deplore; regret	悲劇
+非	1		ヒ	あら(ず)	un-; mistake; negative; injustice	非常
+飛	1		ヒ	と(ぶ)·と(ばす)	fly; skip (pages); scatter	飛行
+鼻	1		ビ	はな	nose; snout	鼻炎
+貧	1		ヒン·ビン	まず(しい)	poverty; poor	極貧
+氷	1		ヒョウ	こおり·ひ·こお(る)	icicle; ice; hail; freeze	氷板
+事	1		ジ·ズ	こと·つか(う)·つか(える)	matter; thing; fact; business	人事
+仕	1		シ·ジ	つか(える)	attend; doing; official; serve	給仕
+使	1		シ	つか(う)·つか(い)	use; send on a mission; order; messenger	使用
+史	1		シ		history; chronicle	史上
+四	1		シ	よ·よ(つ)·よっ(つ)·よん	four	四十
+士	1		シ	さむらい	gentleman; scholar; samurai; samurai radical (no. 33)	騎士
+寺	1		ジ	てら	Buddhist temple	寺院
+巳	1		シ	み	sign of the snake or serpent; 9-11AM; sixth sign of Chinese zodiac	乙巳
+射	1		シャ	い(る)·さ(す)·う(つ)	shoot; shine into; onto; archery	注射
+師	1		シ	いくさ	expert; teacher; master; model	醫師
+思	1		シ	おも(う)·おもえら(く)·おぼ(す)	think	意思
+死	1		シ	し(ぬ)	death; die	死亡
+私	1		シ	わたくし·わたし	private; I; me	私的
+絲	1	糸	シ	いと	thread	鐵絲
+舍	1	舎	シャ·セキ	やど(る)	cottage; inn; hut; house	校舍
+謝	1		シャ	あやま(る)	apologize; thank; refuse	謝過
+山	1		サン·セン	やま	mountain	下山
+散	1		サン	ち(る)·ち(らす)·ち(らかす)·ち(らかる)·ち(らばる)	scatter; disperse; spend; squander	散策
+産	1		サン	う(む)·う(まれる)·む(す)	products; bear; give birth; yield	生産
+算	1		サン	そろ	calculate; divining; number; abacus	計算
+殺	1		サツ·サイ·セツ	ころ(す)·そ(ぐ)·あや(める)	kill; murder; butcher; slice off	殺人
+三	1		サン·ゾウ	み·み(つ)·みっ(つ)	three	三寸
+上	1		ジョウ·ショウ·シャン	うえ·かみ·あ(げる)·あ(がる)·あ(がり)	above; up	世上
+傷	1		ショウ	きず·いた(む)·いた(める)	wound; hurt; injure; impair	傷處
+商	1		ショウ	あきな(う)	make a deal; selling; dealing in; merchant	商品
+喪	1		ソウ	も	miss; mourning	喪主
+尙	1	尚	ショウ	なお	esteem; furthermore; still; yet	崇尙
+常	1		ジョウ	つね	usual; ordinary; normal; common	異常
+想	1		ソウ·ソ	おも(う)	idea; thought; conception; think	感想
+相	1		ソウ·ショウ	あい	inter-; mutual; together; each other	相對
+賞	1		ショウ	ほ(める)	prize; reward; praise	賞品
+霜	1		ソウ	しも	frost	風霜
+色	1		ショク·シキ	いろ	color	染色
+生	1		セイ·ショウ	い(きる)·い(かす)·い(ける)·う(まれる)·うま(れる)	life; genuine; birth	生活
+序	1		ジョ	つい(で)·ついで	preface; beginning; order; precedence	順序
+暑	1		ショ	あつ(い)	sultry; hot; summer heat	避暑
+書	1		ショ	か(く)	write	書類
+西	1		セイ·サイ·ス	にし	west; Spain	西洋
+夕	1		セキ	ゆう	evening	夕食
+席	1		セキ	むしろ	seat; mat; occasion; place	缺席
+惜	1		セキ	お(しい)·お(しむ)	pity; be sparing of; frugal; stingy	哀惜
+昔	1		セキ·シャク	むかし	once upon a time; antiquity; old times	今昔
+石	1		セキ·シャク·コク	いし	stone	寶石
+仙	1		セン·セント		hermit; wizard; cent	仙女
+先	1		セン	さき·ま(ず)	before; ahead; previous; future	優先
+善	1		ゼン	よ(い)·い(い)·よ(く)·よし(とする)	virtuous; good; goodness	改善
+線	1		セン	すじ	line; track	號線
+船	1		セン	ふね	ship; boat	風船
+選	1		セン	えら(ぶ)·え(る)·よ(る)	elect; select; choose; prefer	選手
+鮮	1		セン	あざ(やか)	fresh; vivid; clear; brilliant	新鮮
+舌	1		ゼツ	した	tongue; reed; clapper	舌禍
+設	1		セツ	もう(ける)	establishment; provision; prepare	施設
+說	1	説	セツ·ゼイ	と(く)	opinion; theory; explanation; rumor	小說
+雪	1		セツ	ゆき	snow	暴雪
+城	1		ジョウ·セイ	しろ	castle	城郭
+姓	1		セイ·ショウ		surname	姓名
+性	1		セイ·ショウ	さが	sex; gender; nature	性格
+成	1		セイ·ジョウ	な(る)·な(す)	turn into; become; get; grow	成績
+星	1		セイ·ショウ	ほし	star; spot; dot; mark	水星
+盛	1		セイ·ジョウ	も(る)·さか(る)·さか(ん)	boom; prosper; copulate	全盛
+省	1		セイ·ショウ	かえり(みる)·はぶ(く)	government ministry; conserve; omit	反省
+聖	1		セイ·ショウ	ひじり	holy; saint; sage; master	聖堂
+聲	1	声	セイ·ショウ	こえ	voice	音聲
+誠	1		セイ	まこと	sincerity; admonish; warn; prohibit	精誠
+世	1		セイ·セ·ソウ	よ	generation; world; society; public	世帶
+勢	1		セイ·ゼイ	いきお(い)·はずみ	forces; energy; military strength	姿勢
+歲	1	歳	サイ·セイ	とし·とせ·よわい	year-end; age; occasion; opportunity	年歲
+洗	1		セン	あら(う)	wash; inquire into; probe	洗濯
+稅	1	税	ゼイ		tax; duty	稅金
+細	1		サイ	ほそ(い)·ほそ(る)·こま(か)·こま(かい)	dainty; get thin; taper; slender	子細
+小	1		ショウ	ちい(さい)	little; small	小包
+少	1		ショウ	すく(ない)·すこ(し)	few; little	最少
+所	1		ショ	ところ·どころ·とこ	place; extent	住所
+消	1		ショウ	き(える)·け(す)	extinguish; blow out; turn off; neutralize	消息
+笑	1		ショウ	わら(う)·え(む)	laugh	微笑
+素	1		ソ·ス	もと	elementary; principle; naked; uncovered	平素
+俗	1		ゾク		vulgar; customs; manners; worldliness	風俗
+續	1	続	ゾク·ショク·コウ·キョウ	つづ(く)·つづ(ける)·つぐ(ない)	continue; series; sequel	繼續
+速	1		ソク	はや(い)·はや(める)·すみ(やか)	quick; fast	高速
+孫	1		ソン	まご	grandchild; descendants	孫女
+松	1		ショウ	まつ	pine tree	松魚
+送	1		ソウ	おく(る)	escort; send	放送
+修	1		シュウ·シュ	おさ(める)·おさ(まる)	discipline; conduct oneself well; study; master	修訂
+受	1		ジュ	う(ける)·う(かる)	accept; undergo; answer (phone); take	受容
+壽	1	寿	ジュ·ス·シュウ	ことぶき·ことぶ(く)·ことほ(ぐ)	longevity; congratulations; one's natural life	長壽
+守	1		シュ·ス	まも(る)·まも(り)·もり·かみ	guard; protect; defend; obey	保守
+愁	1		シュウ	うれ(える)·うれ(い)	distress; grieve; lament; be anxious	鄕愁
+手	1		シュ·ズ	て	hand	手術
+授	1		ジュ	さず(ける)·さず(かる)	impart; instruct; grant; confer	敎授
+收	1	収	シュウ	おさ(める)·おさ(まる)	income; obtain; reap; pay	收入
+數	1	数	スウ·ス·サク·ソク	かず·かぞ(える)·しばしば·せ(める)·わずらわ(しい)	number; strength; fate; law	數字
+樹	1		ジュ	き	timber; trees; wood; establish	樹木
+水	1		スイ	みず	water	水泳
+秀	1		シュウ	ひい(でる)	excel; excellence; beauty; surpass	優秀
+誰	1		スイ	だれ·たれ·た	who; someone; somebody	誰何
+雖	1		スイ	いえど(も)·これ	although; however	
+須	1		ス·シュ	すべから(く)·すべし·ひげ·まつ·もち(いる)	ought; by all means; necessarily	必須
+首	1		シュ	くび	neck; counter for songs and poems	首都
+叔	1		シュク		uncle; youth	叔母
+宿	1		シュク	やど·やど(る)·やど(す)	inn; lodging; relay station; dwell	宿題
+淑	1		シュク	しと(やか)	graceful; gentle; pure	淑女
+純	1		ジュン		genuine; purity; innocence; net (profit)	純眞
+順	1		ジュン		obey; order; turn; right	順位
+戌	1		ジュツ	いぬ	sign of the dog; 7-9PM; eleventh sign of Chinese zodiac	庚戌
+崇	1		スウ	あが(める)	adore; respect; revere; worship	崇拜
+拾	1		シュウ·ジュウ	ひろ(う)	pick up; gather; find; go on foot	收拾
+習	1		シュウ·ジュ	なら(う)·なら(い)	learn	演習
+乘	1	乗	ジョウ·ショウ	の(る)·の(せる)	ride; power; multiplication; record	乘車
+勝	1		ショウ	か(つ)·まさ(る)·すぐ(れる)·かつ	victory; win; prevail; excel	決勝
+承	1		ショウ·ジョウ	うけたまわ(る)·う(ける)	acquiesce; hear; listen to; be informed	承諾
+始	1		シ	はじ(める)·はじ(まる)	commence; begin	始作
+市	1		シ	いち	market; city; town	市場
+施	1		シ·セ	ほどこ(す)	give; bestow; perform; alms	實施
+是	1		ゼ·シ	これ·この·ここ	just so; this; right; justice	或是
+時	1		ジ	とき	time; hour	時計
+示	1		ジ·シ	しめ(す)	show; indicate; point out; express	展示
+視	1		シ	み(る)	inspection; regard as; see; look at	監視
+詩	1		シ	うた	poem; poetry	詩集
+試	1		シ	こころ(みる)·ため(す)	test; try; attempt; experiment	試驗
+式	1		シキ		style; ceremony; rite; function	儀式
+植	1		ショク	う(える)·う(わる)	plant	植物
+識	1		シキ	し(る)·しる(す)	discriminating; know; write	意識
+食	1		ショク·ジキ	く(う)·く(らう)·た(べる)·は(む)	eat; food	洋食
+信	1		シン		faith; truth; fidelity; trust	信號
+新	1		シン	あたら(しい)·あら(た)	new	新婦
+申	1		シン	もう(す)·さる	have the honor to; sign of the monkey; 3-5PM; ninth sign of Chinese zodiac	申請
+神	1		シン·ジン	かみ	gods; mind; soul	精神
+臣	1		シン·ジン		retainer; subject	臣下
+身	1		シン	み	somebody; person; one's station in life	自身
+辛	1		シン	から(い)·つら(い)·かのと	spicy; bitter; hot; acrid	辛亥
+失	1		シツ	うしな(う)·う(せる)	lose; error; fault; disadvantage	失手
+室	1		シツ	むろ	room; apartment; chamber; greenhouse	寢室
+實	1	実	ジツ·シツ	み·みの(る)·まこと·みの·みち(る)	reality; truth; seed; fruit	事實
+心	1		シン	こころ	heart; mind; spirit; heart radical (no. 61)	操心
+深	1		シン	ふか(い)·ふか(まる)·ふか(める)	deep; heighten; intensify; strengthen	深刻
+甚	1		ジン	はなは(だ)·はなは(だしい)	tremendously; very; great; exceedingly	甚大
+十	1		ジュウ·ジッ·ジュッ	とお·と·そ	ten	十萬
+氏	1		シ	うじ	family name; surname; clan	姓氏
+兒	1	児	ジ·ニ·ゲイ	こ	newborn babe; child; young of animals	乳兒
+我	1		ガ	われ·わ	ego; I; selfish; our	無我
+惡	1	悪	アク·オ	わる(い)·あ(し)·にく(い)·ああ·いずくに	bad; vice; rascal; false	惡化
+安	1		アン	やす(い)·やす(まる)·やす·やす(らか)	relax; cheap; low; quiet	安全
+案	1		アン	つくえ	plan; suggestion; draft; ponder	提案
+眼	1		ガン·ゲン	まなこ·め	eyeball	眼鏡
+顔	1		ガン	かお	face; expression	洗顔
+巖	1	巌	ガン	いわ·いわお·けわ(しい)	rock; crag; boulder	奇巖
+暗	1		アン	くら(い)·くら(む)·くれ(る)	darkness; disappear; shade; informal	暗黑
+仰	1		ギョウ·コウ	あお(ぐ)·おお(せ)·お(っしゃる)·おっしゃ(る)	face-up; look up; depend; seek	信仰
+哀	1		アイ	あわ(れ)·あわ(れむ)·かな(しい)	pathetic; grief; sorrow; pathos	哀乞
+愛	1		アイ	いと(しい)·かな(しい)·め(でる)·お(しむ)·まな	love; affection; favourite	愛人
+也	1		ヤ·エ	なり·か·また	to be (classical)	及其也
+夜	1		ヤ	よ·よる	night; evening	夜勤
+野	1		ヤ·ショ	の	plains; field; rustic; civilian life	野球
+弱	1		ジャク	よわ(い)·よわ(る)·よわ(まる)·よわ(める)	weak; frail	弱點
+約	1		ヤク	つづ(まる)·つづ(める)·つづま(やか)	promise; approximately; shrink	豫約
+若	1		ジャク·ニャク·ニャ	わか(い)·も(しくわ)·も(し)·も(しくは)·ごと(し)	young; if; perhaps; possibly	萬若
+藥	1	薬	ヤク	くすり	medicine; chemical; enamel; gunpowder	藥局
+揚	1		ヨウ	あ(げる)·あ(がる)	raise; elevate; hoist; praise	抑揚
+洋	1		ヨウ		ocean; sea; foreign; Western style	洋服
+羊	1		ヨウ	ひつじ	sheep	羊水
+讓	1	譲	ジョウ	ゆず(る)	defer; turnover; transfer; convey	讓步
+陽	1		ヨウ	ひ	sunshine; yang principle; positive; male	太陽
+養	1		ヨウ·リョウ	やしな(う)	foster; bring up; rear; develop	營養
+於	1		オ·ヨ	おい(て)·お(ける)·ああ·より	at; in; on; as for	甚至於
+漁	1		ギョ·リョウ	あさ(る)	fishing; fishery	漁村
+語	1		ゴ	かた(る)·かた(らう)	word; speech; language	言語
+魚	1		ギョ	うお·さかな	fish	文魚
+億	1		オク		hundred million; 10**8	數億
+憶	1		オク		recollection; think; remember	記憶
+言	1		ゲン·ゴン	い(う)·こと	say; word	言論
+嚴	1	厳	ゲン·ゴン	おごそ(か)·きび(しい)·いか(めしい)·いつくし	stern; strictness; severity; rigidity	嚴格
+業	1		ギョウ·ゴウ	わざ	business; vocation; arts; performance	事業
+余	1		ヨ	あま(る)·あま(り)·あま(す)·あんま(り)	too much; myself; surplus; other	
+如	1		ジョ·ニョ	ごと(し)	likeness; like; such as; as if	如干
+汝	1		ジョ	なんじ·なれ·い·うぬ·いまし	you; thou	汝矣島
+與	1	与	ヨ	あた(える)·あずか(る)·くみ(する)·ともに	bestow; participate in; give; award	參與
+餘	1	余	ヨ	あま(る)·あま(り)·あま(す)·あんま(り)	too much; myself; surplus; other	餘裕
+亦	1		エキ·ヤク	また	also; again	亦是
+易	1		エキ·イ	やさ(しい)·やす(い)	easy; ready to; simple; fortune-telling	貿易
+逆	1		ギャク·ゲキ	さか·さか(さ)·さか(らう)	inverted; reverse; opposite; wicked	逆轉
+然	1		ゼン·ネン	しか·しか(り)·しか(し)·さ	sort of thing; so; if so; in that case	自然
+煙	1		エン	けむ(る)·けむり·けむ(い)	smoke	煙氣
+硏	1	研	ケン	と(ぐ)	polish; study of; sharpen	硏修
+悅	1	悦	エツ	よろこ(ぶ)·よろこ(ばす)	ecstasy; joy; rapture	喜悅
+熱	1		ネツ	あつ(い)	heat; temperature; fever; mania	熱氣
+炎	1		エン	ほのお	inflammation; flame; blaze	炎症
+葉	1		ヨウ	は	leaf; plane; lobe; needle	葉書
+榮	1	栄	エイ·ヨウ	さか(える)·は(え)·は(える)·え	flourish; prosperity; honor; glory	榮華
+永	1		エイ	なが(い)	eternity; long; lengthy	永遠
+英	1		エイ	はなぶさ	England; English; hero; outstanding	英雄
+迎	1		ゲイ	むか(える)	welcome; meet; greet	歡迎
+藝	1	芸	ゲイ·ウン	う(える)·のり·わざ	technique; art; craft; performance	藝術
+五	1		ゴ	いつ·いつ(つ)	five	五十
+午	1		ゴ	うま	noon; sign of the horse; 11AM-1PM; seventh sign of Chinese zodiac	午前
+吾	1		ゴ	われ	I; my; our; one's own	吾等
+悟	1		ゴ	さと(る)	enlightenment; perceive; discern; realize	覺悟
+烏	1		ウ·オ	からす·いずくんぞ·なんぞ	crow; raven	烏骨鷄
+誤	1		ゴ	あやま(る)	mistake; err; do wrong; mislead	誤解
+屋	1		オク	や	roof; house; shop; dealer	韓屋
+玉	1		ギョク	たま	jewel; ball	珠玉
+溫	1	温	オン	あたた(か)·あたた(かい)·あたた(まる)·あたた(める)·ぬく	warm	溫度
+瓦	1		ガ	かわら·ぐらむ	tile; gram	瓦解
+臥	1		ガ	ふせ(る)·ふ(せる)·ふ(す)	bend down; bow; lie prostrate	臥病
+完	1		カン		perfect; completion; end	完全
+曰	1		エツ	いわ(く)·のたま(う)·のたま(わく)·ここに	say; reason; pretext; history	曰可曰否
+往	1		オウ	い(く)·いにしえ·さき(に)·ゆ(く)	journey; travel; chase away; let go	已往
+王	1		オウ·-ノウ		king; rule; magnate	女王
+外	1		ガイ·ゲ	そと·ほか·はず(す)·はず(れる)	outside	外國
+要	1		ヨウ	い(る)·かなめ	need; main point; essence; pivot	必要
+欲	1		ヨク	ほっ(する)·ほ(しい)	longing; covetousness; greed; passion	欲心
+浴	1		ヨク	あ(びる)·あ(びせる)	bathe; be favored with; bask in	浴湯
+勇	1		ユウ	いさ(む)	courage; cheer up; be in high spirits; bravery	勇氣
+容	1		ヨウ	い(れる)	contain; form; looks	內容
+用	1		ヨウ	もち(いる)	utilize; business; service; use	活用
+于	1		ウ·ク	ここに·ああ·おいて·に·より	going; from	于先
+又	1		ユウ	また	or again; furthermore; on the other hand	
+友	1		ユウ	とも	friend	校友
+右	1		ウ·ユウ	みぎ	right	左右
+宇	1		ウ		eaves; roof; house; heaven	宇宙
+尤	1		ユウ	もっと(も)·とが(める)	reasonable; just; natural; superb	尤甚
+憂	1		ユウ	うれ(える)·うれ(い)·う(い)·う(き)	melancholy; grieve; lament; be anxious	憂慮
+牛	1		ギュウ	うし	cow	牛乳
+遇	1		グウ	あ(う)	meet; encounter; interview; treat	境遇
+雨	1		ウ	あめ	rain	暴雨
+云	1		ウン	い(う)·ここに	say	云云
+運	1		ウン	はこ(ぶ)	carry; luck; destiny; fate	運轉
+雲	1		ウン	くも	cloud	風雲
+雄	1		ユウ	おす·おん	masculine; male; hero; leader	雄辯
+元	1		ゲン·ガン	もと	beginning; former time; origin	紀元
+原	1		ゲン	はら	meadow; original; primitive; field	原則
+圓	1	円	エン	まる(い)·まる·まど·まど(か)·まろ(やか)	circle; yen; round	圓滿
+園	1		エン	その	park; garden; yard; farm	庭園
+怨	1		エン·オン·ウン	うら(む)·うらみ·うら(めしい)	grudge; show resentment; be jealous	怨望
+遠	1		エン·オン	とお(い)	distant; far	遠視
+願	1		ガン	ねが(う)	petition; request; vow; wish	志願
+月	1		ゲツ·ガツ	つき	month; moon	二月
+位	1		イ	くらい·ぐらい	rank; grade; throne; crown	位置
+偉	1		イ	えら(い)	admirable; greatness; remarkable; conceited	偉大
+危	1		キ	あぶ(ない)·あや(うい)·あや(ぶむ)	dangerous; fear; uneasy	危險
+威	1		イ	おど(す)·おど(し)·おど(かす)	intimidate; dignity; majesty; menace	威脅
+爲	1	為	イ	ため·な(る)·な(す)·す(る)·たり	do; change; make; benefit	行爲
+唯	1		ユイ·イ	ただ	solely; only; merely; simply	唯一
+幼	1		ヨウ	おさな(い)	infancy; childhood	幼兒
+有	1		ユウ·ウ	あ(る)	possess; have; exist; happen	有利
+柔	1		ジュウ·ニュウ	やわ(らか)·やわ(らかい)·やわ·やわ(ら)	tender; weakness; gentleness; softness	柔軟
+油	1		ユ·ユウ	あぶら	oil; fat	注油
+猶	1		ユウ·ユ	なお	furthermore; still; yet	猶豫
+由	1		ユ·ユウ·ユイ	よし·よ(る)	wherefore; a reason	自由
+遊	1		ユウ·ユ	あそ(ぶ)·あそ(ばす)	play	遊學
+遺	1		イ·ユイ	のこ(す)	bequeath; leave behind; reserve	遺産
+酉	1		ユウ	とり	west; bird; sign of the bird; 5-7PM	癸酉
+肉	1		ニク	しし	meat	肉體
+育	1		イク	そだ(つ)·そだ(ち)·そだ(てる)·はぐく(む)	bring up; grow up; raise; rear	體育
+恩	1		オン		grace; kindness; goodness; favor	恩惠
+銀	1		ギン	しろがね	silver	銀行
+乙	1		オツ·イツ	きのと	the latter; duplicate; strange; witty	乙丑
+吟	1		ギン		versify; singing; recital	吟味
+陰	1		イン	かげ·かげ(る)	shade; yin; negative; sex organs	陰曆
+音	1		オン·イン·-ノン	おと·ね	sound; noise	發音
+飮	1	飲	イン·オン	の(む)	drink; smoke; take	飮食
+泣	1		キュウ	な(く)	cry; weep; moan	泣訴
+邑	1		ユウ	むら	village; rural community; right village radical (no. 163)	都邑
+應	1	応	オウ·ヨウ·-ノウ	あた(る)·まさに·こた(える)	apply; answer; yes; OK	應援
+依	1		イ·エ	よ(る)	reliant; depend on; consequently; therefore	依存
+意	1		イ		idea; mind; heart; taste	注意
+矣	1		イ		sentence particle	汝矣島
+義	1		ギ		righteousness; justice; morality; honor	義務
+衣	1		イ·エ	ころも·きぬ	garment; clothes; dressing	衣裳
+議	1		ギ		deliberation; consultation; debate; consideration	會議
+醫	1	医	イ	い(やす)·い(する)·くすし	doctor; medicine	醫學
+二	1		ニ·ジ	ふた·ふた(つ)·ふたたび	two; two radical (no. 7)	二十
+以	1		イ	もっ(て)	by means of; because; in view of; compared with	以前
+已	1		イ	や(む)·すで(に)·のみ·はなはだ	stop; halt; previously; already	已往
+異	1		イ	こと·こと(なる)·け	uncommon; different; queerness; strangeness	異性
+移	1		イ	うつ(る)·うつ(す)	shift; move; change; drift	移動
+而	1		ジ·ニ	しこ(うして)·しか(して)·しか(も)·しか(れども)·すなわち	and yet; and then; but; however	似而非
+耳	1		ジ	みみ	ear	耳順
+益	1		エキ·ヤク	ま(す)	benefit; gain; profit; advantage	利益
+人	1		ジン·ニン	ひと	person	主人
+仁	1		ジン·ニ·ニン		humanity; virtue; benevolence; charity	仁慈
+印	1		イン	しるし·しる(す)	stamp; seal; mark; imprint	印象
+因	1		イン	よ(る)·ちな(む)	cause; factor; be associated with; depend on	原因
+寅	1		イン	とら	sign of the tiger; 3-5AM; third sign of Chinese zodiac	丙寅
+引	1		イン	ひ(く)·ひ(ける)	pull; tug; jerk; admit	割引
+忍	1		ニン	しの(ぶ)·しの(ばせる)	endure; bear; put up with; conceal	忍耐
+認	1		ニン	みと(める)·したた(める)	acknowledge; witness; discern; recognize	認定
+一	1		イチ·イツ	ひと(つ)	one; one radical (no.1)	第一
+日	1		ニチ·ジツ	ひ	day; sun; Japan; counter for days	日記
+壬	1		ニン·ジン·イ	みずのえ	9th calendar sign	壬辰
+入	1		ニュウ·ジュ	い(る)·い(れる)·はい(る)	enter; insert	入學
+姊	1		シ	あね·はは	elder sister	姊兄
+子	1		シ·ス·ツ	こ·ね	child; sign of the rat; 11PM-1AM; first sign of Chinese zodiac	子息
+字	1		ジ	あざ·あざな	character; letter; word; section of village	文字
+慈	1		ジ	いつく(しむ)	mercy	慈悲
+者	1		シャ	もの	someone; person	患者
+自	1		ジ·シ	みずか(ら)·おの(ずから)·おの(ずと)	oneself	自動
+作	1		サク·サ	つく(る)·つく(り)	make; production; prepare; build	製作
+昨	1		サク		yesterday; previous	昨年
+場	1		ジョウ·チョウ	ば	location; place	工場
+壯	1	壮	ソウ	さかん	robust; manhood; prosperity	壯大
+將	1	将	ショウ·ソウ	まさ(に)·はた·まさ·ひきい(る)·もって	leader; commander; general; admiral	將來
+章	1		ショウ		badge; chapter; composition; poem	文章
+長	1		チョウ	なが(い)·おさ	long; leader; superior; senior	社長
+再	1		サイ·サ	ふたた(び)	again; twice; second time	再生
+哉	1		サイ	かな·や	how; what; alas; question mark	快哉
+在	1		ザイ	あ(る)	exist; outskirts; suburbs; located in	現在
+才	1		サイ		genius; years old; cubic shaku	天才
+材	1		ザイ		lumber; log; timber; wood	材料
+栽	1		サイ		plantation; planting	栽培
+財	1		ザイ·サイ·ゾク	たから	property; money; wealth; assets	財數
+爭	1	争	ソウ	あらそ(う)·いか(でか)	contend; dispute; argue	競爭
+低	1		テイ	ひく(い)·ひく(める)·ひく(まる)	lower; short; humble	最低
+著	1		チョ·チャク	あらわ(す)·いちじる(しい)	renowned; publish; write; remarkable	著者
+貯	1		チョ	た(める)·たくわ(える)	savings; store; lay in; keep	貯金
+敵	1		テキ	かたき·あだ·かな(う)	enemy; foe; opponent	強敵
+的	1		テキ	まと	bull's eye; mark; target; object	法的
+赤	1		セキ·シャク	あか·あか(い)·あか(らむ)·あか(らめる)	red	赤字
+適	1		テキ	かな(う)	suitable; occasional; rare; qualified	適應
+傳	1	伝	デン·テン	つた(わる)·つた(える)·つた(う)·つだ(う)·つて	transmit; go along; walk along; follow	宣傳
+全	1		ゼン	まった(く)·すべ(て)	whole; entire; all; complete	全體
+典	1		テン·デン	ふみ·のり	code; ceremony; law; rule	辭典
+前	1		ゼン	まえ	in front; before	前前
+展	1		テン		unfold; expand	發展
+戰	1	戦	セン	いくさ·たたか(う)·おのの(く)·そよ(ぐ)·わなな(く)	war; battle; match	挑戰
+田	1		デン	た	rice field; rice paddy	油田
+錢	1	銭	セン·ゼン	ぜに·すき	coin; .01 yen; money	換錢
+電	1		デン		electricity	電話
+節	1		セツ·セチ	ふし·のっと	node; season; period; occasion	名節
+絕	1	絶	ゼツ	た(える)·た(やす)·た(つ)	discontinue; sever; cut off; abstain	拒絕
+店	1		テン	みせ·たな	store; shop	書店
+接	1		セツ·ショウ	つ(ぐ)	touch; contact; adjoin; piece together	直接
+丁	1		チョウ·テイ·チン·トウ	ひのと	street; ward; town; counter for guns, tools, leaves or cakes of something	壯丁
+井	1		セイ·ショウ	い	well; well crib; town; community	市井
+停	1		テイ	と(める)·と(まる)	halt; stopping	停止
+定	1		テイ·ジョウ	さだ(める)·さだ(まる)·さだ(か)	determine; fix; establish; decide	不定
+庭	1		テイ	にわ	courtyard; garden; yard	家庭
+情	1		ジョウ·セイ	なさ(け)	feelings; emotion; passion; sympathy	人情
+政	1		セイ·ショウ	まつりごと·まん	politics; government	政治
+正	1		セイ·ショウ	ただ(しい)·ただ(す)·まさ·まさ(に)	correct; justice; righteous; 10**40	正確
+淨	1	浄	ジョウ·セイ	きよ(める)·きよ(い)	clean; purify; cleanse; exorcise	洗淨
+精	1		セイ·ショウ	しら(げる)·くわ(しい)	refined; ghost; fairy; energy	受精
+貞	1		テイ·ジョウ	ただし(い)·さだ	upright; chastity; constancy; righteousness	不貞
+靜	1	静	セイ·ジョウ	しず(か)·しず(まる)·しず(める)	quiet	安靜
+頂	1		チョウ	いただ(く)·いただき	place on the head; receive; top of head; top	頂上
+帝	1		テイ	みかど	sovereign; the emperor; god; creator	帝國
+弟	1		テイ·ダイ·デ	おとうと	younger brother; faithful service to elders	兄弟
+祭	1		サイ	まつ(る)·まつ(り)·まつり	ritual; offer prayers; celebrate; deify	祝祭
+第	1		ダイ·テイ		No.; residence	及第
+製	1		セイ		made in...; manufacture	製品
+諸	1		ショ	もろ	various; many; several; together	諸般
+除	1		ジョ·ジ	のぞ(く)	exclude; division (x/3); remove; abolish	除去
+題	1		ダイ		topic; subject	題目
+兆	1		チョウ	きざ(す)·きざ(し)	portent; 10**12; trillion; sign	吉兆
+助	1		ジョ	たす(ける)·たす(かる)·す(ける)·すけ	help; rescue; assist	補助
+早	1		ソウ·サッ	はや(い)·はや·はや(まる)·はや(める)	early; fast	早期
+朝	1		チョウ	あさ	morning; dynasty; regime; epoch	朝食
+祖	1		ソ		ancestor; pioneer; founder	祖上
+調	1		チョウ	しら(べる)·しら(べ)·ととの(う)·ととの(える)	tune; tone; meter; key (music)	調査
+造	1		ゾウ	つく(る)·つく(り)	create; make; structure; physique	構造
+鳥	1		チョウ	とり	bird; chicken	鳥類
+族	1		ゾク		tribe; family	民族
+足	1		ソク	あし·た(りる)·た(る)·た(す)	leg; foot; be sufficient; counter for pairs of footwear	不足
+存	1		ソン·ゾン	ながら(える)·あ(る)·たも(つ)·と(う)	exist; suppose; be aware of; believe	生存
+尊	1		ソン	たっと(い)·とうと(い)·たっと(ぶ)·とうと(ぶ)	revered; valuable; precious; noble	尊重
+卒	1		ソツ·シュツ	そっ(する)·お(える)·お(わる)·ついに·にわか	graduate; soldier; private; die	卒業
+宗	1		シュウ·ソウ	むね	religion; sect; denomination; main point	宗敎
+從	1	従	ジュウ·ショウ·ジュ	したが(う)·したが(える)·より	accompany; obey; submit to; comply	從屬
+種	1		シュ	たね	species; kind; class; variety	種類
+終	1		シュウ	お(わる)·おわ(る)·お(える)·つい·つい(に)	end; finish	終日
+鐘	1		ショウ	かね	bell; gong; chimes	打鐘
+坐	1		ザ·サ	すわ(る)·おわす·そぞろに·まします	sit	對坐
+左	1		サ·シャ	ひだり	left	左側
+罪	1		ザイ	つみ	guilt; sin; crime; fault	犯罪
+主	1		シュ·ス·シュウ	ぬし·おも·あるじ	lord; chief; master; main thing	主婦
+住	1		ジュウ·ヂュウ·チュウ	す(む)·す(まう)	dwell; reside; live; inhabit	住宅
+宙	1		チュウ		mid-air; air; space; sky	宇宙
+晝	1	昼	チュウ	ひる	daytime; noon	晝間
+朱	1		シュ	あけ	vermilion; cinnabar; scarlet; red	朱黃
+注	1		チュウ	そそ(ぐ)·さ(す)·つ(ぐ)	pour; irrigate; shed (tears); flow into	注文
+走	1		ソウ	はし(る)	run	獨走
+酒	1		シュ	さけ	sake; alcohol	燒酒
+竹	1		チク	たけ	bamboo	爆竹
+中	1		チュウ	なか·うち·あた(る)	in; inside; middle; mean	中心
+衆	1		シュウ·シュ	おお(い)	masses; great numbers; multitude; populace	大衆
+重	1		ジュウ·チョウ	え·おも(い)·おも(り)·おも(なう)·かさ(ねる)	heavy; important; esteem; respect	重要
+卽	1	即	ソク	つ(く)·つ(ける)·すなわ(ち)	instant; namely; as is; conform	卽席
+增	1	増	ゾウ	ま(す)·ま(し)·ふ(える)·ふ(やす)	increase; add; augment; gain	增加
+曾	1	曽	ソウ·ソ·ゾウ	かつ·かつて·すなわち	formerly; once; before; ever	曾祖
+證	1	証	ショウ	あかし	evidence; proof; certificate	證明
+之	1		シ	の·これ·ゆく·この	of; this	分之
+只	1		シ	ただ	only; free; in addition	只今
+地	1		チ·ジ		ground; earth	地下
+志	1		シ	シリング·こころざ(す)·こころざし	intention; plan; resolve; aspire	意志
+持	1		ジ	も(つ)·も(てる)	hold; have	維持
+指	1		シ	ゆび·さ(す)	finger; point to; indicate; put into	指導
+支	1		シ	ささ(える)·つか(える)·か(う)	branch; support; sustain; branch radical (no. 65)	支援
+枝	1		シ	えだ	bough; branch; twig; limb	枝葉
+止	1		シ	と(まる)·と(める)·とど(める)·とど(め)·とど(まる)	stop; halt	防止
+知	1		チ	し(る)·し(らせる)	know; wisdom	知覺
+紙	1		シ	かみ	paper	便紙
+至	1		シ	いた(る)	climax; arrive; proceed; reach	至極
+直	1		チョク·ジキ·ジカ	ただ(ちに)·なお(す)·なお(る)·なお(き)·す(ぐ)	straightaway; honesty; frankness; fix	直線
+盡	1	尽	ジン·サン	つ(きる)·つ(くす)·つ(かす)·ことごと(く)	exhaust; use up; run out of; deplete	賣盡
+眞	1	真	シン	ま·まこと	true; reality; Buddhist sect	寫眞
+辰	1		シン·ジン	たつ	sign of the dragon; 7-9AM; fifth sign of Chinese zodiac; shin dragon radical (no. 161)	生辰
+進	1		シン	すす(む)·すす(める)	advance; proceed; progress; promote	先進
+質	1		シツ·シチ·チ	たち·ただ(す)·もと·わりふ	substance; quality; matter; temperament	質問
+執	1		シツ·シュウ	と(る)	tenacious; take hold; grasp; take to heart	執權
+集	1		シュウ	あつ(まる)·あつ(める)·つど(う)	gather; meet; congregate; swarm	集團
+且	1		ショ·ソ·ショウ	か(つ)	moreover; also; furthermore	苟且
+借	1		シャク	か(りる)	borrow; rent	借用
+次	1		ジ·シ	つ(ぐ)·つぎ	next; order; sequence	次元
+此	1		シ	これ·この·ここ	this; current; next; coming	如此
+着	1		チャク·ジャク	き(る)·き(せる)·つ(く)·つ(ける)	don; arrive; wear; counter for suits of clothing	定着
+察	1		サツ		guess; presume; surmise; judge	警察
+參	1	参	サン·シン	まい(る)·まじわる·みつ	nonplussed; three (in documents); going; coming	參加
+唱	1		ショウ	とな(える)	chant; recite; call upon; yell	獨唱
+昌	1		ショウ	さかん	prosperous; bright; clear	繁昌
+窓	1		ソウ·ス	まど·てんまど·けむだし	window; pane	窓門
+採	1		サイ	と(る)	pick; take; fetch; take up	採擇
+菜	1		サイ	な	vegetable; side dish; greens	菜蔬
+冊	1		サツ·サク	ふみ	tome; counter for books; volume	冊床
+責	1		セキ	せ(める)	blame; condemn; censure	責任
+妻	1		サイ	つま	wife; spouse	妻兄
+處	1	処	ショ	ところ·お(る)	dispose; manage; deal with; sentence	近處
+尺	1		シャク·セキ	さし	shaku; Japanese foot; measure; scale	尺度
+千	1		セン	ち	thousand	數千
+天	1		テン	あまつ·あめ	heavens; sky; imperial	天障
+川	1		セン	かわ	stream; river; river or three-stroke river radical (no. 47)	山川
+泉	1		セン	いずみ	spring; fountain	溫泉
+淺	1	浅	セン	あさ(い)	shallow; superficial; frivolous; wretched	淺薄
+鐵	1	鉄	テツ	くろがね	iron	電鐵
+晴	1		セイ	は(れる)·は(れ)·は(らす)	clear up	快晴
+淸	1	清	セイ·ショウ·シン	きよ(い)·きよ(まる)·きよ(める)	pure; purify; cleanse; exorcise	淸掃
+聽	1	聴	チョウ·テイ	き(く)·ゆる(す)	listen; headstrong; naughty; careful inquiry	視聽
+請	1		セイ·シン·ショウ	こ(う)·う(ける)	solicit; invite; ask	招請
+靑	1	青	セイ·ショウ	あお·あお(い)	blue; green	靑年
+體	1	体	タイ·テイ	からだ·かたち	body; substance; object; reality	團體
+初	1		ショ	はじ(め)·はじ(めて)·はつ	first time; beginning	初等
+招	1		ショウ	まね(く)	beckon; invite; summon; engage	招來
+草	1		ソウ	くさ	grass; weeds; herbs; pasture	草家
+寸	1		スン		measurement; tenth of a shaku; a little; small	四寸
+村	1		ソン	むら	village; town	農村
+最	1		サイ·シュ	もっと(も)·つま	utmost; most; extreme	最小
+推	1		スイ	お(す)	conjecture; infer; guess; suppose	推進
+秋	1		シュウ	あき·とき	autumn	秋收
+追	1		ツイ	お(う)	chase; drive away; follow; pursue	追憶
+丑	1		チュウ	うし	sign of the ox or cow; 1-3AM; second sign of Chinese zodiac	乙丑
+祝	1		シュク·シュウ	いわ(う)	celebrate; congratulate	祝賀
+春	1		シュン	はる	springtime; spring (season)	春秋
+出	1		シュツ·スイ	で(る)·だ(す)·い(でる)·い(だす)	exit; leave; go out; come out	出入
+充	1		ジュウ	あ(てる)·み(たす)	allot; fill	補充
+忠	1		チュウ		loyalty; fidelity; faithfulness	忠告
+蟲	1	虫	チュウ·キ	むし	insect; bug; temper	防蟲
+取	1		シュ	と(る)·と(り)·とり	take; fetch; take up	取消
+吹	1		スイ	ふ(く)	blow; breathe; puff; emit	鼓吹
+就	1		シュウ·ジュ	つ(く)·つ(ける)	concerning; settle; take position; depart	就職
+治	1		ジ·チ	おさ(める)·おさ(まる)·なお(る)·なお(す)	reign; be at peace; calm down; subdue	治下
+致	1		チ	いた(す)	doth; do; send; forward	景致
+齒	1	歯	シ	よわい·は·よわ(い)·よわい(する)	tooth; cog	齒藥
+則	1		ソク	のっと(る)·のり·すなわち	rule; law; follow; based on	規則
+親	1		シン	おや·した(しい)·した(しむ)	parent; intimacy; relative; familiarity	親切
+七	1		シチ	なな·なな(つ)·なの	seven	七十
+針	1		シン	はり	needle; pin; staple; stinger	指針
+快	1		カイ	こころよ(い)	cheerful; pleasant; agreeable; comfortable	不快
+他	1		タ	ほか	other; another; the others	他人
+打	1		ダ·ダース	う(つ)·ぶ(つ)	strike; hit; knock; pound	打字
+脫	1	脱	ダツ	ぬ(ぐ)·ぬ(げる)	undress; removing; escape from; get rid of	脫出
+探	1		タン	さぐ(る)·さが(す)	grope; search; look for	探究
+太	1		タイ·タ	ふと(い)·ふと(る)	plump; thick; big around	明太
+泰	1		タイ		peaceful; calm; peace; easy	泰山
+宅	1		タク		home; house; residence; our house	宅配
+土	1		ド·ト	つち	soil; earth; ground; Turkey	土着
+統	1		トウ	す(べる)	overall; relationship; ruling; governing	統一
+通	1		ツウ·ツ	とお(る)·とお(り)·とお(す)·とお(し)·かよ(う)	traffic; pass through; avenue; commute	通話
+退	1		タイ	しりぞ(く)·しりぞ(ける)·ひ(く)·の(く)·の(ける)	retreat; withdraw; retire; resign	退院
+投	1		トウ	な(げる)	throw; discard; abandon; launch into	投票
+特	1		トク		special	特殊
+波	1		ハ	なみ	waves; billows; Poland	波及
+破	1		ハ	やぶ(る)·やぶ(れる)·わ(れる)	rend; rip; tear; break	破壞
+判	1		ハン·バン	わか(る)	judgement; judgment; signature; stamp	批判
+八	1		ハチ·ハツ	や·や(つ)·やっ(つ)·よう	eight; eight radical (no. 12)	八十
+敗	1		ハイ	やぶ(れる)	failure; defeat; reversal	失敗
+貝	1		バイ	かい	shellfish	魚貝類
+便	1		ベン·ビン	たよ(り)	convenience; facility; excrement; feces	不便
+片	1		ヘン	かた	one-sided; leaf; sheet; right-side kata radical (no. 91)	片紙
+篇	1		ヘン		volume; chapter; book; editing	短篇
+平	1		ヘイ·ビョウ·ヒョウ	たい(ら)·たい(らげる)·ひら	even; flat; peace	平日
+閉	1		ヘイ	と(じる)·と(ざす)·し(める)·し(まる)·た(てる)	closed; shut	閉鎖
+布	1		フ·ホ	ぬの·し(く)·きれ	linen; cloth; spread; distribute	分布
+抱	1		ホウ	だ(く)·いだ(く)·かか(える)	embrace; hug; hold in arms	抱擁
+暴	1		ボウ·バク	あば(く)·あば(れる)	outburst; rave; fret; force	暴發
+表	1		ヒョウ	おもて·あらわ(す)·あらわ(れる)·あら(わす)	surface; table; chart; diagram	代表
+品	1		ヒン·ホン	しな	goods; refinement; dignity; article	食品
+豐	1	豊	ホウ·ブ	ゆた(か)·とよ	bountiful; excellent; rich	豐富
+風	1		フウ·フ	かぜ	wind; air; style; manner	消風
+彼	1		ヒ	かれ·かの·か(の)	he; that; the	彼此
+皮	1		ヒ	かわ	pelt; skin; hide; leather	桂皮
+匹	1		ヒツ	ひき	equal; head; counter for small animals; roll of cloth	匹夫
+必	1		ヒツ	かなら(ず)	invariably; certain; inevitable	必修
+筆	1		ヒツ	ふで	writing brush; writing; painting brush; handwriting	鉛筆
+下	1		カ·ゲ	した·しも·もと·さ(げる)·さ(がる)	below; down; descend; give	零下
+何	1		カ	なに·なん	what	何等
+夏	1		カ·ガ·ゲ	なつ	summer	夏季
+河	1		カ	かわ	river	山河
+賀	1		ガ		congratulations; joy	致賀
+學	1	学	ガク	まな(ぶ)	study; learning; science	學生
+寒	1		カン	さむ(い)	cold	防寒
+恨	1		コン	うら(む)·うら(めしい)	regret; bear a grudge; resentment; malice	恨歎
+漢	1		カン		Sino-; China	漢文
+閑	1		カン		leisure	閑暇
+限	1		ゲン	かぎ(る)·かぎ(り)	limit; restrict; to best of ability	制限
+韓	1		カン	から·いげた	Korea	韓食
+合	1		ゴウ·ガッ·カッ	あ(う)·あ(い)·あ(わす)·あ(わせる)	fit; suit; join; 0.1	合格
+恒	1		コウ	つね·つねに	constancy; always	恒常
+亥	1		ガイ·カイ	い	sign of the hog; 9-11PM; twelfth sign of the Chinese zodiac	辛亥
+害	1		ガイ		harm; injury	妨害
+海	1		カイ	うみ	sea; ocean	海外
+解	1		カイ·ゲ	と(く)·と(かす)·と(ける)·ほど(く)·ほぐ(す)	unravel; notes; key; explanation	解決
+幸	1		コウ	さいわ(い)·さち·しあわ(せ)	happiness; blessing; fortune	多幸
+行	1		コウ·ギョウ·アン	い(く)·ゆ(く)·おこな(う)·おこ(なう)	going; journey; carry out; conduct	行事
+向	1		コウ	む(く)·む(い)·む(ける)·む(かう)·む(かい)	yonder; facing; beyond; confront	方向
+鄕	1	郷	キョウ·ゴウ	さと	home town; village; native place; district	故鄕
+香	1		コウ·キョウ	か·かお(り)·かお(る)	incense; smell; perfume	香氣
+虛	1	虚	キョ·コ	むな(しい)·うつ(ろ)	void; emptiness; unpreparedness; crack	虛無
+許	1		キョ	ゆる(す)·もと	permit; approve	許可
+革	1		カク	かわ	leather; skin; reform; become serious	革命
+現	1		ゲン	あらわ(れる)·あらわ(す)·うつつ·うつ(つ)	present; existing; actual	現金
+賢	1		ケン	かしこ(い)	intelligent; wise; wisdom; cleverness	賢明
+血	1		ケツ	ち	blood	止血
+協	1		キョウ		co-; cooperation	協助
+兄	1		ケイ·キョウ	あに	elder brother; big brother	父兄
+刑	1		ケイ		punish; penalty; sentence; punishment	死刑
+形	1		ケイ·ギョウ	かた·かたち·なり	shape; form; style	人形
+惠	1	恵	ケイ·エ	めぐ(む)·めぐ(み)	favor; blessing; grace; kindness	惠澤
+乎	1		コ·オ	か·ああ·かな·や·よ	question mark; ?	斷乎
+呼	1		コ	よ(ぶ)	call; call out to; invite	呼吸
+好	1		コウ	この(む)·す(く)·よ(い)·い(い)	fond; pleasing; like something	良好
+戶	1	戸	コ	と	door; counter for houses; door radical (no. 63)	家戶
+湖	1		コ	みずうみ	lake	湖水
+虎	1		コ	とら	tiger; drunkard	虎口
+號	1	号	ゴウ	さけ(ぶ)·よびな	nickname; number; item; title	號室
+或	1		ワク·コク·イキ	あ(る)·あるい·あるいは	some; one; or; possibly	間或
+婚	1		コン		marriage	離婚
+混	1		コン	ま(じる)·ま(ざる)·ま(ぜる)·こ(む)	mix; blend; confuse	混亂
+紅	1		コウ·ク	べに·くれない·あか(い)	crimson; deep red	粉紅
+化	1		カ·ケ	ば(ける)·ば(かす)·ふ(ける)·け(する)	change; take the form of; influence; enchant	消化
+和	1		ワ·オ·カ	やわ(らぐ)·やわ(らげる)·なご(む)·なご(やか)·あ(える)	harmony; Japanese style; peace; soften	調和
+火	1		カ	ひ	fire	火災
+畫	1	画	ガ·カク·エ·カイ	えが(く)·かく(する)·かぎ(る)·はかりごと·はか(る)	brush-stroke; picture	映畫
+花	1		カ·ケ	はな	flower	菊花
+華	1		カ·ケ	はな	splendor; flower; petal; shine	華麗
+話	1		ワ	はな(す)·はなし	tale; talk	會話
+貨	1		カ	たから	freight; goods; property	貨幣
+患	1		カン	わずら(う)	afflicted; disease; suffer from; be ill	重患
+歡	1	歓	カン	よろこ(ぶ)	delight; joy	歡呼
+活	1		カツ	い(きる)·い(かす)·い(ける)	lively; resuscitation; being helped; living	活動
+皇	1		コウ·オウ		emperor	皇室
+黃	1	黄	コウ·オウ	き	yellow	黃金
+回	1		カイ·エ	まわ(る)·まわ(す)·もとお(る)·か(える)	-times; round; game; revolve	回復
+會	1	会	カイ·エ	あ(う)·あ(わせる)·あつ(まる)	meeting; meet; party; association	會社
+孝	1		コウ·キョウ		filial piety; child's respect	孝子
+效	1	効	コウ	き(く)·ききめ·なら(う)	merit; efficacy; efficiency; benefit	效果
+厚	1		コウ	あつ(い)·あか	thick; heavy; rich; kind	厚謝
+後	1		ゴ·コウ	のち·うし(ろ)·うしろ·あと·おく(れる)	behind; back; later	午後
+訓	1		クン·キン	おし(える)·よ(む)·くん(ずる)	instruction; Japanese character reading; explanation; read	訓練
+休	1		キュウ	やす(む)·やす(まる)·やす(める)	rest; day off; retire; sleep	休紙
+凶	1		キョウ		villain; evil; bad luck; disaster	凶惡
+胸	1		キョウ	むね	bosom; breast; chest; heart	胸部
+黑	1	黒	コク	くろ·くろ(ずむ)·くろ(い)	black	黑白
+興	1		コウ·キョウ	おこ(る)·おこ(す)	entertain; revive; retrieve; interest	興奮
+喜	1		キ	よろこ(ぶ)·よろこ(ばす)	rejoice; take pleasure in	喜劇
+希	2		キ·ケ	まれ·こいねが(う)	hope; beg; request; pray	希求
+暇	2		カ	ひま·いとま	spare time; rest; leisure; time	休暇
+架	2		カ	か(ける)·か(かる)	erect; frame; mount; support	架空
+刻	2		コク	きざ(む)·きざ(み)	engrave; cut fine; chop; hash	遲刻
+却	2		キャク	かえ(って)·しりぞ(く)·しりぞ(ける)	instead; on the contrary; rather; step back	却下
+覺	2	覚	カク	おぼ(える)·さ(ます)·さ(める)·さと(る)	memorize; learn; remember; awake	感覺
+閣	2		カク		tower; tall building; palace	閣下
+刊	2		カン		publish; carve; engrave	刊行
+姦	2		カン·ケン	かん(する)·かしま(しい)·みだら	wicked; mischief; seduce; rape	強姦
+幹	2		カン	みき	tree trunk; main part; talent; capability	基幹
+懇	2		コン	ねんご(ろ)	sociable; kind; courteous; hospitable	懇切
+簡	2		カン·ケン	えら(ぶ)·ふだ	simplicity; brevity	簡單
+肝	2		カン	きも	liver; pluck; nerve; chutzpah	肝腸
+監	2		カン		oversee; official; govt office; rule	監督
+鑑	2		カン	かんが(みる)·かがみ	specimen; take warning from; learn from	鑑賞
+剛	2		ゴウ		sturdy; strength	剛度
+康	2		コウ		ease; peace	健康
+綱	2		コウ	つな	hawser; class (genus); rope; cord	大綱
+鋼	2		コウ	はがね	steel	鋼板
+介	2		カイ		jammed in; shellfish; mediate; concern oneself with	仲介
+慨	2		ガイ	なげ(く)	rue; be sad; sigh; lament	慨歎
+槪	2	概	ガイ	おおむ(ね)	outline; condition; approximation; generally	槪念
+蓋	2		ガイ·カイ·コウ	ふた·けだ(し)·おお(う)·かさ·かこう	cover; lid; flap	蓋然
+拒	2		キョ·ゴ	こば(む)	repel; refuse; reject; decline	拒否
+據	2	拠	キョ·コ	よ(る)	foothold; based on; follow; therefore	證據
+距	2		キョ	へだ(たる)·けづめ	long-distance; spur; fetlock	距離
+件	2		ケン	くだん	affair; case; matter; item	物件
+健	2		ケン	すこ(やか)	healthy; health; strength; persistence	健全
+乞	2		コツ·キツ·キ·キケ	こ(う)	beg; invite; ask	乞食
+傑	2		ケツ	すぐ(れる)	greatness; excellence	傑作
+儉	2	倹	ケン	つま(しい)·つづまやか	frugal; economy; thrifty	勤儉
+劍	2	剣	ケン	つるぎ	sabre; sword; blade; clock hand	劍道
+檢	2	検	ケン	しら(べる)	examination; investigate	檢査
+擊	2	撃	ゲキ	う(つ)	beat; attack; defeat; conquer	攻擊
+格	2		カク·コウ·キャク·ゴウ		status; rank; capacity; character	資格
+激	2		ゲキ	はげ(しい)	violent; get excited; enraged; chafe	激勵
+隔	2		カク	へだ(てる)·へだ(たる)	isolate; alternate; distance; separate	隔日
+牽	2		ケン	ひ(く)	pull; tug; drag; lead by hand	牽引
+絹	2		ケン	きぬ	silk	絹織物
+肩	2		ケン	かた	shoulder	肩章
+遣	2		ケン	つか(う)·つか(わす)·や(る)	dispatch; despatch; send; give	派遣
+缺	2	欠	ケツ·ケン	か(ける)·か(く)	lack; gap; fail; yawning radical (no. 76)	缺勤
+兼	2		ケン	か(ねる)	concurrently; and; beforehand; in advance	兼事
+謙	2		ケン	へりくだ(る)	self-effacing; humble oneself; condescend; be modest	謙虛
+傾	2		ケイ	かたむ(く)·かたむ(ける)·かたぶ(く)·かた(げる)·かし(げる)	lean; incline; tilt; trend	傾向
+卿	2		ケイ·キョウ	きみ	you; lord; secretary; state minister	公卿
+境	2		キョウ·ケイ	さかい	boundary; border; region	環境
+徑	2	径	ケイ	みち·こみち·さしわたし·ただちに	diameter; path; method	直徑
+硬	2		コウ	かた(い)	stiff; hard	硬化
+竟	2		キョウ·ケイ	おわ(る)·ついに·わた(る)	end; finally	畢竟
+警	2		ケイ	いまし(める)	admonish; commandment	警告
+鏡	2		キョウ·ケイ	かがみ	mirror; speculum; barrel-head; round rice-cake offering	水鏡
+頃	2		ケイ·キョウ	ころ·ごろ·しばら(く)	time; about; toward	頃刻
+係	2		ケイ	かか(る)·かかり·かか(わる)	person in charge; connection; duty; concern oneself	係數
+啓	2		ケイ	ひら(く)·さと(す)	disclose; open; say	啓蒙
+契	2		ケイ	ちぎ(る)	pledge; promise; vow	契約
+戒	2		カイ	いまし(める)	commandment	警戒
+桂	2		ケイ	かつら	Japanese Judas-tree; cinnamon tree	桂皮
+械	2		カイ	かせ	contraption; fetter; machine; instrument	機械
+系	2		ケイ		lineage; system	體系
+繫	2	繋	ケイ	つな(ぐ)·かか(る)·か(ける)	tie; fasten; chain; tether	連繫
+繼	2	継	ケイ	つ(ぐ)	inherit; succeed; continue; patch	繼父
+階	2		カイ	きざはし	storey; stair; counter for storeys of a building	階段
+姑	2		コ	しゅうとめ·しゅうと·おば·しばらく	mother-in-law	姑捨
+孤	2		コ		orphan; alone	孤獨
+庫	2		コ·ク	くら	warehouse; storehouse	倉庫
+枯	2		コ	か(れる)·か(らす)	wither; die; dry up; be seasoned	枯死
+稿	2		コウ	わら·したがき	draft; copy; manuscript; straw	原稿
+顧	2		コ	かえり(みる)	look back; review; examine oneself; turn around	顧問
+鼓	2		コ	つづみ	drum; beat; rouse; muster	鼓舞
+哭	2		コク	なげ(く)·な(く)	weep; moan; wail	痛哭
+供	2		キョウ·ク·クウ·グ	そな(える)·とも	submit; offer; present; serve (meal)	供給
+孔	2		コウ·ク	あな	cavity; hole; slit; very	毛孔
+恐	2		キョウ	おそ(れる)·おそ(る)·おそ(ろしい)·こわ(い)·こわ(がる)	fear; dread; awe	恐龍
+恭	2		キョウ	うやうや(しい)	respect; reverent	恭待
+攻	2		コウ	せ(める)	aggression; attack; criticize; polish	專攻
+貢	2		コウ·ク	みつ(ぐ)	tribute; support; finance	貢獻
+寡	2		カ		widow; minority; few	寡婦
+誇	2		コ	ほこ(る)	boast; be proud; pride; triumphantly	誇大
+郭	2		カク	くるわ	enclosure; quarters; fortification; red-light district	外郭
+冠	2		カン	かんむり	crown; best; peerless	弱冠
+寬	2	寛	カン	くつろ(ぐ)·ひろ(い)·ゆる(やか)	tolerant; leniency; generosity; relax	寬容
+慣	2		カン	な(れる)·な(らす)	accustomed; get used to; become experienced	習慣
+管	2		カン	くだ	pipe; tube; wind instrument; drunken talk	管理
+貫	2		カン	つらぬ(く)·ぬ(く)·ぬき	pierce; 8 1/3lbs; penetrate; brace	一貫
+館	2		カン	やかた·たて	building; mansion; large building; palace	旅館
+狂	2		キョウ	くる(う)·くる(おしい)·くるお(しい)	lunatic; insane; crazy; confuse	狂信
+鑛	2	鉱	コウ	あらがね	mineral; ore	鑛山
+掛	2		カイ·ケイ	か(ける)·か(け)·か(かる)·か(かり)·かかり	hang; suspend; depend; arrive at	掛念
+塊	2		カイ·ケ	かたまり·つちくれ	clod; lump; chunk; clot	金塊
+壞	2	壊	カイ·エ	こわ(す)·こわ(れる)·やぶ(る)	demolition; break; destroy	崩壞
+怪	2		カイ·ケ	あや(しい)·あや(しむ)	suspicious; mystery; apparition	怪物
+愧	2		キ	はじ(る)·はじ(らう)·はずかし(める)·とが(める)	feel ashamed; shy	慙愧
+巧	2		コウ	たく(み)·たく(む)·うま(い)	adroit; skilled; ingenuity	精巧
+矯	2		キョウ	た(める)	rectify; straighten; correct; reform	矯正
+較	2		カク·コウ	くら(べる)	contrast; compare	較差
+郊	2		コウ		outskirts; suburbs; rural area	郊外
+丘	2		キュウ	おか	hill; knoll	丘陵地
+俱	2		ク	ともに	all; together; accompany	俱樂部
+具	2		グ	そな(える)·つぶさ(に)	tool; utensil; means; possess	家具
+區	2	区	ク·オウ·コウ		ward; district	區域
+懼	2		ク	おそ(れる)	fear; overawed	疑懼心
+拘	2		コウ	かか(わる)	arrest; seize; concerned; adhere to	拘束
+構	2		コウ	かま(える)·かま(う)	posture; stance; appearance; build	構成
+狗	2		ク·コウ	いぬ	puppy; dog	畜狗
+球	2		キュウ	たま	ball; sphere	卓球
+苟	2		コウ·ク	いやしく(も)	any; at all; in the least	苟且
+驅	2	駆	ク	か(ける)·か(る)	drive; run; gallop; advance	驅除
+龜	2	亀	キ·キュウ·キン	かめ	tortoise; turtle	龜裂
+局	2		キョク	つぼね	bureau; board; office; affair	結局
+菊	2		キク		chrysanthemum	水菊
+群	2		グン	む(れる)·む(れ)·むら·むら(がる)	flock; group; crowd; herd	群衆
+屈	2		クツ	かが(む)·かが(める)	yield; bend; flinch; submit	屈折
+宮	2		キュウ·グウ·ク·クウ	みや	Shinto shrine; constellations; palace; princess	古宮
+窮	2		キュウ·キョウ	きわ(める)·きわ(まる)·きわ(まり)·きわ(み)	hard up; destitute; suffer; perplexed	無窮
+券	2		ケン		ticket	旅券
+拳	2		ケン·ゲン	こぶし	fist	鐵拳
+厥	2		ケツ·クツ	その·それ	that	突厥
+軌	2		キ		rut; wheel; track; model	軌道
+鬼	2		キ	おに	ghost; devil	鬼神
+叫	2		キョウ	さけ(ぶ)	shout; exclaim; yell	絕叫
+糾	2		キュウ	ただ(す)	twist; ask; investigate; verify	糾明
+規	2		キ		standard; measure	規定
+菌	2		キン		germ; fungus; bacteria	殺菌
+克	2		コク	か(つ)	overcome; kindly; skillfully	克服
+劇	2		ゲキ		drama; play	劇場
+僅	2		キン·ゴン	わず(か)	a wee bit	僅僅
+斤	2		キン		axe; 1.32 lb; catty; counter for loaves of bread	萬斤
+謹	2		キン	つつし(む)	discreet; reverently; humbly	謹愼
+琴	2		キン·ゴン	こと	harp; koto	風琴
+禽	2		キン	とり·とりこ	bird; captive; capture	禽獸
+錦	2		キン	にしき	brocade; fine dress; honors	錦江
+級	2		キュウ		class; rank; grade	高級
+肯	2		コウ	がえんじ(る)	agreement; consent; comply with	肯定
+企	2		キ	くわだ(てる)·たくら(む)	undertake; scheme; design; attempt	企業
+器	2		キ	うつわ	utensil; vessel; receptacle; implement	樂器
+奇	2		キ	く(しき)·あや(しい)·くし·めずら(しい)	strange; strangeness; curiosity	奇跡
+寄	2		キ	よ(る)·よ(せる)	draw near; stop in; bring near; gather	寄附
+忌	2		キ	い(む)·い(み)·い(まわしい)	mourning; abhor; detestable; death anniversary	忌日
+旗	2		キ	はた	flag; banner; standard	國旗
+棄	2		キ	す(てる)	abandon; throw away; discard; resign	遺棄
+機	2		キ	はた	loom; mechanism; machine; airplane	機會
+欺	2		ギ	あざむ(く)	deceit; cheat; delude	詐欺
+畿	2		キ	みやこ	capital; suburbs of capital	京畿道
+祈	2		キ	いの(る)	pray; wish	祈願
+紀	2		キ		chronicle; account; narrative; history	世紀
+豈	2		カイ·ガイ·キ	あに	an interjection of surprise	
+飢	2		キ	う(える)	hungry; starve	虛飢
+騎	2		キ		equestrian; riding on horses; counter for equestrians	騎手
+緊	2		キン	し(める)·し(まる)	tense; solid; hard; reliable	緊張
+那	2		ナ·ダ	なに·なんぞ·いかん	what?	那落
+諾	2		ダク		consent; assent; agreement	應諾
+納	2		ノウ·ナッ·ナ·ナン	おさ(める)·おさ(まる)	settlement; obtain; reap; pay	受納
+娘	2		ジョウ	むすめ·こ	daughter; girl	娘子
+奈	2		ナ·ナイ·ダイ	いかん·からなし	Nara; what?	莫無可奈
+耐	2		タイ	た(える)	-proof; enduring	耐性
+寧	2		ネイ	むし(ろ)	rather; preferably; peaceful; quiet	安寧
+努	2		ド	つと(める)	toil; diligent; as much as possible	努力
+奴	2		ド	やつ·やっこ	guy; slave; manservant; fellow	奴隷
+惱	2	悩	ノウ	なや(む)·なや(ます)·なや(ましい)·なやみ	trouble; worry; in pain; distress	煩惱
+腦	2	脳	ノウ·ドウ	のうずる	brain; memory	頭腦
+泥	2		デイ·ナイ·デ·ニ	どろ·なず(む)	mud; mire; adhere to; be attached to	泥田鬪狗
+茶	2		チャ·サ		tea	茶道
+團	2	団	ダン·トン	かたまり·まる(い)	group; association	團地
+壇	2		ダン·タン		podium; stage; rostrum; terrace	文壇
+斷	2	断	ダン	た(つ)·ことわ(る)·さだ(める)	severance; decline; refuse; apologize	判斷
+旦	2		タン·ダン	あき(らか)·あきら·ただし·あさ·あした	daybreak; dawn; morning	一旦
+檀	2		ダン·タン	まゆみ	cedar; sandalwood; spindle tree	檀紀
+段	2		ダン·タン		grade; steps; stairs	手段
+擔	2	担	タン	かつ(ぐ)·にな(う)	shouldering; carry; raise; bear	負擔
+淡	2		タン	あわ(い)	thin; faint; pale; fleeting	淡白
+畓	2					田畓
+踏	2		トウ	ふ(む)·ふ(まえる)	step; trample; carry through; appraise	踏査
+唐	2		トウ	から	T'ang; China; foreign	荒唐
+糖	2		トウ		sugar	糖分
+黨	2	党	トウ	なかま·むら	party; faction; clique	政黨
+帶	2	帯	タイ	お(びる)·おび	sash; belt; obi; zone	携帶
+臺	2	台	ダイ·タイ	うてな·われ·つかさ	pedestal; a stand; counter for machines and vehicles	寢臺
+貸	2		タイ	か(す)	lend	貸出
+隊	2		タイ		regiment; party; company; squad	部隊
+倒	2		トウ	たお(れる)·たお(す)·さかさま·さかさ·さかしま	overthrow; fall; collapse; drop	壓倒
+塗	2		ト	ぬ(る)·ぬ(り)·まみ(れる)	paint; plaster; daub; smear	塗色
+導	2		ドウ	みちび(く)	guidance; leading; conduct; usher	誘導
+挑	2		チョウ	いど(む)	challenge; contend for; make love to	挑發
+桃	2		トウ	もも	peach	桃色
+渡	2		ト	わた(る)·わた(す)	transit; ford; ferry; cross	引渡
+盜	2	盗	トウ	ぬす(む)·ぬす(み)	steal; rob; pilfer	盜難
+稻	2	稲	トウ·テ	いね	rice plant	稻作
+跳	2		チョウ	は(ねる)·と(ぶ)	hop; leap up; spring; jerk	跳躍
+逃	2		トウ	に(げる)·に(がす)·のが(す)·のが(れる)	escape; flee; shirk; evade	逃走
+途	2		ト	みち	route; way; road	用途
+陶	2		トウ	すえ	pottery; porcelain	陶醉
+毒	2		ドク		poison; virus; venom; germ	毒感
+督	2		トク		coach; command; urge; lead	督促
+篤	2		トク	あつ(い)	fervent; kind; cordial; serious	敦篤
+敦	2		トン·タイ·ダン·チョウ	あつ(い)	industry; kindliness	敦篤
+豚	2		トン	ぶた	pork; pig	養豚
+突	2		トツ·カ	つ(く)	stab; protruding; thrust; pierce	衝突
+凍	2		トウ	こお(る)·こご(える)·こご(る)·い(てる)·し(みる)	frozen; congeal; refrigerate	凍死
+銅	2		ドウ	あかがね	copper	銅賞
+屯	2		トン	たむろ	barracks; police station; camp; ton	屯田
+鈍	2		ドン	にぶ(い)·にぶ(る)·なま(る)·なまく(ら)	dull; slow; foolish; blunt	鈍化
+騰	2		トウ	あが(る)·のぼ(る)	leaping up; jumping up; rising; advancing	騰騰
+羅	2		ラ	うすもの	gauze; thin silk; Rome; arrange	羅列
+絡	2		ラク	から(む)·から(まる)	entwine; coil around; get caught in	聯絡
+亂	2	乱	ラン·ロン	みだ(れる)·みだ(る)·みだ(す)·みだ·おさ(める)	riot; war; disorder; disturb	亂離
+欄	2		ラン	てすり	column; handrail; blank; space	空欄
+蘭	2		ラン·ラ		orchid; Holland	蘭草
+濫	2		ラン	みだ(りに)·みだ(りがましい)	excessive; overflow; spread out	濫用
+覽	2	覧	ラン	み(る)	perusal; see	觀覽
+廊	2		ロウ		corridor; hall; tower	行廊
+掠	2		リャク·リョウ	かす(める)·かす(る)·かす(れる)	pillage; rob; graze; skim	掠奪
+略	2		リャク	ほぼ·はぶ(く)·おか(す)·おさ(める)·はかりごと	abbreviation; omission; outline; shorten	大略
+梁	2		リョウ	はり·うつばり·うちばり·やな·はし	weir; fish trap; beam; girder	橋梁
+糧	2		リョウ·ロウ	かて	provisions; food; bread	食糧
+諒	2		リョウ	あきら(か)·まことに	fact; reality; understand; appreciate	諒解
+勵	2	励	レイ	はげ(む)·はげ(ます)	encourage; be diligent; inspire	奬勵
+慮	2		リョ	おもんぱく(る)·おもんぱか(る)	prudence; thought; concern; consider	配慮
+麗	2		レイ	うるわ(しい)·うら(らか)	lovely; beautiful; graceful; resplendent	秀麗
+曆	2	暦	レキ·リャク	こよみ	calendar; almanac	陽曆
+憐	2		レン	あわ(れむ)·あわ(れ)	pity; have mercy; sympathise; compassion	憐憫
+戀	2	恋	レン	こ(う)·こい·こい(しい)	romance; in love; yearn for; miss	戀愛
+聯	2		レン	つら(なる)·つら(ねる)	party; gang; clique	聯合
+蓮	2		レン	はす·はちす	lotus	睡蓮
+鍊	2	錬	レン	ね(る)	tempering; refine; drill; train	鍊習
+劣	2		レツ	おと(る)	inferiority; be inferior to; be worse	劣性
+裂	2		レツ	さ(く)·さ(ける)	split; rend; tear	分裂
+廉	2		レン		bargain; reason; charge; suspicion	低廉
+獵	2	猟	リョウ	かり·か(る)	game-hunting; shooting; game; bag	獵奇
+嶺	2		レイ·リョウ	みね	peak; summit	嶺南
+零	2		レイ	ぜろ·こぼ(す)·こぼ(れる)	zero; spill; overflow; nothing	零上
+靈	2	霊	レイ·リョウ	たま	spirits; soul	幽靈
+隷	2		レイ	したが(う)·しもべ	slave; servant; prisoner; criminal	隷屬
+爐	2	炉	ロ	いろり	hearth; furnace; kiln; reactor	暖爐
+祿	2	禄	ロク	さいわ(い)·ふち	fief; allowance; pension; grant	貫祿
+錄	2	録	ロク	しる(す)·と(る)	record	登錄
+鹿	2		ロク	しか·か	deer	鹿角
+弄	2		ロウ·ル	いじく(る)·ろう(する)·いじ(る)·ひねく(る)·たわむ(れる)	play with; tamper; trifle with	戲弄
+賴	2	頼	ライ	たの(む)·たの(もしい)·たよ(る)	trust; request	信賴
+雷	2		ライ	かみなり·いかずち·いかづち	thunder; lightning bolt	雷聲
+了	2		リョウ		complete; finish	修了
+僚	2		リョウ		colleague; official; companion	同僚
+龍	2	竜	リュウ·リョウ·ロウ	たつ·いせ	dragon; imperial	龍王
+屢	2		ル	しばしば	frequently; often; again & again	屢次
+樓	2	楼	ロウ	たかどの	watchtower; lookout; high building	樓閣
+淚	2	涙	ルイ·レイ	なみだ	tears; sympathy	催淚彈
+漏	2		ロウ	も(る)·も(れる)·も(らす)	leak; escape; time	漏籍
+累	2		ルイ		accumulate; involvement; trouble; tie up	連累
+類	2		ルイ	たぐ(い)	sort; kind; variety; class	分類
+輪	2		リン	わ	wheel; ring; circle; link	輪姦
+栗	2		リツ·リ	くり·おののく	chestnut	李栗谷
+率	2		ソツ·リツ·シュツ	ひき(いる)	ratio; rate; proportion; %	率直
+隆	2		リュウ		hump; high; noble; prosperity	隆盛
+陵	2		リョウ	みささぎ	mausoleum; imperial tomb; mound; hill	陵辱
+吏	2		リ		officer; an official	官吏
+履	2		リ	は(く)	perform; complete; footgear; shoes	履行
+梨	2		リ	なし	pear tree	梨花
+裏	2		リ	うら	back; amidst; in; reverse	裏面
+離	2		リ	はな(れる)·はな(す)	detach; separation; disjoin; digress	分離
+鄰	2		リン	とな(る)·となり	neighbor; neighborhood	鄰接
+臨	2		リン	のぞ(む)	look to; face; meet; confront	臨時
+磨	2		マ	みが(く)·す(る)	grind; polish; scour; improve	磨滅
+麻	2		マ·マア	あさ	hemp; flax; numb	大麻草
+幕	2		マク·バク	とばり	curtain; bunting; act of play	字幕
+漠	2		バク		vague; obscure; desert; wide	漠然
+慢	2		マン		ridicule; laziness	慢性
+漫	2		マン	みだり(に)·そぞ(ろ)	cartoon; involuntarily; unrestrained; in spite of oneself	漫畫
+妄	2		モウ·ボウ	みだ(りに)	delusion; unnecessarily; without authority; reckless	妄動
+罔	2		モウ·ボウ	あみ·しい(る)·ない	net	罔測
+茫	2		ボウ	とお(い)	wide; extensive	茫然
+埋	2		マイ	う(める)·う(まる)·う(もれる)·うず(める)·うず(まる)	bury; be filled up; embedded	埋藏
+媒	2		バイ	なこうど	mediator; go-between	媒體
+梅	2		バイ	うめ	plum	梅實
+脈	2		ミャク	すじ	vein; pulse; hope	山脈
+孟	2		モウ·ボウ·ミョウ	かしら	chief; beginning	孟浪
+猛	2		モウ		fierce; rave; rush; become furious	勇猛
+盟	2		メイ		alliance; oath	同盟
+盲	2		モウ	めくら	blind; blind man; ignoramus	盲目
+綿	2		メン	わた	cotton	綿密
+滅	2		メツ	ほろ(びる)·ほろ(ぶ)·ほろ(ぼす)	destroy; ruin; overthrow; perish	滅亡
+冥	2		メイ·ミョウ	くら(い)	dark	冥想
+銘	2		メイ		inscription; signature (of artisan)	碑銘
+侮	2		ブ	あなど(る)·あなず(る)	scorn; despise; make light of; contempt	侮辱
+冒	2		ボウ	おか(す)	risk; face; defy; dare	冒險
+募	2		ボ	つの(る)	recruit; campaign; gather (contributions); enlist	募金
+慕	2		ボ	した(う)	pining; yearn for; love dearly; adore	追慕
+某	2		ボウ	それがし·なにがし	so-and-so; one; a certain; that person	某種
+模	2		モ·ボ		imitation; copy; mock	模樣
+謀	2		ボウ·ム	はか(る)·たばか(る)·はかりごと	conspire; cheat; impose on; plan	謀議
+貌	2		ボウ·バク	かたち·かたどる	form; appearance; countenance	外貌
+牧	2		ボク	まき	breed; care for; shepherd; feed	牧師
+睦	2		ボク·モク	むつ(まじい)·むつ(む)·むつ(ぶ)	intimate; friendly; harmonious	親睦
+沒	2	没	ボツ·モツ	おぼ(れる)·しず(む)·ない	drown; sink; hide; fall into	沈沒
+夢	2		ム·ボウ	ゆめ·ゆめ(みる)·くら(い)	dream; vision; illusion	惡夢
+蒙	2		モウ·ボウ	こうむ(る)·おお(う)·くら(い)	ignorance; darkness; get; receive	蒙古
+墓	2		ボ	はか	grave; tomb	墓地
+廟	2		ビョウ·ミョウ	たまや·みたまや·やしろ	mausoleum; shrine; palace	宗廟
+苗	2		ビョウ·ミョウ	なえ	seedling; sapling; shoot	苗木
+貿	2		ボウ		trade; exchange	貿易
+霧	2		ム·ボウ·ブ	きり	fog; mist	雲霧
+默	2	黙	モク·ボク	だま(る)·もだ(す)	silence; become silent; stop speaking; leave as is	默默
+微	2		ビ	かす(か)	delicate; minuteness; insignificance	微細
+眉	2		ビ·ミ	まゆ	eyebrow	白眉
+迷	2		メイ	まよ(う)	astray; be perplexed; in doubt; lost	迷信
+憫	2		ビン·ミン	あわれ(む)·うれ(える)	anxiety; mercy	憐憫
+敏	2		ビン	さとい	cleverness; agile; alert	過敏
+蜜	2		ミツ·ビツ		honey; nectar; molasses	蜜月
+博	2		ハク·バク		Dr.; command; esteem; win acclaim	博士
+拍	2		ハク·ヒョウ		clap; beat (music)	拍手
+泊	2		ハク	と(まる)·と(める)	overnight stay; put up at; ride at anchor	宿泊
+薄	2		ハク	うす(い)·うす(める)·うす(まる)·うす(らぐ)·うす(れる)	dilute; thin; weak (tea); pampas grass	薄荷
+迫	2		ハク	せま(る)	urge; force; imminent; spur on	強迫
+伴	2		ハン·バン	ともな(う)	consort; accompany; bring with; companion	同伴
+叛	2		ハン·ホン	そむ(く)	disobey; defy; go back on; rebel	背叛
+班	2		ハン		squad; corps; unit; group	班長
+盤	2		バン		tray; shallow bowl; platter; tub	中盤
+般	2		ハン		carrier; carry; all; general	一般
+返	2		ヘン	かえ(す)·かえ(る)	return; answer; fade; repay	返送
+拔	2	抜	バツ·ハツ·ハイ	ぬ(く)·ぬ(き)·ぬ(ける)·ぬ(かす)·ぬ(かる)	slip out; extract; pull out; pilfer	選拔
+髮	2	髪	ハツ	かみ	hair of the head	理髮
+倣	2		ホウ	なら(う)	emulate; imitate	模倣
+傍	2		ボウ	かたわ(ら)·わき·はた·そば	bystander; side; besides; while	傍觀
+妨	2		ボウ	さまた(げる)	disturb; prevent; hamper; obstruct	無妨
+芳	2		ホウ	かんば(しい)	perfume; balmy; favorable; fragrant	芳年
+邦	2		ホウ	くに	home country; country; Japan	東邦
+倍	2		バイ		double; twice; times; fold	倍數
+培	2		バイ	つちか(う)	cultivate; foster	培養
+排	2		ハイ		repudiate; exclude; expel; reject	排球
+背	2		ハイ	せ·せい·そむ(く)·そむ(ける)	stature; height; back; behind	背景
+輩	2		ハイ	やから·やかい·ともがら	comrade; fellow; people; companions	後輩
+配	2		ハイ	くば(る)	distribute; spouse; exile; rationing	配送
+伯	2		ハク		chief; count; earl; uncle	伯仲
+煩	2		ハン·ボン	わずら(う)·わずら(わす)·うるさ(がる)·うるさ(い)	anxiety; trouble; worry; pain	煩雜
+繁	2		ハン	しげ(る)·しげ(く)	luxuriant; thick; overgrown; frequency	繁華
+飜	2	翻	ホン·ハン	ひるがえ(る)·ひるがえ(す)	flip; turn over; wave; flutter	飜譯
+罰	2		バツ·バチ·ハツ	ばっ(する)	penalty; punishment	處罰
+犯	2		ハン·ボン	おか(す)	crime; sin; offense	犯人
+範	2		ハン		pattern; example; model	模範
+壁	2		ヘキ	かべ	wall; lining (stomach); fence	壁紙
+碧	2		ヘキ·ヒャク		blue; green	碧眼
+辨	2		ベン·ヘン	わきま(える)·わ(ける)·はなびら·あらそ(う)	discrimination; dispose of; distinguish	辨明
+辯	2		ベン·ヘン	わきま(える)·わ(ける)·はなびら·あらそ(う)	speech; dialect	答辯
+邊	2	辺	ヘン	あた(り)·ほと(り)	environs; boundary; border; vicinity	周邊
+屛	2	屏	ヘイ·ビョウ	おお(う)·しりぞ(く)·びょう(ぶ)	wall; fence	屛風
+竝	2	並	ヘイ·ホウ	な(み)·なみ·なら(べる)·なら(ぶ)·なら(びに)	row; and; besides; as well as	竝行
+寶	2	宝	ホウ	たから	treasure; wealth; valuables	寶物
+普	2		フ	あまね(く)·あまねし	universal; wide(ly); generally; Prussia	普通
+補	2		ホ	おぎな(う)	supplement; supply; make good; offset	候補
+譜	2		フ		musical score; music; note; staff	年譜
+卜	2		ボク	うらな(う)·うらない	divining; fortune-telling; divination or katakana to radical (no. 25)	卜債
+腹	2		フク	はら	abdomen; belly; stomach	腹痛
+複	2		フク		duplicate; double; compound; multiple	複雜
+覆	2		フク	おお(う)·くつがえ(す)·くつがえ(る)	capsize; cover; shade; mantle	飜覆
+封	2		フウ·ホウ		seal; closing	封紙
+峯	2		ホウ	みね·ね	peak; summit	巨峯
+蜂	2		ホウ	はち	bee; wasp; hornet	蜂起
+鳳	2		ホウ·フウ		male mythical bird	鳳仙花
+付	2		フ	つ(ける)·つ(け)·つ(く)·つ(き)	adhere; attach; refer to; append	貸付
+副	2		フク		vice-; assistant; aide; duplicate	副賞
+府	2		フ		borough; urban prefecture; govt office; representative body	政府
+符	2		フ		token; sign; mark; tally	符籍
+簿	2		ボ		register; record book	置簿
+腐	2		フ	くさ(る)·くさ(れる)·くさ(れ)·くさ(らす)·くさ(す)	rot; decay; sour	腐敗
+負	2		フ	ま(ける)·ま(かす)·お(う)	defeat; negative; -; minus	負傷
+賦	2		フ·ブ		levy; ode; prose; poem	割賦
+赴	2		フ	おもむ(く)	proceed; get; become; tend	赴任
+附	2		フ	つ(ける)·つ(く)	affixed; attach; refer to; append	添附
+墳	2		フン		tomb; mound	古墳
+奔	2		ホン	はし(る)	run; bustle	奔走
+奮	2		フン	ふる(う)	stirred up; be invigorated; flourish	奮鬪
+憤	2		フン	いきどお(る)	aroused; resent; be indignant; anger	憤慨
+粉	2		フン	デシメートル·こ·こな	flour; powder; dust	粉食
+紛	2		フン	まぎ(れる)·まぎ(らす)·まぎ(らわす)·まぎ(らわしい)	distract; be mistaken for; go astray; divert	紛失
+拂	2	払	フツ·ヒツ·ホツ	はら(う)	pay; clear out; prune; banish	支拂
+崩	2		ホウ	くず(れる)·くず(す)	crumble; die; demolish; level	崩壞
+卑	2		ヒ	いや(しい)·いや(しむ)·いや(しめる)	lowly; base; vile; vulgar	卑下
+妃	2		ヒ	きさき	queen; princess	王妃
+婢	2		ヒ	はしため	maidservant	奴婢
+批	2		ヒ		criticism; strike	批評
+碑	2		ヒ	いしぶみ	tombstone; monument	碑石
+祕	2	秘	ヒ	ひ(める)·ひそ(か)·かく(す)	secret; conceal	神祕
+肥	2		ヒ	こ(える)·こえ·こ(やす)·こ(やし)·ふと(る)	fertilizer; get fat; fertile; manure	肥滿
+費	2		ヒ	つい(やす)·つい(える)	expense; cost; spend; consume	消費
+賓	2		ヒン	まろうど·したがう	V.I.P.; guest	貴賓
+頻	2		ヒン	しき(りに)	repeatedly; recur	頻繁
+聘	2		ヘイ	へい(する)·と(う)·め(す)	invite	招聘
+似	2		ジ	に(る)·ひ(る)	becoming; resemble; counterfeit; imitate	類似
+司	2		シ	つかさど(る)	director; official; govt office; rule	上司
+寫	2	写	シャ·ジャ	うつ(す)·うつ(る)·うつ(し)	copy; be photographed; describe	複寫
+捨	2		シャ	す(てる)	discard; throw away; abandon; resign	取捨
+斜	2		シャ	なな(め)·はす	diagonal; slanting; oblique	傾斜
+斯	2		シ	か·こう·か(く)·この·これ	this; thus; such; verbal pause	斯界
+査	2		サ		investigate	搜査
+沙	2		サ·シャ	すな·よなげる	sand	沙漠
+祀	2		シ	まつ(る)·まつり	enshrine; worship	祭祀
+社	2		シャ	やしろ	company; firm; office; association	社會
+蛇	2		ジャ·ダ·イ·ヤ	へび	snake; serpent; hard drinker	毒蛇
+詐	2		サ	いつわ(る)	lie; falsehood; deceive; pretend	詐稱
+詞	2		シ	ことば	part of speech; words; poetry	臺詞
+賜	2		シ	たまわ(る)·たま(う)·たも(う)	grant; gift; boon; results	下賜
+辭	2	辞	ジ	や(める)·いな(む)	resign; word; term; expression	辭表
+邪	2		ジャ	よこし(ま)	wicked; injustice; wrong	邪敎
+削	2		サク	けず(る)·はつ(る)·そ(ぐ)	plane; sharpen; whittle; pare	削除
+朔	2		サク	ついたち	conjunction (astronomy); first day of month; north	朔風
+像	2		ゾウ		statue; picture; image; figure	現像
+償	2		ショウ	つぐな(う)	reparation; make up for; recompense; redeem	報償
+嘗	2		ショウ·ジョウ	かつ(て)·こころ(みる)·な(める)	once; before; formerly; ever	
+床	2		ショウ	とこ·ゆか	bed; counter for beds; floor; padding	着床
+桑	2		ソウ	くわ	mulberry	桑田碧海
+狀	2	状	ジョウ		status quo; conditions; circumstances; form	答狀
+祥	2		ショウ	さいわ(い)·きざ(し)·よ(い)·つまび(らか)	auspicious; happiness; blessedness; good omen	發祥
+裳	2		ショウ	も·もすそ	skirt	衣裳
+詳	2		ショウ	くわ(しい)·つまび(らか)	detailed; full; minute; accurate	昭詳
+象	2		ショウ·ゾウ	かたど(る)	elephant; pattern after; imitate; image	現象
+塞	2		ソク·サイ	ふさ(ぐ)·とりで·み(ちる)	close; shut; cover; block	語塞
+索	2		サク		cord; rope; searching; inquiring	檢索
+庶	2		ショ		commoner; all; bastard	庶民
+徐	2		ジョ	おもむ(ろに)	gradually; slowly; deliberately; gently	徐徐
+恕	2		ジョ·ショ	ゆる(す)	excuse; tolerate; forgive	容恕
+敍	2	叙	ジョ	つい(ず)·ついで	confer; relate; narrate; describe	敍述
+緖	2	緒	ショ·チョ	お·いとぐち	thong; beginning; inception; end	情緖
+署	2		ショ		signature; govt office; police station	署名
+誓	2		セイ	ちか(う)	vow; swear; pledge	誓約
+逝	2		セイ	ゆ(く)·い(く)	departed; die	逝去
+析	2		セキ		chop; divide; tear; analyze	分析
+釋	2	釈	シャク·セキ	とく·す(てる)·ゆる(す)	explanation	解釋
+宣	2		セン	のたま(う)	proclaim; say; announce	宣言
+旋	2		セン	め(ぐる)·いばり	rotation; go around	旋回
+禪	2	禅	ゼン·セン	しずか·ゆず(る)	Zen; silent meditation	禪師
+攝	2	摂	セツ·ショウ	おさ(める)·かね(る)·と(る)	vicarious; surrogate; act in addition to; take in	攝氏
+涉	2	渉	ショウ	わた(る)	ford; go cross; transit; ferry	干涉
+召	2		ショウ	め(す)	seduce; call; send for; wear	召集
+掃	2		ソウ·シュ	は(く)	sweep; brush	一掃
+昭	2		ショウ		shining; bright	昭詳
+燒	2	焼	ショウ	や(く)·や(き)·や(ける)	bake; burning	全燒
+疏	2		ソ·ショ	あら(い)·うと(い)·うと(む)·とお(る)·とお(す)	pass through; note; commentary; estrangement	過疏
+蔬	2		ソ·ショ	あおもの	greens; vegetables	菜蔬
+蘇	2		ソ·ス	よみがえ(る)	be resuscitated; revived; perilla; shiso	蘇生
+訴	2		ソ	うった(える)	accusation; sue; complain of pain; appeal to	告訴
+騷	2	騒	ソウ	さわ(ぐ)·うれい·さわ(がしい)	boisterous; make noise; clamor; disturb	騷音
+屬	2	属	ゾク·ショク	さかん·つく·やから	belong; genus; subordinate official; affiliated	屬性
+束	2		ソク	たば·たば(ねる)·つか·つか(ねる)	bundle; sheaf; ream; tie in bundles	約束
+粟	2		ゾク·ショク·ソク	あわ·もみ	millet	
+損	2		ソン	そこ(なう)·そこな(う)·そこ(ねる)	damage; loss; disadvantage; hurt	損害
+訟	2		ショウ		sue; accuse	訴訟
+誦	2		ショウ·ジュ·ズ	とな(える)·よ(む)	recite; chant	暗誦
+頌	2		ショウ·ジュ·ヨウ	かたち·たた(える)·ほめ(る)	eulogy	頌歌
+刷	2		サツ	す(る)·は(く)	printing; print; brush	印刷
+鎖	2		サ	くさり·とざ(す)	chain; irons; connection	連鎖
+囚	2		シュウ	とら(われる)	captured; criminal; arrest; catch	囚衣
+垂	2		スイ	た(れる)·た(らす)·た(れ)·なんなんと(す)	droop; suspend; hang; slouch	垂直
+帥	2		スイ		commander; leading troops; governor	將帥
+搜	2	捜	ソウ·シュ·シュウ	さが(す)	search; look for; locate	搜索
+殊	2		シュ	こと	particularly; especially; exceptionally	優殊
+獸	2	獣	ジュウ	けもの·けだもの	animal; beast	野獸
+睡	2		スイ	ねむ(る)·ねむ(い)	drowsy; sleep; die	昏睡
+輸	2		ユ·シュ		transport; send; be inferior	輸入
+遂	2		スイ	と(げる)·つい(に)	consummate; accomplish; attain; commit (suicide)	遂行
+隨	2	随	ズイ	まにま(に)·したが(う)	follow; though; notwithstanding; while	隨時
+需	2		ジュ		demand; request; need	需要
+孰	2		ジュク	いずれ·たれ	which; how; who	孰是孰非
+熟	2		ジュク	う(れる)	mellow; ripen; mature; acquire skill	成熟
+肅	2	粛	シュク·スク	つつし(む)	solemn; quietly; softly	嚴肅
+巡	2		ジュン	めぐ(る)·めぐ(り)	patrol; go around; circumference	巡警
+循	2		ジュン		sequential; follow	循環
+旬	2		ジュン·シュン		decameron; ten-day period; season (for specific products)	上旬
+殉	2		ジュン		martyrdom; follow by resigning	殉敎
+瞬	2		シュン	またた(く)·まじろ(ぐ)	wink; blink; twinkle	瞬間
+脣	2		シン	くちびる	lip	脣亡齒寒
+術	2		ジュツ	すべ	art; technique; skill; means	技術
+述	2		ジュツ	の(べる)	mention; state; speak; relate	陳述
+濕	2	湿	シツ·シュウ	しめ(る)·しめ(す)·うるお(う)·うるお(す)	damp; wet; moist	濕氣
+襲	2		シュウ	おそ(う)·かさ(ね)	attack; advance on; succeed to; pile	強襲
+僧	2		ソウ		Buddhist priest; monk	僧服
+昇	2		ショウ	のぼ(る)	rise up	上昇
+侍	2		ジ·シ	さむらい·はべ(る)	waiter; samurai; wait upon; serve	侍女
+矢	2		シ	や	dart; arrow	弓矢
+息	2		ソク	いき	breath; respiration; son; interest (on money)	休息
+飾	2		ショク	かざ(る)·かざ(り)	decorate; ornament; adorn; embellish	裝飾
+伸	2		シン	の(びる)·の(ばす)·の(べる)·の(す)	expand; stretch; extend; lengthen	伸張
+愼	2	慎	シン	つつし(む)·つつ(ましい)·つつし·つつし(み)	humility; be careful; discreet; prudent	愼重
+晨	2		シン	あした·とき·あさ	morning; early	昏定晨省
+審	2		シン	つまび(らか)·つぶさ(に)	hearing; judge; trial	審査
+尋	2		ジン	たず(ねる)·ひろ	inquire; fathom; look for	尋常
+雙	2	双	ソウ	ふた·たぐい·ならぶ·ふたつ	pair; set; comparison; counter for pairs	無雙
+亞	2	亜	ア	つ(ぐ)	Asia; rank next; come after; -ous	亞鉛
+牙	2		ガ·ゲ	きば·は	tusk; fang; tusk radical (no. 92)	象牙
+芽	2		ガ	め	bud; sprout; spear; germ	發芽
+雅	2		ガ	みや(び)	gracious; elegant; graceful; refined	優雅
+餓	2		ガ	う(える)	starve; hungry; thirst	餓死
+岳	2		ガク	たけ	point; peak; mountain	山岳
+岸	2		ガン	きし	beach	海岸
+雁	2		ガン	かり·かりがね	wild goose	雁行
+謁	2		エツ		audience; audience (with king)	拜謁
+壓	2	圧	アツ·エン·オウ	お(す)·へ(す)·おさ(える)·お(さえる)	pressure; push; overwhelm; oppress	壓力
+押	2		オウ	お(す)·お(さえる)·おさ(える)	push; stop; check; subdue	押收
+央	2		オウ		center; middle	中央
+殃	2		オウ·ヨウ	わざわい	misfortune; disaster; calamity	災殃
+涯	2		ガイ	はて	horizon; shore; limit; bound	生涯
+厄	2		ヤク		unlucky; misfortune; bad luck; disaster	厄運
+額	2		ガク	ひたい	forehead; tablet; plaque; framed picture	金額
+耶	2		ヤ·ジャ	か	question mark	加耶
+躍	2		ヤク	おど(る)	leap; dance; skip	活躍
+壤	2	壌	ジョウ	つち	lot; earth; soil	土壤
+楊	2		ヨウ	やなぎ	willow	楊貴妃
+樣	2	様	ヨウ·ショウ	さま·さん	Esq.; way; manner; situation	樣式
+御	2		ギョ·ゴ	おん·お·み	honorable; manipulate; govern	制御
+抑	2		ヨク	おさ(える)	repress; well; now; in the first place	抑壓
+焉	2		エン	いずく(んぞ)·ここに·これ	how; why; then	終焉
+予	2		ヨ·シャ	あらかじ(め)	beforehand; previous; myself; I	
+輿	2		ヨ	かご·こし	palanquin; bier; public opinion; the earth	喪輿
+域	2		イキ		range; region; limits; stage	地域
+役	2		ヤク·エキ		duty; war; campaign; drafted labor	代役
+疫	2		エキ·ヤク		epidemic	免疫
+譯	2	訳	ヤク	わけ	translate; reason; circumstance; case	通譯
+驛	2	駅	エキ		station	驛前
+宴	2		エン	うたげ	banquet; feast; party	宴會
+延	2		エン	の(びる)·の(べる)·の(べ)·の(ばす)	prolong; stretching	延期
+沿	2		エン	そ(う)	run alongside; follow along; run along; lie along	沿岸
+演	2		エン		performance; act; play; render	演劇
+燃	2		ネン	も(える)·も(やす)·も(す)	burn; blaze; glow	燃燒
+燕	2		エン	つばめ·つばくら·つばくろ	swallow (bird)	燕尾服
+緣	2	縁	エン·-ネン	ふち·ふち(どる)·ゆかり·よすが·へり	affinity; relation; connection; edge	緣分
+軟	2		ナン	やわ(らか)·やわ(らかい)	soft	軟豆
+鉛	2		エン	なまり	lead	鉛筆
+閱	2	閲	エツ	けみ(する)	review; inspection; revision	檢閱
+染	2		セン	そ(める)·そ(まる)·し(みる)·し(み)	dye; color; paint; stain	汚染
+鹽	2	塩	エン	しお	salt	食鹽
+影	2		エイ	かげ	shadow; silhouette; phantom	影響
+映	2		エイ	うつ(る)·うつ(す)·は(える)	reflect; reflection; projection	映像
+泳	2		エイ	およ(ぐ)	swim	背泳
+營	2	営	エイ	いとな(む)·いとな(み)	camp; perform; build; conduct (business)	經營
+詠	2		エイ	よ(む)·うた(う)	recitation; poem; song; composing	詠歎
+譽	2	誉	ヨ	ほま(れ)·ほ(める)	reputation; praise; honor; glory	名譽
+銳	2	鋭	エイ	するど(い)	pointed; sharpness; edge; weapon	尖銳
+豫	2	予	ヨ·シャ	あらかじ(め)	beforehand; previous; myself; I	豫習
+傲	2		ゴウ	おご(る)·あなど(る)	be proud	傲慢
+嗚	2		ウ·オ	ああ	weep; ah; alas	嗚呼
+娛	2	娯	ゴ		recreation; pleasure	娛樂
+汚	2		オ	けが(す)·けが(れる)·けが(らわしい)·よご(す)·よご(れる)	dirty; pollute; disgrace; rape	汚水
+獄	2		ゴク		prison; jail	地獄
+擁	2		ヨウ		hug; embrace; possess; protect	擁護
+翁	2		オウ	おきな	venerable old man	老翁
+緩	2		カン	ゆる(い)·ゆる(やか)·ゆる(む)·ゆる(める)	slacken; loosen; relax; lessen	緩行
+畏	2		イ	おそ(れる)·かしこま(る)·かしこ·かしこ(し)	fear; majestic; graciously; be apprehensive	敬畏
+搖	2	揺	ヨウ	ゆ(れる)·ゆ(る)·ゆ(らぐ)·ゆ(るぐ)·ゆ(する)	swing; shake; sway; rock	動搖
+腰	2		ヨウ	こし	loins; hips; waist; low wainscoting	腰痛
+謠	2	謡	ヨウ	うた(い)·うた(う)	song; sing; ballad; noh chanting	童謠
+遙	2	遥	ヨウ	はる(か)	far off; distant; long ago	遙遠
+慾	2		ヨク		covetousness; greed; passion; desire	食慾
+辱	2		ジョク	はずかし(める)	embarrass; humiliate; shame	恥辱
+庸	2		ヨウ		commonplace; ordinary; employment	登庸
+偶	2		グウ	たま	accidentally; even number; couple; man & wife	偶然
+優	2		ユウ·ウ	やさ(しい)·すぐ(れる)·まさ(る)	tenderness; excel; surpass; actor	優勝
+愚	2		グ	おろ(か)	foolish; folly; absurdity; stupid	愚弄
+羽	2		ウ	は·わ·はね	feathers; counter for birds, rabbits	羽毛
+郵	2		ユウ		mail; stagecoach stop	郵票
+韻	2		イン		rhyme; elegance; tone	音韻
+員	2		イン		employee; member; number; the one in charge	會員
+援	2		エン		abet; help; save	救援
+源	2		ゲン	みなもと	source; origin	資源
+院	2		イン		Inst.; institution; temple; mansion	入院
+越	2		エツ·オツ	こ(す)·こ(える)	surpass; cross over; move to; exceed	移越
+僞	2	偽	ギ·カ	いつわ(る)·にせ·いつわ(り)	falsehood; lie; deceive; pretend	僞裝
+圍	2	囲	イ	かこ(む)·かこ(う)·かこ(い)	surround; besiege; store; paling	周圍
+委	2		イ	ゆだ(ねる)	committee; entrust to; leave to; devote	委員
+慰	2		イ	なぐさ(める)·なぐさ(む)	consolation; amusement; seduce; cheer	慰勞
+緯	2		イ	よこいと·ぬき	horizontal; woof; left & right; (parallels of) latitude	經緯
+胃	2		イ		stomach; paunch; crop; craw	胃腸
+衛	2		エイ·エ		defense; protection	衛星
+謂	2		イ	い(う)·いい·おも(う)·いわゆる	reason; origin; history; oral tradition	所謂
+違	2		イ	ちが(う)·ちが(い)·ちが(える)·たが(う)·たが(える)	difference; differ	違反
+乳	2		ニュウ	ちち·ち	milk; breasts	豆乳
+儒	2		ジュ		Confucian	儒敎
+幽	2		ユウ	ふか(い)·かす(か)·くら(い)·しろ(い)	seclude; confine to a room; deep; profound	幽靈
+悠	2		ユウ		permanence; distant; long time; leisure	悠悠
+惟	2		イ·ユイ	おも(んみる)·これ·おも(うに)	consider; reflect; think	惟一
+愈	2		ユ	いよいよ·まさ(る)	be superior; heal; more and more; increasingly	
+維	2		イ		fiber; tie; rope	維新
+裕	2		ユウ		abundant; rich; fertile	富裕
+誘	2		ユウ	さそ(う)·いざな(う)	entice; lead; tempt; invite	誘惑
+潤	2		ジュン	うるお(う)·うるお(す)·うる(む)	wet; be watered; profit by; receive benefits	潤色
+閏	2		ジュン	うるう	intercalation; illegitimate throne	閏年
+隱	2	隠	イン·オン	かく(す)·かく(し)·かく(れる)·よ(る)	conceal; hide; cover	隱蔽
+淫	2		イン	ひた(す)·ほしいまま·みだ(ら)·みだ(れる)·みだり	lewdness; licentiousness	淫亂
+凝	2		ギョウ	こ(る)·こ(らす)·こご(らす)·こご(らせる)·こご(る)	congeal; freeze; stiff; be absorbed in	凝視
+儀	2		ギ		ceremony; rule; affair; case	禮儀
+宜	2		ギ	よろ(しい)·よろ(しく)	best regards; good	便宜
+疑	2		ギ	うたが(う)	doubt; distrust; be suspicious; question	疑問
+夷	2		イ	えびす·えみし·ころ(す)·たい(らげる)	barbarian; savage; Ainu	東夷
+翼	2		ヨク	つばさ	wing; plane; flank	左翼
+姻	2		イン		matrimony; marry	婚姻
+逸	2		イツ	そ(れる)·そ(らす)·はぐ(れる)	deviate; idleness; leisure; miss the mark	逸話
+任	2		ニン	まか(せる)·まか(す)	responsibility; duty; term; entrust to	擔任
+賃	2		チン		fare; fee; hire; rent	賃金
+刺	2		シ	さ(す)·さ(さる)·さ(し)·さし·とげ	thorn; pierce; stab; prick	亂刺
+姿	2		シ	すがた	figure; form; shape	姿態
+恣	2		シ	ほしいまま	selfish; arbitrary	恣意
+紫	2		シ	むらさき	purple; violet	紫朱色
+茲	2		シ·ジ	ここ(に)·し(げる)	here	
+資	2		シ		assets; resources; capital; funds	投資
+爵	2		シャク		baron; peerage; court rank	公爵
+酌	2		シャク	く(む)	bar-tending; serving sake; the host; draw (water)	對酌
+殘	2	残	ザン·サン	のこ(る)·のこ(す)·そこな(う)·のこ(り)	remainder; leftover; balance	殘額
+暫	2		ザン	しばら(く)	temporarily; a while; moment; long time	暫時
+潛	2	潜	セン	ひそ(む)·もぐ(る)·かく(れる)·くぐ(る)·ひそ(める)	submerge; conceal; hide; lower (voice)	潛在
+雜	2	雑	ザツ·ゾウ	まじ(える)·まじ(る)	miscellaneous	雜誌
+丈	2		ジョウ	たけ·だけ	length; ten shaku; measure; Mr.	丈人
+墻	2		ショウ	かき	fence; hedge	墻壁
+奬	2	奨	ショウ·ソウ	すす(める)	exhort; urge; encourage	勸奬
+帳	2		チョウ	とばり	notebook; account book; album; curtain	通帳
+張	2		チョウ	は(る)	counter for bows & stringed instruments; stretch; spread; put up (tent)	出張
+掌	2		ショウ	てのひら·たなごころ	palm of hand; rule; administer; conduct	車掌
+粧	2		ショウ		cosmetics; adorn (one's person)	化粧
+腸	2		チョウ	はらわた·わた	intestines; guts; bowels; viscera	大腸
+臟	2	臓	ゾウ	はらわた	entrails; viscera; bowels	心臟
+莊	2	荘	ソウ·ショウ·チャン	ほうき·おごそ(か)	villa; inn; cottage; feudal manor	莊嚴
+葬	2		ソウ	ほうむ(る)	interment; bury; shelve	埋葬
+藏	2	蔵	ゾウ·ソウ	くら·おさ(める)·かく(れる)	storehouse; hide; own; have	貯藏
+裝	2	装	ソウ·ショウ	よそお(う)·よそお(い)	attire; dress; pretend; disguise	包裝
+障	2		ショウ	さわ(る)	hinder; hurt; harm	故障
+宰	2		サイ		superintend; manager; rule	主宰
+災	2		サイ	わざわ(い)	disaster; calamity; woe; curse	天災
+裁	2		サイ	た(つ)·さば(く)	tailor; judge; decision; cut out (pattern)	裁判
+載	2		サイ	の(せる)·の(る)	ride; board; get on; place	積載
+底	2		テイ	そこ	bottom; sole; depth; bottom price	到底
+抵	2		テイ		resist; reach; touch	抵抗
+寂	2		ジャク·セキ	さび·さび(しい)·さび(れる)·さみ(しい)	loneliness; quietly; mellow; mature	靜寂
+摘	2		テキ	つ(む)	pinch; pick; pluck; trim	指摘
+滴	2		テキ	しずく·したた(る)	drip; drop	點滴
+積	2		セキ	つ(む)·つ(もる)·つ(もり)	volume; product (x*y); acreage; contents	山積
+籍	2		セキ		enroll; domiciliary register; membership	國籍
+績	2		セキ		exploits; achievements; unreeling cocoons	業績
+賊	2		ゾク		burglar; rebel; traitor; robber	義賊
+跡	2		セキ	あと	tracks; mark; print; impression	遺跡
+專	2	専	セン	もっぱ(ら)	specialty; exclusive; mainly; solely	專門
+殿	2		デン·テン	との	Mr.; hall; mansion; palace	殿堂
+轉	2	転	テン	ころ(がる)·ころ(げる)·ころ(がす)·ころ(ぶ)·まろ(ぶ)	revolve; turn around; change	轉機
+切	2		セツ·サイ	き(る)·き(り)·き(れる)·き(れ)	cut; cutoff; be sharp	一切
+折	2		セツ·シャク	お(る)·おり·お(り)·お(れる)	fold; break; fracture; bend	折半
+竊	2	窃	セツ	ぬす(む)·ひそ(か)	stealth; steal; secret; private	竊盜
+占	2		セン	し(める)·うらな(う)	fortune-telling; divining; forecasting; occupy	獨占
+漸	2		ゼン	ようや(く)·やや·ようよ(う)·すす(む)	steadily; gradually advancing; finally; barely	漸漸
+點	2	点	テン	つ(ける)·つ(く)·た(てる)·さ(す)·とぼ(す)	spot; point; mark; speck	點心
+蝶	2		チョウ		butterfly	蝶泳
+亭	2		テイ·チン		pavilion; restaurant; mansion; arbor	亭亭
+廷	2		テイ		courts; imperial court; government office	朝廷
+征	2		セイ		subjugate; attack the rebellious; collect taxes	征服
+整	2		セイ	ととの(える)·ととの(う)	organize; arranging; tune; tone	整理
+程	2		テイ	ほど	extent; degree; law; formula	程度
+訂	2		テイ	ただ(す)	revise; correct; decide	校訂
+制	2		セイ		system; law; rule	制度
+堤	2		テイ	つつみ	dike; bank; embankment	堤防
+提	2		テイ·チョウ·ダイ	さ(げる)	propose; take along; carry in hand	提供
+濟	2	済	サイ·セイ	す(む)·す(まない)·す(ます)·すく(う)·な(す)	settle (debt, etc.); relieve (burden); finish; come to an end	經濟
+際	2		サイ	きわ	occasion; side; edge; verge	實際
+齊	2	斉	セイ·サイ	そろ(う)·ひと(しい)·ひと(しく)·あたる·はやい	adjusted; alike; equal; similar variety of	一齊
+弔	2		チョウ	とむら(う)·とぶら(う)	condolences; mourning; funeral	弔詞
+操	2		ソウ·サン	みさお·あやつ(る)	maneuver; manipulate; operate; steer	體操
+條	2	条	ジョウ·チョウ·デキ	えだ·すじ	article; clause; counter for articles, clauses, paragraphs, etc.; twig	條件
+潮	2		チョウ	しお·うしお	tide; salt water; opportunity	潮流
+照	2		ショウ	て(る)·て(らす)·て(れる)	illuminate; shine; compare; bashful	照明
+燥	2		ソウ	はしゃ(ぐ)	parch; dry up	乾燥
+租	2		ソ		tariff; crop tax; borrowing	租稅
+組	2		ソ	く(む)·くみ	association; braid; plait; construct	組織
+拙	2		セツ	つたな(い)	bungling; clumsy; unskillful	拙稿
+縱	2	縦	ジュウ	たて	vertical; length; height; self-indulgent	縱的
+佐	2		サ		assistant; help	補佐
+座	2		ザ	すわ(る)	squat; seat; cushion; gathering	座席
+周	2		シュウ	まわ(り)	circumference; circuit; lap	一周
+奏	2		ソウ	かな(でる)	play music; speak to a ruler; complete	演奏
+州	2		シュウ·ス	す	state; province	全州
+柱	2		チュウ	はしら	pillar; post; cylinder; support	四柱
+株	2		シュ	かぶ	stocks; stump; shares; stock	株式
+洲	2		シュウ·ス	しま	continent; sandbar; island; country	美洲
+珠	2		シュ	たま	pearl; gem; jewel	眞珠
+舟	2		シュウ	ふね	boat; ship	一葉片舟
+鑄	2	鋳	チュウ·イ·シュ·シュウ	い(る)	casting; mint	鑄貨
+俊	2		シュン		sagacious; genius; excellence	俊秀
+準	2		ジュン	じゅん(じる)·じゅん(ずる)·なぞら(える)·のり·ひと(しい)	semi-; correspond to; proportionate to; conform	標準
+遵	2		ジュン		abide by; follow; obey; learn	遵守
+仲	2		チュウ	なか	go-between; relationship	仲裁
+憎	2		ゾウ	にく(む)·にく(い)·にく(らしい)·にく(しみ)	hate; detest	憎惡
+症	2		ショウ		symptoms; illness	症狀
+蒸	2		ジョウ·セイ	む(す)·む(れる)·む(らす)	steam; heat; sultry; foment	蒸發
+贈	2		ゾウ·ソウ	おく(る)	presents; send; give to; award to	寄贈
+智	2		チ		wisdom; intellect; reason	智慧
+池	2		チ	いけ	pond; cistern; pool; reservoir	乾電池
+誌	2		シ		document; records	校誌
+遲	2	遅	チ	おく(れる)·おく(らす)·おそ(い)	slow; late; back; later	遲滯
+織	2		ショク·シキ	お(る)·お(り)·おり	weave; fabric	織物
+職	2		ショク·ソク		post; employment; work	職員
+振	2		シン	ふ(る)·ふ(れる)·ふ(るう)	shake; wave; wag; swing	振動
+珍	2		チン	めずら(しい)·たから	rare; curious; strange	珍味
+鎭	2	鎮	チン	しず(める)·しず(まる)·おさえ	tranquilize; ancient peace-preservation centers	鎭靜
+陣	2		ジン		camp; battle array; ranks; position	陣頭
+陳	2		チン	ひ(ねる)	exhibit; state; relate; explain	陳情
+震	2		シン	ふる(う)·ふる(える)·ふる(わせる)·ふる(わす)	quake; shake; tremble; quiver	地震
+姪	2		テツ·チツ·ジチ·イツ	めい·おい	niece	姪婦
+疾	2		シツ	はや(い)	rapidly	疾病
+秩	2		チツ		regularity; salary; order	秩序
+徵	2	徴	チョウ·チ	しるし	indications; sign; omen; symptom	象徵
+懲	2		チョウ	こ(りる)·こ(らす)·こ(らしめる)	penal; chastise; punish; discipline	懲役
+差	2		サ	さ(す)·さ(し)	distinction; difference; variation; discrepancy	差異
+捉	2		ソク·サク	とら(える)	catch; capture	捕捉
+錯	2		サク·シャク		confused; mix; be in disorder	錯覺
+讚	2	讃	サン	ほ(める)·たた(える)	praise; title on a picture	稱讚
+贊	2	賛	サン	たす(ける)·たた(える)	approve; praise; title or inscription on picture; assist	贊成
+慘	2	惨	サン·ザン	みじ(め)·いた(む)·むご(い)	wretched; disaster; cruelty; harsh	慘事
+慙	2		ザン	はじ·はじ(る)	ashamed; humiliated; shameful	慙愧
+倉	2		ソウ	くら	godown; warehouse; storehouse; cellar	穀倉
+創	2		ソウ·ショウ	つく(る)·はじ(める)·きず·けず(しける)	genesis; wound; injury; hurt	創造
+暢	2		チョウ	のび(る)	stretch	流暢
+蒼	2		ソウ	あお(い)	blue; pale	蒼然
+債	2		サイ		bond; loan; debt	公債
+彩	2		サイ	いろど(る)	coloring; paint; makeup	彩色
+策	2		サク		scheme; plan; policy; step	政策
+戚	2		ソク·セキ	いた(む)·うれ(える)·みうち	grieve; relatives	親戚
+拓	2		タク	ひら(く)	clear (the land); open; break up (land)	開拓
+斥	2		セキ	しりぞ(ける)	reject; retreat; recede; withdraw	排斥
+薦	2		セン	すす(める)	recommend; mat; advise; encourage	推薦
+賤	2		セン·ゼン	いや(しい)·いや(しむ)·しず·やす(い)	despise; low-life; poverty	貴賤
+踐	2	践	セン	ふ(む)	tread; step on; trample; practice	實踐
+遷	2		セン	うつ(る)·うつ(す)·みやこがえ	transition; move; change	變遷
+哲	2		テツ	さとい·あきらか	philosophy; clear	哲學
+徹	2		テツ		penetrate; clear; pierce; strike home	貫徹
+尖	2		セン	とが(る)·さき·するど(い)	be pointed; sharp; taper; displeased	尖端
+添	2		テン	そ(える)·そ(う)	annexed; accompany; marry; suit	添加
+妾	2		ショウ	めかけ·そばめ·わらわ	concubine	妻妾
+廳	2	庁	チョウ·テイ	やくしょ	government office	市廳
+替	2		タイ	か(える)·か(わる)	exchange; spare; substitute; per-	交替
+滯	2	滞	タイ·テイ	とどこお(る)	stagnate; be delayed; overdue; arrears	延滯
+逮	2		タイ		apprehend; chase	逮捕
+遞	2	逓	テイ	かわ(る)·たがいに	relay; in turn; sending	交遞
+抄	2		ショウ		extract; selection; summary; copy	抄錄
+礎	2		ソ	いしずえ	cornerstone; foundation stone	基礎
+秒	2		ビョウ		second (1/60 minute)	每秒
+肖	2		ショウ	あやか(る)	resemblance	肖像
+超	2		チョウ	こ(える)·こ(す)	transcend; super-; ultra-	超過
+促	2		ソク	うなが(す)	stimulate; urge; press; demand	促進
+燭	2		ソク·ショク	ともしび	light; candlepower	燭數
+觸	2	触	ショク	ふ(れる)·さわ(る)·さわ	contact; touch; feel; hit	接觸
+總	2	総	ソウ	す(べて)·すべ(て)·ふさ	general; whole; all; full	總理
+聰	2	聡	ソウ	さと(い)·みみざと(い)	wise; fast learner	聰明
+銃	2		ジュウ	つつ	gun; arms	銃殺
+催	2		サイ	もよう(す)·もよお(す)	sponsor; hold (a meeting); give (a dinner)	開催
+抽	2		チュウ	ひき	pluck; pull; extract; excel	抽象
+醜	2		シュウ	みにく(い)·しこ	ugly; unclean; shame; bad looking	醜行
+畜	2		チク		livestock; domestic fowl and animals	畜産
+築	2		チク	きず(く)	fabricate; build; construct	建築
+縮	2		シュク	ちぢ(む)·ちぢ(まる)·ちぢ(める)·ちぢ(れる)·ちぢ(らす)	shrink; contract; shrivel; wrinkle	縮小
+蓄	2		チク	たくわ(える)	amass; raise; hoard; store	貯蓄
+逐	2		チク		pursue; drive away; chase; accomplish	角逐
+衝	2		ショウ	つ(く)	collide; brunt; highway; opposition (astronomy)	衝擊
+臭	2		シュウ	くさ(い)·にお(う)·にお(い)	stinking; ill-smelling; suspicious looking; odor	惡臭
+趣	2		シュ	おもむき·おもむ(く)	purport; gist; elegance; interest	趣味
+醉	2	酔	スイ	よ(う)·よ(い)·よ	drunk; feel sick; poisoned; elated	心醉
+側	2		ソク	かわ·がわ·そば	side; lean; oppose; regret	側面
+測	2		ソク	はか(る)	fathom; plan; scheme; measure	豫測
+層	2		ソウ		stratum; social class; layer; story	階層
+値	2		チ	ね·あたい	price; cost; value	價値
+恥	2		チ	は(じる)·はじ·は(じらう)·は(ずかしい)	shame; dishonor	恥事
+置	2		チ	お(く)	placement; put; set; deposit	設置
+漆	2		シツ	うるし	lacquer; varnish; seven	漆板
+侵	2		シン	おか(す)	encroach; invade; raid; trespass	侵害
+寢	2	寝	シン	ね(る)·ね(かす)·い(ぬ)·みたまや·や(める)	lie down; sleep; rest; bed	就寢
+枕	2		チン·シン	まくら	pillow	木枕
+沈	2		チン·ジン	しず(む)·しず(める)	sink; be submerged; subside; be depressed	沈默
+浸	2		シン	ひた(す)·ひた(る)·つ(かる)	immersed; soak; dip; steep	浸透
+稱	2	称	ショウ	たた(える)·とな(える)·あ(げる)·かな(う)·はか(り)	appellation; praise; admire; name	對稱
+墮	2	堕	ダ	お(ちる)·くず(す)·くず(れる)	degenerate; descend to; lapse into	墮落
+妥	2		ダ		gentle; peace; satisfactory; appropriate	妥協
+卓	2		タク		eminent; table; desk; high	食卓
+托	2		タク	たく(する)·たの(む)	requesting; entrusting with; pretend; hint	依托
+濁	2		ダク·ジョク	にご(る)·にご(す)	voiced; uncleanness; wrong; nigori	混濁
+濯	2		タク	すす(ぐ)·ゆす(ぐ)	laundry; wash; pour on; rinse	洗濯
+彈	2	弾	ダン·タン	ひ(く)·はず(む)·たま·はじ(く)·はじ(ける)	bullet; twang; flip; snap	爆彈
+歎	2		タン	なげ(く)·なげ(き)	grief; lamentation	感歎
+炭	2		タン	すみ	charcoal; coal	炭素
+誕	2		タン		nativity; be born; declension; lie	誕生
+奪	2		ダツ	うば(う)	rob; take by force; snatch away; dispossess	奪取
+貪	2		タン·ドン·トン	むさぼ(る)	covet; indulge in	貪慾
+塔	2		トウ		pagoda; tower; steeple	尖塔
+湯	2		トウ	ゆ	hot water; bath; hot spring	溫湯
+怠	2		タイ	おこた(る)·なま(ける)	neglect; laziness	怠慢
+態	2		タイ	わざ(と)	attitude; condition; figure; appearance	態度
+殆	2		タイ·サイ	ほとほと·ほとん(ど)·あやうい	almost; quite; really	危殆
+擇	2	択	タク	えら(ぶ)	choose; select; elect; prefer	選擇
+澤	2	沢	タク	さわ·うるお(い)·うるお(す)·つや	swamp; marsh; brilliance; grace	德澤
+吐	2		ト	は(く)·つ(く)	spit; vomit; belch; confess	吐露
+討	2		トウ	う(つ)	chastise; attack; defeat; destroy	討論
+痛	2		ツウ	いた(い)·いた(む)·いた(ましい)·いた(める)	pain; hurt; damage; bruise	苦痛
+透	2		トウ	す(く)·す(かす)·す(ける)·とう(る)·とう(す)	transparent; permeate; filter; penetrate	透射
+鬪	2		トウ	たたか(う)·あらそ(う)	fighting	戰鬪
+把	2		ハ·ワ		grasp; faggot; bunch; counter for bundles	把守
+播	2		ハ·バン·ハン	ま(く)	plant; sow	傳播
+派	2		ハ		faction; group; party; clique	特派
+罷	2		ヒ	や(める)	quit; stop; leave; withdraw	革罷
+頗	2		ハ	すこぶ(る)·かたよ(る)	prejudiced; exceedingly	偏頗
+板	2		ハン·バン	いた	plank; board; plate; stage	字板
+版	2		ハン		printing block; printing plate; edition; impression	出版
+販	2		ハン		marketing; sell; trade	市販
+偏	2		ヘン	かたよ(る)	partial; side; left-side radical; inclining	偏食
+編	2		ヘン	あ(む)	compilation; knit; plait; braid	編成
+遍	2		ヘン	あまね(く)	everywhere; times; widely; generally	普遍
+評	2		ヒョウ		evaluate; criticism; comment	評價
+幣	2		ヘイ	ぬさ	cash; bad habit; humble prefix; gift	紙幣
+廢	2	廃	ハイ	すた(れる)·すた(る)	abolish; obsolete; cessation; discarding	廢止
+弊	2		ヘイ		abuse; evil; vice; breakage	疲弊
+肺	2		ハイ		lungs	心肺
+蔽	2		ヘイ·ヘツ·フツ	おお(う)·おお(い)	cover; shade; mantle; capsize	隱蔽
+包	2		ホウ	つつ(む)·くる(む)	wrap; pack up; cover; conceal	包含
+捕	2		ホ	と(らえる)·と(らわれる)·と(る)·とら(える)·とら(われる)	catch; capture	捕獲
+浦	2		ホ	うら	bay; creek; inlet; gulf	浦口
+胞	2		ホウ		placenta; sac; sheath	同胞
+飽	2		ホウ	あ(きる)·あ(かす)·あ(く)	sated; tired of; bored; satiate	飽和
+幅	2		フク	はば	hanging scroll; width	大幅
+爆	2		バク	は(ぜる)	bomb; burst open; pop; split	爆發
+標	2		ヒョウ	しるべ·しるし	signpost; seal; mark; stamp	標示
+漂	2		ヒョウ	ただよ(う)	drift; float (on liquid)	漂白
+票	2		ヒョウ		ballot; label; ticket; sign	買票
+疲	2		ヒ	つか(れる)·つか(らす)	exhausted; tire; weary	疲勞
+被	2		ヒ	こうむ(る)·おお(う)·かぶ(る)·かぶ(せる)	incur; cover; veil; brood over	被害
+避	2		ヒ	さ(ける)·よ(ける)	evade; avoid; avert; ward off	避難
+畢	2		ヒツ	おわ(る)·あみ·おわ(り)·ことごとく	the end; finish	畢生
+荷	2		カ	に	baggage; shoulder-pole load; bear (a burden); shoulder (a gun)	出荷
+鶴	2		カク	つる	crane; stork	紅鶴
+旱	2		カン	ひでり	drought; dry weather	旱害
+汗	2		カン	あせ	sweat; perspire	多汗症
+割	2		カツ	わ(る)·わり·わ(り)·わ(れる)·さ(く)	proportion; comparatively; divide; cut	割增
+含	2		ガン	ふく(む)·ふく(める)	contain; include; hold in the mouth; bear in mind	含蓄
+咸	2		カン·ゲン		all; same	咸興差使
+陷	2	陥	カン	おちい(る)·おとしい(れる)	collapse; fall into; cave in; fall (castle)	陷沒
+巷	2		コウ	ちまた	fork in road; scene; arena; theater	巷間
+抗	2		コウ	あらが(う)	confront; resist; defy; oppose	抗議
+港	2		コウ	みなと	harbor	空港
+航	2		コウ		navigate; sail; cruise; fly	航海
+項	2		コウ	うなじ	paragraph; nape of neck; clause; item	事項
+奚	2		ケイ	なんぞ	servant; what; why	奚琴
+該	2		ガイ		above-stated; the said; that specific	該當
+核	2		カク		nucleus; core; kernel	核心
+享	2		キョウ·コウ	う(ける)	enjoy; receive; undergo; answer (phone)	享樂
+響	2		キョウ	ひび(く)	echo; sound; resound; ring	音響
+憲	2		ケン		constitution; law	改憲
+獻	2	献	ケン·コン	たてまつ(る)	offering; counter for drinks; present; offer	獻身
+軒	2		ケン	のき	flats; counter for houses; eaves	東軒
+險	2	険	ケン	けわ(しい)	precipitous; inaccessible place; impregnable position; steep place	保險
+驗	2	験	ケン·ゲン	あかし·しるし·ため(す)·ためし	verification; effect; testing	實驗
+懸	2		ケン·ケ	か(ける)·か(かる)	state of suspension; hang; depend; consult	懸賞
+玄	2		ゲン	くろ·くろ(い)	mysterious; occultness; black; deep	玄關
+絃	2		ゲン	いと	string; cord; samisen music	絃樂
+縣	2	県	ケン	か(ける)	prefecture	縣監
+顯	2	顕	ケン	あきらか·あらわ(れる)	appear; existing	發顯
+穴	2		ケツ	あな	hole; aperture; slit; cave	經穴
+嫌	2		ケン·ゲン	きら(う)·きら(い)·いや	dislike; detest; hate	嫌惡
+脅	2		キョウ	おびや(かす)·おど(す)·おど(かす)	threaten; coerce	脅迫
+亨	2		コウ·キョウ·ホウ	とお(る)	pass through; go smoothly	亨通
+螢	2	蛍	ケイ	ほたる	lightning-bug; firefly	螢光
+衡	2		コウ		equilibrium; measuring rod; scale	均衡
+兮	2		ケイ		auxiliary word for euphony or emphasis	
+慧	2		ケイ·エ	さとい	wise	慧眼
+互	2		ゴ	たが(い)·かたみ(に)	mutually; reciprocally; together	互換
+毫	2		ゴウ·コウ	ごう(も)·すこし	fine hair; brush; not at all	秋毫
+浩	2		コウ	おおき(い)·ひろ(い)	wide expanse; abundance; vigorous	浩然
+胡	2		ウ·コ·ゴ	なんぞ	barbarian; foreign	丙子胡亂
+護	2		ゴ	まも(る)	safeguard; protect	養護
+豪	2		ゴウ	えら(い)	overpowering; great; powerful; excelling	豪華
+惑	2		ワク	まど(う)	beguile; delusion; perplexity	當惑
+昏	2		コン	くら(い)·くれ	dark; evening; dusk	昏迷
+魂	2		コン	たましい·たま	soul; spirit	靈魂
+忽	2		コツ	たちま(ち)·ゆるが(せ)	in a moment; instantly; all of a sudden; neglect	疏忽
+弘	2		コウ·グ	ひろ(い)	vast; broad; wide	弘報
+洪	2		コウ		deluge; flood; vast	洪魚
+鴻	2		コウ·ゴウ	おおとり·ひしくい·おおがり	large bird; wild goose; large; great	鴻毛
+禍	2		カ	わざわい	calamity; misfortune; evil; curse	禍根
+禾	2		カ	いね	two-branch tree radical (no. 115)	禾本科
+擴	2	拡	カク·コウ	ひろ(がる)·ひろ(げる)·ひろ(める)	broaden; extend; expand; enlarge	擴大
+確	2		カク·コウ	たし(か)·たし(かめる)	assurance; firm; tight; hard	確認
+穫	2		カク		harvest; reap	收穫
+丸	2		ガン	まる·まる(める)·まる(い)	round; full (month); perfection; -ship	彈丸
+換	2		カン	か(える)·か(わる)	interchange; period; change; convert	交換
+環	2		カン	わ	ring; circle; loop	一環
+還	2		カン	かえ(る)	send back; return	還拂
+況	2		キョウ	まし(て)·いわ(んや)·おもむき	condition; situation	狀況
+荒	2		コウ	あ(らす)·あ(れる)·あら(い)·すさ(ぶ)·すさ(む)	laid waste; rough; rude; wild	荒廢
+悔	2		カイ	く(いる)·く(やむ)·くや(しい)	repent; regret	後悔
+懷	2	懐	カイ·エ	ふところ·なつ(かしい)·なつ(かしむ)·なつ(く)·なつ(ける)	feelings; heart; yearn; miss someone	懷疑
+劃	2		カク	わ(かつ)·くぎ(る)	divide	計劃
+獲	2		カク	え(る)	seize; get; find; earn	獲得
+橫	2	横	オウ	よこ	sideways; side; horizontal; width	橫斷
+曉	2	暁	ギョウ·キョウ	あかつき·さと(る)	daybreak; dawn; in the event	曉星
+侯	2		コウ		marquis; lord; daimyo	諸侯
+候	2		コウ	そうろう	climate; season; weather; wait for	氣候
+毁	2	毀	キ	こぼ(つ)·こわ(す)·こぼ(れる)·こわ(れる)·そし(る)	break; destroy; censure; be chipped	毁損
+揮	2		キ	ふる(う)	brandish; wave; wag; swing	指揮
+輝	2		キ	かがや(く)	radiance; shine; sparkle; gleam	光輝
+携	2		ケイ	たずさ(える)·たずさ(わる)	portable; carry (in hand); armed with; bring along	提携
+吸	2		キュウ	す(う)	suck; imbibe; inhale; sip	吸收
+戲	2	戯	ギ·ゲ	たわむ(れる)·ざ(れる)·じゃ(れる)	frolic; play; sport	遊戲
+稀	2		キ·ケ	まれ·まばら	rare; phenomenal; dilute (acid)	稀少

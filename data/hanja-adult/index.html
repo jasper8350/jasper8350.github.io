@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기초한자 1800 자료 — 냥냥 배움놀이터</title>
+<meta name="description" content="냥냥 배움놀이터 어른 한자 모드의 기초한자 1800·한자어·일본어 읽기 자료 (CC BY-SA 4.0)">
+<link rel="icon" href="../../img/icon-256.png">
+<style>
+  :root { --ink:#483a49; --muted:#7f7581; --cream:#fff7e2; --card:#fff; --accent:#9a86dc; }
+  body { margin:0; background:var(--cream); color:var(--ink);
+         font-family:"Noto Sans KR", system-ui, -apple-system, sans-serif; line-height:1.7; }
+  main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; text-wrap:balance; }
+  h2 { font-size:1.15rem; margin:28px 0 8px; }
+  p, li { font-size:1rem; }
+  .muted { color:var(--muted); }
+  .card { background:var(--card); border-radius:18px; padding:16px 20px; margin:12px 0; }
+  a { color:#5a4bb0; }
+  table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+  td, th { text-align:left; padding:6px 8px; border-bottom:1px solid #eee6d6; vertical-align:top; }
+  .scroll { overflow-x:auto; }
+</style>
+</head>
+<body>
+<main>
+  <h1>기초한자 1800 자료</h1>
+  <p class="muted">Basic Hanja 1800 data · <a href="../../">냥냥 배움놀이터</a> 어른 한자 모드</p>
+
+  <div class="card">
+    <p>앱의 어른 한자 모드(기초한자 1800 · 낱말 카드 · 퀴즈 · 자전)에 들어간 자료입니다.
+    아래 원본을 가공해 만들었고, <strong>크리에이티브 커먼즈 저작자표시-동일조건변경허락 4.0 국제
+    (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko">CC BY-SA 4.0</a>)</strong>로 배포합니다.</p>
+    <p class="muted">The data used by the app's adult hanja mode, adapted from the sources below and
+    licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+  </div>
+
+  <h2>파일 · Files</h2>
+  <div class="scroll">
+  <table>
+    <tr><th>파일</th><th>내용</th></tr>
+    <tr><td><a href="adult_chars.tsv">adult_chars.tsv</a></td>
+        <td>교육부 한문교육용 기초한자 1,799자 — 일본 신자체, 음독(가타카나)·훈독(히라가나), 영어 뜻, 대표 낱말<br>
+        <span class="muted">1,799 basic hanja — shinjitai, on/kun readings, English meanings, a representative word</span></td></tr>
+    <tr><td><a href="adult_words.tsv">adult_words.tsv</a></td>
+        <td>기초한자로만 된 한자어 약 11,400개 — 한글 읽기, 어휘 등급, 뜻풀이, 영어, 같은 한자 일본어 읽기·후리가나, 이 뜻의 일본어<br>
+        <span class="muted">About 11,400 Sino-Korean words — reading, level, definition, English, Japanese reading and furigana, Japanese equivalents</span></td></tr>
+    <tr><td><a href="LICENSE.txt">LICENSE.txt</a></td>
+        <td>출처·라이선스·개변 사실 전문 <span class="muted">/ full attribution and licence notice</span></td></tr>
+  </table>
+  </div>
+  <p class="muted">탭으로 나눈 UTF-8 텍스트이고, 각 파일 맨 위 <code>#</code> 줄에 열 설명이 있습니다.</p>
+
+  <h2>출처 · Sources</h2>
+  <ul>
+    <li>국립국어원 <a href="https://krdict.korean.go.kr/">한국어기초사전</a> — CC BY-SA 2.0 KR (낱말·뜻풀이·영어·일본어 대역어)</li>
+    <li>JMdict · KANJIDIC2 — Electronic Dictionary Research and Development Group, CC BY-SA 4.0
+        (<a href="https://www.edrdg.org/edrdg/licence.html">licence</a>). These files are the property of the
+        EDRDG and are used in conformance with the Group's licence.</li>
+    <li><a href="https://github.com/Doublevil/JmdictFurigana">JmdictFurigana</a> — CC BY-SA 4.0 (후리가나)</li>
+    <li>kyujipy (MIT, Emmanuel Ternon) · Unicode Unihan kZVariant (Unicode License v3)</li>
+  </ul>
+  <p class="muted">개변: 기초한자 1,800자로만 된 낱말을 고르고 첫 뜻만 남겼으며, 일본어 표기를 신자체로 맞추고 TSV로 다시 묶었습니다.
+  / Changes: selected words made only of the 1,800 basic hanja, kept the first sense, matched Japanese shinjitai forms, repacked as TSV.</p>
+</main>
+</body>
+</html>
