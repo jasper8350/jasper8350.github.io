@@ -1,0 +1,50 @@
+어른 한자 모드 자료 — adult_chars.tsv · adult_words.tsv
+Data for the adult hanja mode (Basic Hanja 1800)
+
+이 두 파일은 아래 원본을 가공해 만들었고 크리에이티브 커먼즈 저작자표시-동일조건변경허락
+4.0 국제(CC BY-SA 4.0)로 배포합니다. 자료 파일은 아래 주소에서 받을 수 있습니다.
+These two files are adapted from the sources below and are licensed under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/). Download: https://jasper8350.github.io/data/hanja-adult/
+
+개변 사실 / Changes: 교육부 한문교육용 기초한자 1800자로만 된 한자어를 고르고 첫 뜻만 남겼으며,
+일본어 표기를 신자체로 맞추고 TSV 로 다시 묶었다. We selected words made only of the 1,800 basic
+hanja, kept the first sense, matched Japanese shinjitai forms and repacked the data as TSV.
+
+1. 국립국어원 한국어기초사전 — National Institute of Korean Language, Basic Korean Dictionary
+   https://krdict.korean.go.kr/ — CC BY-SA 2.0 KR (https://creativecommons.org/licenses/by-sa/2.0/kr/)
+   낱말 목록·뜻풀이·어휘 등급·영어 대역어·일본어 대역어
+   word list, definitions, vocabulary levels, English and Japanese equivalents
+
+2. JMdict · KANJIDIC2 — Electronic Dictionary Research and Development Group (EDRDG), CC BY-SA 4.0
+   This application uses the JMdict/EDICT and KANJIDIC dictionary files. These files are the
+   property of the Electronic Dictionary Research and Development Group, and are used in
+   conformance with the Group's licence (https://www.edrdg.org/edrdg/licence.html).
+   JSON edition: jmdict-simplified (https://github.com/scriptin/jmdict-simplified)
+   일본어 읽기·글자별 음독/훈독·영어 뜻 / Japanese readings, on/kun readings, English meanings
+
+3. JmdictFurigana — Doublevil, CC BY-SA 4.0 (https://github.com/Doublevil/JmdictFurigana)
+   글자별 후리가나 / per-character furigana
+
+4. Unicode Unihan Database (kZVariant) — Unicode License v3 (https://www.unicode.org/license.txt)
+   같은 글자의 다른 코드 / z-variants
+
+5. kyujipy 0.6.8 — 구자체→신자체 대응 / kyujitai → shinjitai table
+   MIT License — Copyright (c) 2017-2025 Emmanuel Ternon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
