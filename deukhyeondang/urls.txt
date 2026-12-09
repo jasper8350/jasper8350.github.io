@@ -1,6 +1,6 @@
 득현당 공개 주소 — 결제대행(PG) 심사 양식, 카카오·구글 로그인 설정, 인스타 프로필 링크에 그대로 쓴다
 
-서비스 주소                 {{SITE_URL}}
+서비스 주소                 https://deukhyeondang.lsj8350.workers.dev
 소개 페이지                 https://jasper8350.github.io/deukhyeondang/
 이용약관·환불 규정           https://jasper8350.github.io/deukhyeondang/terms.html
 환불 규정만                 https://jasper8350.github.io/deukhyeondang/terms.html#refund
