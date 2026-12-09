@@ -5,7 +5,7 @@
 이용약관·환불 규정           https://jasper8350.github.io/deukhyeondang/terms.html
 환불 규정만                 https://jasper8350.github.io/deukhyeondang/terms.html#refund
 개인정보처리방침             https://jasper8350.github.io/deukhyeondang/privacy.html
-계정·데이터 삭제             https://jasper8350.github.io/deukhyeondang/account-deletion.html
+데이터 삭제                  https://jasper8350.github.io/deukhyeondang/account-deletion.html
 문의                       kidcatlab@gmail.com
 
 서비스 화면 바닥글과 로그인 화면이 위 주소로 연결된다.
