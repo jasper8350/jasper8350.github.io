@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>개인정보 털렸을 때 3분 대응</title>
-<meta name="claude:search" content="개인정보 유출 안내 문자나 메일을 붙여 넣거나 캡처를 올리면 어느 회사 사고인지 찾아 할 일 순서, 회사에 보낼 요구서, 침해 신고와 분쟁조정 문구, 공동소송 모집 글을 찾는 검색 링크와 댓글·DM 문구를 만들어 주는 무료 도구. 빨간 머리띠 아래 흰 종이 서식에 인주 도장이 찍히는 접수증 같은 화면. 유출 대응 체크리스트, 피해 구제 도우미, 최근 유출 사고 모음.">
-<meta name="description" content="유출 안내 문자나 캡처만 넣으면 지금 할 일, 회사에 보낼 요구서, 신고·분쟁조정 문구, 공동소송 찾는 링크까지 한 번에. 무료, 입력한 내용은 저장하지 않아요.">
+<meta name="claude:search" content="정부24·쿠팡·티빙·한전·우체국 등 개인정보 유출 사고를 골라 담거나 유출 안내 캡처·PDF·메일이 든 폴더를 통째로 넣으면, 회사별로 묶어 할 일, 연락처, 회사 요구서, 침해 신고·분쟁조정·국가배상 문구, 공동소송 찾는 링크와 댓글·DM 문구를 만들어 주는 무료 도구. 빨간 머리띠 아래 흰 종이 서식에 인주 도장이 찍히는 접수증 같은 화면. 유출 대응 체크리스트, 피해 구제 도우미, 유출 기업 목록.">
+<meta name="description" content="정부24·쿠팡·티빙·한전 등 털린 곳을 고르거나 유출 안내 캡처·PDF·메일 폴더를 넣으면, 회사별 할 일과 연락처, 요구서·신고·분쟁조정·국가배상 문구, 공동소송 찾는 링크까지 한 번에. 무료, 입력한 내용은 저장하지 않아요.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="개인정보 털렸을 때, 3분 대응">
-<meta property="og:description" content="유출 안내 문자만 넣으면 할 일, 회사 요구서, 신고·분쟁조정 문구, 공동소송 찾는 링크까지. 무료, 저장 안 함.">
+<meta property="og:description" content="정부24부터 쿠팡·티빙·한전까지. 털린 곳을 고르거나 유출 안내를 넣으면 할 일, 연락처, 신고 문구, 공동소송 찾기까지. 무료, 저장 안 함.">
 <meta property="og:url" content="https://jasper8350.github.io/leak/">
 <meta property="og:image" content="https://jasper8350.github.io/leak/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -17,8 +17,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 /* VOICE: 차분하고 단호한 민원 서류. 화를 내는 대신 순서대로 처리한다.
-   IDEA: 관공서 접수증과 처리 절차표 — 빨간 인주 도장이 찍히는 종이.
-   PICTURE: 맨 위 입력 칸이 곧 그림, 결과는 도장 찍힌 접수증 한 장.
+   IDEA: 관공서 접수증과 처리 절차표 — 털린 곳마다 빨간 인주 도장이 찍히는 종이 묶음.
+   PICTURE: 맨 위 '정부24 바로 처리' 서류와 그 아래 입력 칸이 곧 그림, 결과는 회사별 접수증 묶음.
    COLOUR and TYPE: 흰 종이, 먹색, 인주 빨강 / Pretendard 800·700·400.
    LAYOUT: 휴대폰 먼저, 한 칼럼 760px, 빨간 머리띠가 화면 끝까지. */
 :root{color-scheme:light dark;--bg:#fff;--paper:#fff;--ink:#141414;--mute:#5f5a54;--hair:#dcd7cf;--red:#d4301a;--band:#d4301a;--tint:#fdf0ec}
@@ -29,12 +29,13 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
 .wrap{max-width:760px;margin:0 auto;padding-inline:max(4vw,16px)}
 h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0;letter-spacing:-.01em}
-a{color:inherit}button,input,textarea{font:inherit;font-size:16px;color:inherit}
+a{color:inherit}button,input,textarea,select{font:inherit;font-size:16px;color:inherit}
 .btn{min-height:44px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--ink);background:var(--paper);font-weight:700;cursor:pointer}
 .btn.p{background:var(--red);border-color:var(--red);color:#fff}.btn:disabled{opacity:.55;cursor:wait}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .mute{color:var(--mute)}.sm{font-size:14px}.hide{display:none!important}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.sec{padding-top:34px}.sec>h2{font-size:clamp(24px,5vw,30px);font-weight:800}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -45,56 +46,171 @@ a{color:inherit}button,input,textarea{font:inherit;font-size:16px;color:inherit}
 .top{background:var(--band);color:#fff;padding:20px 0 70px}
 .brand{display:flex;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;font-size:14px;font-weight:600}
 .top h1{font-size:clamp(32px,7.4vw,48px);font-weight:800;margin:22px 0 12px}
-.top p{margin:0;max-width:34em;font-size:17px}
+.top p{margin:0;max-width:35em;font-size:17px}
 </style>
 <div class="wrap">
   <div class="brand"><span>정보다식가 · G.infomer</span><span>무료 · 입력한 내용은 저장하지 않아요</span></div>
   <h1>개인정보 털렸을 때,<br>3분 대응</h1>
-  <p>유출 안내 문자나 메일을 넣으면 지금 할 일, 회사에 보낼 요구서, 신고·분쟁조정 문구, 공동소송 찾는 링크까지 한 번에 정리해 드려요.</p>
+  <p>털린 곳을 고르거나 유출 안내 캡처·PDF·메일을 폴더째 넣으면, 회사별로 묶어서 할 일, 연락처, 신고·분쟁조정 문구, 공동소송 찾는 링크까지 한 번에 정리해 드려요.</p>
 </div>
 </header>
 
 <main>
-<section class="wrap intake" aria-labelledby="h-in">
+<section class="wrap g24" aria-labelledby="h-g24">
 <style>
-.intake .card{margin-top:-46px;position:relative;background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;padding:18px;box-shadow:0 12px 30px rgb(0 0 0/.14)}
-.drop{display:grid;place-items:center;text-align:center;gap:4px;min-height:140px;border:2px dashed var(--hair);border-radius:12px;padding:16px;cursor:pointer;background:var(--tint)}
-.drop.on{border-color:var(--red)}.drop b{font-size:19px}
-.thumbs{display:flex;gap:10px;flex-wrap:wrap}.thumbs:not(:empty){margin-top:12px}
-.thumbs figure{margin:0;position:relative}.thumbs img{width:76px;height:76px;object-fit:cover;border-radius:8px;border:1px solid var(--hair);display:block}
-.thumbs button{position:absolute;top:-10px;right:-10px;width:30px;height:30px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);cursor:pointer;font-weight:800}
-textarea{width:100%;min-height:110px;padding:12px;border:1.5px solid var(--hair);border-radius:10px;background:var(--bg);resize:vertical}
-.lbl{display:block;font-weight:700;margin-bottom:6px}
-.or{display:flex;align-items:center;gap:10px;margin:16px 0 10px;color:var(--mute);font-size:14px}.or::before,.or::after{content:"";flex:1;border-top:1px solid var(--hair)}
+.g24 .card{margin-top:-46px;position:relative;background:var(--paper);border:2px solid var(--red);border-radius:14px;padding:18px;box-shadow:0 12px 30px rgb(0 0 0/.14)}
+.g24 .kick{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:14px;border-radius:6px;padding:2px 10px}
+.g24 h2{font-size:clamp(24px,5.4vw,32px);font-weight:800;margin:10px 0 8px}
+.g24 .why{background:var(--tint);border-radius:10px;padding:10px 12px;font-size:15px;margin:0 0 6px}
+.gs{list-style:none;padding:0;margin:10px 0 0;counter-reset:g}
+.gs>li{counter-increment:g;display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 10px;padding:12px 0;border-top:1px solid var(--hair)}
+.gs>li::before{content:counter(g);width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800}
+.gs b.t{display:block;font-size:17px}
+.tel{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:4px 12px;border-radius:10px;border:1.5px solid var(--red);color:var(--red);font-weight:800;text-decoration:none;margin:6px 6px 0 0}
+.tel{flex-wrap:wrap}.tel small{color:var(--mute);font-weight:500}.tel .n{white-space:nowrap;flex:none}
+.g24 details{margin-top:8px}.g24 summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}
+</style>
+<div class="card">
+  <span class="kick">1번으로 먼저</span>
+  <h2 id="h-g24">정부24 털렸다면, 지금 이렇게</h2>
+  <p class="why">행안부는 유출 대상자를 특정하지 못해 한 사람씩 알리지 않고 공지만 올렸어요. 그 공지도 30일 뒤 내려갔다는 국정감사 지적이 있었어요. 그래서 <b>내가 먼저 묻고 접수해야</b> 기록이 남고 배상도 청구할 수 있어요.</p>
+  <ol class="gs">
+    <li><div><b class="t">내가 포함됐는지 묻고 피해 접수하기</b>
+      행안부는 개인정보가 악용된 것으로 의심되는 피해 사례를 접수하고 있다고 밝혔어요. 아래 문구를 읽거나 붙여 넣으세요.<br>
+      <a class="tel" href="tel:15882188"><span class="n">1588-2188</span> <small>정부24 고객센터 · 평일 9~18시</small></a><a class="tel" href="tel:110"><span class="n">110</span> <small>정부민원안내콜센터 · 24시간</small></a>
+      <details><summary>문의·접수 문구 보기</summary><div class="doc"><textarea id="d-g24ask" readonly rows="8"></textarea><button type="button" class="btn" data-copy="d-g24ask">복사</button></div></details></div></li>
+    <li><div><b class="t">글로 기록 남기기</b>
+      전화만 하면 기록이 안 남아요. 국민신문고에 같은 문구로 민원을 넣고, 개인정보 포털 '개인정보 열람등요구'로 행정안전부에 내 정보 열람을 청구하세요.
+      <div class="links"><a class="lk" href="https://www.epeople.go.kr" target="_blank" rel="noopener">국민신문고</a><a class="lk" href="https://www.privacy.go.kr" target="_blank" rel="noopener">개인정보 포털<small>열람등요구</small></a></div></div></li>
+    <li><div><b class="t">정부24 비밀번호 바꾸고 명의 잠그기</b>
+      주민등록번호·아이디·비밀번호가 유출 추정 항목이에요. 비밀번호를 바꾸고 엠세이퍼 가입제한, 대출·계좌개설 안심차단을 걸어 두세요. 정부24 주소는 gov.kr 하나뿐이고, 1588-2188을 사칭한 문자도 돌고 있어요.
+      <div class="links"><a class="lk" href="https://www.gov.kr" target="_blank" rel="noopener">정부24</a><a class="lk" href="https://www.msafer.or.kr" target="_blank" rel="noopener">엠세이퍼</a><a class="lk" href="https://www.payinfo.or.kr" target="_blank" rel="noopener">어카운트인포<small>안심차단</small></a></div></div></li>
+    <li><div><b class="t">개인정보 침해 신고·분쟁조정</b>
+      침해 신고는 조사를 요청하는 절차예요. 분쟁조정은 변호사 없이 무료로 배상을 요구하는 절차예요.
+      <div class="links"><a class="lk r" href="https://privacy.kisa.or.kr" target="_blank" rel="noopener">침해 신고<small>☎ 118</small></a><a class="lk r" href="https://www.kopico.go.kr" target="_blank" rel="noopener">분쟁조정<small>☎ 1833-6972</small></a></div></div></li>
+    <li><div><b class="t">국가배상 청구</b>
+      정부24는 회사가 아니라 국가기관이라, 사는 곳을 맡는 지구배상심의회(검찰청)에 배상을 신청하거나 바로 국가배상 소송을 낼 수 있어요. 손해와 가해자를 안 날부터 3년, 사고가 난 날부터 5년 안에 해야 해요.
+      <div class="links"><a class="lk" href="https://www.easylaw.go.kr/CSA/template/hwp/csm/2862/3-3-1-1/parsed/content.view.html" target="_blank" rel="noopener">국가배상 안내<small>생활법령</small></a><a class="lk" href="https://www.klac.or.kr" target="_blank" rel="noopener">무료 법률상담<small>☎ 132</small></a></div></div></li>
+  </ol>
+  <div class="go" style="margin-top:12px"><button class="btn p" type="button" id="g24go">정부24로 신고·배상 문서 만들기</button></div>
+  <p class="sm mute" style="margin:8px 0 0">1365 자원봉사포털(8,785명)도 같은 행안부 소관이라 같은 순서로 하면 돼요.</p>
+</div>
+</section>
+
+<section class="wrap sec intake" aria-labelledby="h-in">
+<style>
+.card2{background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;padding:18px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 14px}
+.tab{min-height:44px;padding:8px 14px;border-radius:10px;border:1.5px solid var(--hair);background:var(--paper);font-weight:700;cursor:pointer;font-size:15px}
+.tab[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.grp{margin:10px 0 4px;font-size:14px;font-weight:700;color:var(--mute)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--hair);background:var(--paper);cursor:pointer;font-weight:600;font-size:15px}
 .chip[aria-pressed=true]{border-color:var(--red);background:var(--red);color:#fff}
-.go{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.go .p{flex:1 1 200px;font-size:18px}
+.row2{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.row2 .field{flex:1 1 180px;max-width:none}
+.field{min-height:44px;padding:8px 10px;border:1.5px solid var(--hair);border-radius:8px;background:var(--bg);width:100%;max-width:260px}
+textarea{width:100%;min-height:110px;padding:12px;border:1.5px solid var(--hair);border-radius:10px;background:var(--bg);resize:vertical}
+.drop{display:grid;place-items:center;text-align:center;gap:4px;min-height:120px;border:2px dashed var(--hair);border-radius:12px;padding:14px;cursor:pointer;background:var(--tint)}
+.drop.on{border-color:var(--red)}.drop b{font-size:18px}
+.pick2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.evl{list-style:none;padding:0;margin:12px 0 0;max-height:340px;overflow:auto;border-top:1px solid var(--hair)}
+.evl li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--hair);font-size:14px}
+.evl .nm{font-weight:700;flex:1 1 200px}
+.evl select{min-height:38px;border:1.5px solid var(--hair);border-radius:8px;background:var(--bg);max-width:200px}
+.go{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.go .p{flex:1 1 200px;font-size:17px}
 #msg{min-height:1.6em;margin:10px 0 0;font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.lk{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border-radius:10px;border:1.5px solid var(--ink);text-decoration:none;font-weight:700;font-size:15px;background:var(--paper)}
+.lk{flex-wrap:wrap}.lk small{font-weight:500;color:var(--mute);white-space:nowrap}.lk.r{border-color:var(--red);color:var(--red)}
+.doc{margin:8px 0 10px}.doc>b{display:block;font-size:15px;margin-bottom:6px}
+.doc textarea{min-height:0;font-size:15px;line-height:1.6}.doc .btn{margin-top:8px}
 </style>
-<div class="card">
-  <h2 id="h-in" class="sr">유출 안내 넣기</h2>
-  <label class="drop" id="drop" tabindex="0">
-    <input type="file" id="file" accept="image/*" multiple hidden>
-    <b>유출 안내 캡처 올리기</b>
-    <span class="sm mute" id="dropHint">문자·메일·앱 알림 캡처를 눌러서 고르세요. 글자를 읽어 바로 정리해 드려요. 캡처는 이 기기 밖으로 나가지 않아요.</span>
-  </label>
-  <div class="thumbs" id="thumbs"></div>
-  <div class="or">또는</div>
-  <label class="lbl" for="txt">받은 문자·메일 내용 붙여 넣기</label>
-  <textarea id="txt" placeholder="[회사] 개인정보 유출 안내 … 유출 항목: 이름, 휴대전화번호 …"></textarea>
-  <p class="sm mute" style="margin:6px 0 0">캡처에서 읽은 글자도 여기에 들어와요. 틀린 글자는 고친 뒤 다시 정리하기를 누르세요.</p>
-  <div class="or">회사를 이미 안다면</div>
-  <div class="chips" id="coChips"></div>
-  <div class="go"><button class="btn p" id="run" type="button">정리하기</button><button class="btn" id="again" type="button" hidden>지난 결과 보기</button></div>
+<h2 id="h-in">내 피해 한 번에 모으기</h2>
+<p class="mute" style="margin:6px 0 0">편한 방법 하나만 쓰셔도 되고, 섞어 써도 돼요. 모두 '내 피해 목록'으로 합쳐져요.</p>
+<div class="card2" style="margin-top:12px">
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" type="button" data-tab="pick" aria-selected="true">털린 곳 고르기</button>
+    <button class="tab" role="tab" type="button" data-tab="files" aria-selected="false">증빙 폴더·파일</button>
+    <button class="tab" role="tab" type="button" data-tab="paste" aria-selected="false">문자 붙여 넣기</button>
+    <button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false">AI에게 맡기기</button>
+  </div>
+
+  <div data-panel="pick">
+    <p class="sm mute" style="margin:0">가입했거나 써 본 곳을 모두 누르세요. 누를 때마다 내 피해 목록에 들어가요.</p>
+    <input class="field" id="coQ" type="search" placeholder="회사 이름으로 찾기" style="max-width:none;margin-top:10px">
+    <div id="coChips"></div>
+    <div class="row2"><input class="field" id="coNew" placeholder="목록에 없는 회사 이름"><button class="btn" type="button" id="coAdd">직접 추가</button></div>
+    <p class="sm mute" style="margin:8px 0 0">목록에 없는 사고는 <a href="https://teollimi.com/incidents" target="_blank" rel="noopener">털리미 전체 목록</a>에서 확인한 뒤 직접 추가하세요.</p>
+  </div>
+
+  <div data-panel="files" hidden>
+    <div class="pick2">
+      <label class="drop" id="dropDir" tabindex="0"><input type="file" id="dirIn" webkitdirectory directory multiple hidden><b>폴더 통째로 고르기</b><span class="sm mute">PC에서 증빙을 모아 둔 폴더를 고르세요</span></label>
+      <label class="drop" id="dropFile" tabindex="0"><input type="file" id="fileIn" multiple accept="image/*,.pdf,.eml,.txt,.html,.htm" hidden><b>파일 여러 개 고르기</b><span class="sm mute">휴대폰 캡처 여러 장도 한 번에</span></label>
+    </div>
+    <p class="sm mute" style="margin:10px 0 0">읽는 것: 캡처 그림, PDF, 메일 파일(.eml), 글 파일. 모두 이 기기 안에서 읽고 어디에도 보내지 않아요. 처음 한 번 글자 읽기 프로그램(약 4MB)을 내려받아요.</p>
+    <ul class="evl" id="evList"></ul>
+  </div>
+
+  <div data-panel="paste" hidden>
+    <label class="sr" for="txt">받은 문자·메일 내용</label>
+    <textarea id="txt" placeholder="[회사] 개인정보 유출 안내 … 유출 항목: 이름, 휴대전화번호 … (여러 개를 한꺼번에 붙여 넣어도 돼요)"></textarea>
+    <div class="go"><button class="btn p" id="runPaste" type="button">붙여 넣은 내용 정리하기</button></div>
+  </div>
+
+  <div data-panel="ai" hidden>
+    <p style="margin:0 0 6px">Claude나 ChatGPT처럼 <b>내 PC 폴더를 읽을 수 있는 AI</b>를 쓰고 있다면, 증빙을 모아 둔 폴더를 AI에게 보여 주고 아래 문구를 그대로 붙여 넣으세요. AI가 내놓은 결과를 아래 칸에 붙여 넣으면 목록이 만들어져요.</p>
+    <div class="doc"><b>AI에게 줄 문구</b><textarea id="d-aiprompt" readonly rows="10"></textarea><button type="button" class="btn" data-copy="d-aiprompt">복사</button></div>
+    <label class="sr" for="aiOut">AI 결과</label>
+    <textarea id="aiOut" placeholder="AI가 준 결과([ 로 시작하는 내용)를 여기에 붙여 넣으세요"></textarea>
+    <div class="go"><button class="btn p" id="aiImport" type="button">AI 결과 가져오기</button></div>
+  </div>
   <p id="msg" role="status" aria-live="polite"></p>
 </div>
 </section>
 
-<section class="wrap out hide" id="out" aria-labelledby="h-out">
+<section class="wrap sec cases hide" id="cases" aria-labelledby="h-cases">
 <style>
-.out{padding-top:30px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:12px}
+.cc{position:relative;border:1.5px solid var(--ink);border-radius:12px;padding:12px 12px 10px;background:var(--paper);text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:4px}
+.cc[aria-current=true]{border-color:var(--red);box-shadow:0 0 0 2px var(--red) inset}
+.cc h3{font-size:18px;font-weight:800;padding-right:56px}
+.cc .bd{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:1px 8px;border:1.5px solid var(--ink);margin:2px 4px 0 0}
+.cc .bd.r{background:var(--red);border-color:var(--red);color:#fff}
+.cc .pg{height:6px;border-radius:3px;background:var(--hair);overflow:hidden;margin-top:6px}.cc .pg i{display:block;height:100%;background:var(--red)}
+.cc .x{position:absolute;top:8px;right:8px;min-height:32px;padding:2px 10px;border-radius:8px;border:1px solid var(--hair);background:var(--paper);font-size:13px;cursor:pointer}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+</style>
+<h2 id="h-cases">내 피해 목록</h2>
+<p class="sm mute" style="margin:6px 0 0" id="casesSum"></p>
+<div class="cgrid" id="caseGrid"></div>
+<div class="tools"><button class="btn p" type="button" id="zipBtn">증빙·문서 묶음 내려받기</button><button class="btn" type="button" id="clearAll">목록 비우기</button></div>
+<p class="sm mute" style="margin:8px 0 0">묶음에는 회사별 폴더에 날짜·회사 이름을 붙인 증빙 파일, 요구서·신고·분쟁조정 문구, 전체 요약표가 들어가요. 이번에 올린 파일만 들어가요.</p>
+</section>
+
+<section class="wrap sec common hide" id="common" aria-labelledby="h-common">
+<style>
+.step{border-top:1.5px solid var(--ink);padding:16px 0 8px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 12px;margin-top:12px}
+.num{width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-weight:800}
+.step.done .num{background:var(--red);border-color:var(--red);color:#fff}
+.step h3{font-size:20px;font-weight:800;margin:6px 0 8px}
+.step ul{margin:0 0 10px;padding-left:1.15em}.step li{margin:3px 0}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:700;border-top:1px dashed var(--hair);margin-top:6px}
+.chk input,.opt input{width:20px;height:20px;accent-color:var(--red)}
+.opt{display:flex;flex-wrap:wrap;gap:0 16px}.opt label{display:flex;gap:6px;align-items:center;min-height:40px;font-size:15px}
+.note{background:var(--tint);border-radius:10px;padding:10px 12px;margin:8px 0 10px;font-size:15px}
+.note ul{margin:4px 0 0;padding-left:1.1em}
+</style>
+<h2 id="h-common">모든 곳에 공통, 한 번만 하면 되는 것</h2>
+<p class="sm mute" style="margin:6px 0 0">고른 곳들에서 새어 나간 항목을 합쳐서 정리했어요.</p>
+<div id="commonList"></div>
+</section>
+
+<section class="wrap sec out hide" id="out" aria-labelledby="h-out">
+<style>
+.ctabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin:10px 0 12px}
+.ctabs button{flex:none;min-height:40px;padding:6px 12px;border-radius:999px;border:1.5px solid var(--hair);background:var(--paper);font-weight:700;cursor:pointer;font-size:15px}
+.ctabs button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
 .slip{position:relative;border:1.5px solid var(--ink);border-radius:14px;padding:20px 18px 18px;background:var(--paper)}
 .slip h2{font-size:clamp(25px,5.6vw,34px);font-weight:800;padding-right:86px}
 .stamp{position:absolute;top:14px;right:14px;width:78px;height:78px;border:3px solid var(--red);border-radius:50%;color:var(--red);display:grid;place-items:center;font-weight:800;font-size:20px;transform:rotate(-14deg);opacity:.92;animation:stamp .5s cubic-bezier(.2,1.6,.4,1) both}
@@ -105,16 +221,16 @@ textarea{width:100%;min-height:110px;padding:12px;border:1.5px solid var(--hair)
 .tg{display:inline-flex;align-items:center;min-height:34px;padding:3px 10px;border-radius:8px;font-size:14px;font-weight:700;margin:0 6px 6px 0;border:1.5px solid var(--hair);background:var(--paper);cursor:pointer}
 .tg[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
 .tg.h[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
-.field{min-height:44px;padding:8px 10px;border:1.5px solid var(--hair);border-radius:8px;background:var(--bg);width:100%;max-width:260px}
 .warn{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--tint);border-left:4px solid var(--red)}
 .warn ul{margin:6px 0;padding-left:1.1em}
-.st{list-style:none;padding:0;margin:0}.st li{padding:3px 0}
-.st b{display:inline-block;min-width:3.2em;color:var(--red)}
+.st{list-style:none;padding:0;margin:0}.st li{padding:3px 0}.st b{display:inline-block;min-width:3.2em;color:var(--red)}
 .me{margin-top:16px;border:1.5px solid var(--hair);border-radius:12px;padding:0 14px}
 .me summary{min-height:48px;display:flex;align-items:center;font-weight:700;cursor:pointer}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 14px;padding-bottom:14px}
 .grid label{font-size:14px;font-weight:700;display:grid;gap:4px}.grid .field{max-width:none}
 </style>
+<h2 id="h-detail" class="sr">회사별 접수증</h2>
+<div class="ctabs" id="caseTabs" aria-label="회사 고르기"></div>
 <div class="slip">
   <div class="stamp" id="stamp" aria-hidden="true">접수</div>
   <p class="sm mute" style="margin:0 0 4px">유출 대응 접수증</p>
@@ -122,10 +238,12 @@ textarea{width:100%;min-height:110px;padding:12px;border:1.5px solid var(--hair)
   <dl class="rows">
     <dt><label for="rCo">회사·기관</label></dt><dd><input class="field" id="rCo" placeholder="회사 이름"></dd>
     <dt>사고</dt><dd id="rInc"></dd>
+    <dt>연락처</dt><dd id="rTel"></dd>
     <dt><label for="rDate">안내 받은 날</label></dt><dd><input class="field" type="date" id="rDate"><div class="sm mute" id="rDateNote"></div></dd>
     <dt>유출 항목</dt><dd><div id="rItems"></div><div class="sm mute">눌러서 고칠 수 있어요. 빨간 항목이 위험한 정보예요.</div></dd>
     <dt>위험도</dt><dd id="rRisk"></dd>
-    <dt>소송 시효</dt><dd id="rDue"></dd>
+    <dt>청구 시효</dt><dd id="rDue"></dd>
+    <dt>내 증빙</dt><dd id="rEv"></dd>
     <dt>지금 상황</dt><dd id="rStat"></dd>
   </dl>
   <div class="warn hide" id="rWarn"></div>
@@ -136,47 +254,17 @@ textarea{width:100%;min-height:110px;padding:12px;border:1.5px solid var(--hair)
       <label>휴대폰<input class="field" id="pPhone" type="tel" autocomplete="tel"></label>
       <label>이메일<input class="field" id="pEmail" type="email" autocomplete="email"></label>
       <label>가입 아이디<input class="field" id="pId"></label>
-      <label>분쟁조정 청구 금액(원)<input class="field" id="pAmt" type="number" inputmode="numeric" step="10000" min="0" value="100000"></label>
+      <label>청구 금액(원)<input class="field" id="pAmt" type="number" inputmode="numeric" step="10000" min="0" value="100000"></label>
     </div>
     <label class="sm" style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="remember" style="width:20px;height:20px;accent-color:var(--red)"> 이 기기에 기억하기</label>
-    <p class="sm mute" style="margin:0 0 14px">여기 적은 내용은 이 기기 밖으로 나가지 않아요. 아래 문서에만 채워져요.</p>
+    <p class="sm mute" style="margin:0 0 14px">여기 적은 내용은 이 기기 밖으로 나가지 않아요. 모든 회사 문서에 같이 채워져요.</p>
   </details>
-  <p class="sm mute" style="margin:12px 0 0">이 화면을 캡처해 두면 증빙 목록으로 쓸 수 있어요.</p>
 </div>
-</section>
-
-<section class="wrap steps hide" id="steps" aria-labelledby="h-steps">
-<style>
-.steps{padding-top:30px}
-.steps>h2{font-size:clamp(24px,5vw,30px);font-weight:800}
-.prog{display:flex;gap:4px;margin:12px 0 4px}.prog i{flex:1;height:8px;border-radius:4px;background:var(--hair)}.prog i.on{background:var(--red)}
-.step{border-top:1.5px solid var(--ink);padding:18px 0 10px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 12px;margin-top:14px}
-.num{width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-weight:800}
-.step.done .num{background:var(--red);border-color:var(--red);color:#fff}
-.step h3{font-size:20px;font-weight:800;margin:6px 0 8px}
-.step ul{margin:0 0 10px;padding-left:1.15em}.step li{margin:3px 0}
-.links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
-.lk{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border-radius:10px;border:1.5px solid var(--ink);text-decoration:none;font-weight:700;font-size:15px;background:var(--paper)}
-.lk small{font-weight:500;color:var(--mute)}
-.lk.r{border-color:var(--red);color:var(--red)}
-.doc{margin:10px 0 12px}.doc b{display:block;font-size:15px;margin-bottom:6px}
-.doc textarea{min-height:0;font-size:15px;line-height:1.6}
-.doc .btn{margin-top:8px}
-.opt{display:flex;flex-wrap:wrap;gap:0 16px}.opt label{display:flex;gap:6px;align-items:center;min-height:40px;font-size:15px}
-.opt input,.chk input{width:20px;height:20px;accent-color:var(--red)}
-.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:700;border-top:1px dashed var(--hair);margin-top:6px}
-.note{background:var(--tint);border-radius:10px;padding:10px 12px;margin:8px 0 10px;font-size:15px}
-</style>
-<h2 id="h-steps">할 일 7단계</h2>
-<p class="sm mute" style="margin:6px 0 0" id="progTxt"></p>
-<div class="prog" id="prog"></div>
 <div id="stepList"></div>
 </section>
 
-<section class="wrap list" id="list" aria-labelledby="h-list">
+<section class="wrap sec list" id="list" aria-labelledby="h-list">
 <style>
-.list{padding-top:40px}
-.list h2,.know h2,.share h2{font-size:clamp(24px,5vw,30px);font-weight:800}
 .list .field{max-width:none;margin:12px 0 4px}
 .inc{border-top:1px solid var(--hair);padding:14px 0}
 .inc:first-of-type{border-top:1.5px solid var(--ink)}
@@ -184,16 +272,16 @@ textarea{width:100%;min-height:110px;padding:12px;border:1.5px solid var(--hair)
 .inc .meta{font-size:14px;color:var(--mute);margin:2px 0 6px}
 .inc .row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:6px;font-size:14px}
 .inc .row .btn{min-height:40px;padding:6px 14px;font-size:15px}
+.inc .tg{cursor:default}
 </style>
-<h2 id="h-list">최근 유출 사고 모아보기</h2>
-<p class="sm mute" style="margin:6px 0 0">2026년 12월 10일까지 보도된 내용이에요. 진행 상황은 바뀔 수 있으니 출처를 눌러 확인하세요.</p>
+<h2 id="h-list">유출 사고 모아보기</h2>
+<p class="sm mute" style="margin:6px 0 0">2025~2026년 보도된 주요 사고예요(2026년 12월 10일 기준). 진행 상황은 바뀔 수 있으니 출처를 눌러 확인하세요.</p>
 <input class="field" id="q" type="search" placeholder="회사 이름으로 찾기">
 <div id="incList"></div>
 </section>
 
-<section class="wrap know" aria-labelledby="h-know">
+<section class="wrap sec know" aria-labelledby="h-know">
 <style>
-.know{padding-top:40px}
 .know dl{margin:12px 0 0;border-top:1.5px solid var(--ink)}
 .know dt{font-weight:800;font-size:17px;padding-top:14px}
 .know dd{margin:4px 0 0;padding-bottom:14px;border-bottom:1px solid var(--hair)}
@@ -201,7 +289,9 @@ textarea{width:100%;min-height:110px;padding:12px;border:1.5px solid var(--hair)
 <h2 id="h-know">알아 두면 덜 억울한 것</h2>
 <dl>
   <dt>회사가 '잘못 없음'을 증명해야 해요</dt>
-  <dd>개인정보 보호법 제39조에 따라 회사는 고의나 과실이 없었다는 걸 스스로 입증하지 못하면 배상 책임을 벗지 못해요. 고의·중대한 과실이면 손해의 5배까지 배상하게 할 수 있어요.</dd>
+  <dd>개인정보 보호법 제39조에 따라 회사(공공기관 포함)는 고의나 과실이 없었다는 걸 스스로 입증하지 못하면 배상 책임을 벗지 못해요. 고의·중대한 과실이면 손해의 5배까지 배상하게 할 수 있어요.</dd>
+  <dt>나라가 털렸으면 국가배상</dt>
+  <dd>정부24·인터넷우체국처럼 국가기관이 운영하는 곳은 지구배상심의회에 배상을 신청하거나 바로 국가배상 소송을 낼 수 있어요. 안 날부터 3년, 사고 날부터 5년 안에 해야 해요.</dd>
   <dt>분쟁조정은 무료, 대신 회사가 거부할 수 있어요</dt>
   <dd>양쪽이 조정안을 받아들이면 재판상 화해와 같은 효력이 생겨요. 하지만 쿠팡과 SK텔레콤은 조정안을 받지 않았고, 그러면 소송으로 이어져요.</dd>
   <dt>공동소송은 이름을 올린 사람만 받아요</dt>
@@ -209,24 +299,23 @@ textarea{width:100%;min-height:110px;padding:12px;border:1.5px solid var(--hair)
   <dt>기대 금액은 현실적으로</dt>
   <dd>지금까지 개인정보 소송에서 인정된 위자료는 평균 10만원 안팎이었어요. 분쟁조정 결정은 1인 10만~30만원이 나온 적이 있어요.</dd>
   <dt>시효는 3년</dt>
-  <dd>손해와 가해자를 안 날부터 3년 안에 청구해야 해요(민법 제766조). 유출 통지를 받은 날을 기준으로 보는 경우가 많아요.</dd>
+  <dd>회사 상대 손해배상은 손해와 가해자를 안 날부터 3년 안에 청구해야 해요(민법 제766조). 유출 통지를 받은 날을 기준으로 보는 경우가 많아요.</dd>
   <dt>2026년 9월 11일부터 바뀐 것</dt>
   <dd>유출이 확정되지 않아도 가능성이 높으면 회사가 72시간 안에 알려야 하고, 반복되거나 큰 유출에는 매출의 최대 10%까지 과징금을 물릴 수 있어요.</dd>
 </dl>
 </section>
 
-<section class="wrap share" aria-labelledby="h-share">
+<section class="wrap sec share" aria-labelledby="h-share">
 <style>
-.share{padding:40px 0 10px}
+.share{padding-bottom:10px}
 .share .box{margin-top:12px;border:1.5px solid var(--ink);border-radius:14px;padding:16px;background:var(--tint)}
 .share textarea{min-height:120px;background:var(--paper)}
 </style>
 <h2 id="h-share">주변에 알려 주세요</h2>
-<p style="margin:6px 0 0">회사가 털렸는데 신청은 각자 하라니까, 한 명이라도 덜 놓치게요.</p>
+<p style="margin:6px 0 0">털린 건 회사와 나라인데 신청은 각자 하라니까, 한 명이라도 덜 놓치게요.</p>
 <div class="box">
   <textarea id="shareTxt" readonly aria-label="공유 문구"></textarea>
   <div class="links" style="margin-bottom:0"><button class="btn p" type="button" data-copy="shareTxt">문구 복사</button></div>
-  <p class="sm mute hide" id="shareNote" style="margin:8px 0 0">복사한 뒤 이 페이지 주소를 함께 붙여서 보내 주세요.</p>
 </div>
 </section>
 </main>
@@ -234,40 +323,61 @@ textarea{width:100%;min-height:110px;padding:12px;border:1.5px solid var(--hair)
 <footer class="wrap foot">
 <style>
 .foot{padding:36px 0 60px;font-size:14px;color:var(--mute)}
-.foot p{margin:0 0 10px}
-.foot ul{margin:4px 0 14px;padding-left:1.1em}
+.foot p{margin:0 0 10px}.foot ul{margin:4px 0 14px;padding-left:1.1em}
 .foot .me2{color:var(--ink);font-weight:700;font-size:15px}
 </style>
 <p class="me2">만든 사람: 정보다식가 | G.infomer — 비개발자를 위한 IT·보안 상식을 매일 올려요.</p>
 <div class="links" id="sns"></div>
-<p>법률 자문이 아니라 공개된 자료를 정리한 안내예요. 소송에 참여하기 전 조건은 해당 법무법인에 직접 확인하세요.</p>
-<p>붙여 넣은 내용과 적은 정보는 서버로 보내지 않아요. 캡처는 이 기기 안에서 글자만 읽어요(처음 한 번 글자 읽기 프로그램 약 4MB를 내려받아요). Claude 안에서 열었을 때만 캡처를 Claude가 읽어요.</p>
+<p>법률 자문이 아니라 공개된 자료를 정리한 안내예요. 문서는 서식 예시이고, 소송에 참여하기 전 조건은 해당 법무법인에 직접 확인하세요.</p>
+<p>고른 회사, 붙여 넣은 내용, 올린 파일, 적은 정보는 서버로 보내지 않아요. 캡처·PDF는 이 기기 안에서 글자만 읽어요. Claude 안에서 열었을 때만 글자를 못 읽은 캡처를 Claude가 읽어요.</p>
 <p>제도 출처</p>
 <ul>
   <li><a href="https://pipc.go.kr/np/default/page.do?mCode=D030030030" target="_blank" rel="noopener">개인정보보호위원회 — 집단분쟁조정 안내</a></li>
   <li><a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/1702/1-2-4-4/parsed/content.view.html" target="_blank" rel="noopener">찾기쉬운 생활법령 — 침해 신고·분쟁조정·손해배상</a></li>
+  <li><a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/2862/3-3-1-1/parsed/content.view.html" target="_blank" rel="noopener">찾기쉬운 생활법령 — 국가배상 청구권</a></li>
+  <li><a href="https://www.ddaily.co.kr/page/view/2026100617335954225" target="_blank" rel="noopener">디지털데일리 — 정부24 피해 공지 30일 만 삭제 (국감)</a></li>
   <li><a href="https://byline.network/2026/09/10-705/" target="_blank" rel="noopener">바이라인네트워크 — 9월 11일 시행 개정법</a></li>
   <li><a href="https://news.bizwatch.co.kr/article/mobile/2026/09/09/0033" target="_blank" rel="noopener">비즈워치 — 개인정보 소송 평균 위자료</a></li>
-  <li><a href="https://www.mt.co.kr/article/2026120713215178118" target="_blank" rel="noopener">머니투데이 — 집단소송법 논의</a></li>
+  <li><a href="https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/" target="_blank" rel="noopener">2025~2026 개인정보 유출 사고 일지</a></li>
 </ul>
 <p>기준일 2026년 12월 10일</p>
 </footer>
 
 <script type="application/json" id="db">
 [
-{"id":"kepco","name":"한국전력 (한전ON·전자조달)","short":"한전","aliases":["한국전력","한전ON","한전 ON","한전","KEPCO","전자조달"],"domains":["kepco.co.kr"],"when":"2026년 11월","scale":"약 152만 명","items":["이름","주민등록번호","전화번호","주소","계좌번호","카드번호","이메일"],"note":"한전ON 이용자 약 65만 명은 주민·외국인등록번호, 계좌·카드번호, 요금 정보까지 포함. 전자조달 이용 기업 대표자 약 43만 명은 주민등록번호 포함. 한전이 유출 조회·피해 접수 창구를 운영해요.","status":[{"tag":"조사","text":"개인정보위 현장 조사 착수","date":"2026-11-23"}],"src":[["퓨처조선","https://futurechosun.com/?p=167329"],["MTN","https://news.mtn.co.kr/article/2026112315530879590"]]},
-{"id":"epost","name":"인터넷우체국 (우정사업본부)","short":"인터넷우체국","aliases":["인터넷우체국","우정사업본부","우체국","epost"],"domains":["epost.go.kr","koreapost.go.kr"],"when":"2026년 11월 17~24일","scale":"약 73만 명","items":["이름","주소","전화번호"],"note":"등기우편 발송인·수취인 정보. 금융정보는 빠졌다고 발표. 우편고객센터 전담팀이 피해를 접수하고, 실제 피해가 생기면 법령에 따라 배상하겠다고 밝혔어요.","status":[{"tag":"접수","text":"우편고객센터 전담팀 피해 접수 시작","date":"2026-12-01"}],"src":[["연합뉴스","https://www.koreancenter.or.kr/news/articleView.html?idxno=1447564"]]},
-{"id":"bank2026","name":"신한은행 등 금융권 해킹","short":"신한은행","aliases":["신한은행","신한 SOL","국민은행","KB국민","하나은행","부산은행","예가람","웰컴저축은행","현대캐피탈","대신증권","빗썸"],"domains":["shinhan.com","kbstar.com","hanabank.com","busanbank.co.kr","hyundaicapital.com","daishin.com","bithumb.com"],"when":"2026년 10월","scale":"신한은행 약 2만 5천 명 (금융회사 16곳 침해 확인)","items":["이름","전화번호","CI·DI","주민등록번호","기타"],"note":"신한은행은 연소득·대출 한도 같은 대출 신청 정보가 새어 나갔고, 일부 고객은 주민등록번호도 포함됐어요. 은행장은 손해가 생기면 전액 보상하겠다고 했어요.","status":[{"tag":"모집","text":"법무법인 세담 손해배상 원고 모집 (참가비 1만원, 성과보수 10%)","date":"2026-10-07"},{"tag":"모임","text":"네이버 '신한은행 해킹 피해자 집단소송 카페' 개설","date":"2026-10-07"}],"src":[["SBS Biz","https://biz.sbs.co.kr/amp/article/20000338607"],["디지털타임스","https://www.dt.co.kr/article/12087793"]]},
-{"id":"gov24","name":"정부24 (행정안전부)","short":"정부24","aliases":["정부24","행정안전부","행안부","어린이포털"],"domains":["gov.kr","mois.go.kr"],"when":"2026년 8월 17일 해킹 · 2024년 4월 오발급","scale":"해킹: 주민번호 36건·계정 55건 추정(규모 미확정) / 오발급: 1,233명","items":["주민등록번호","전화번호","아이디","비밀번호"],"note":"정부24 첫 해킹이에요. 9월 말까지도 정확한 규모가 확정되지 않았다는 보도가 있어요. 2024년 민원서류 오발급 건으로는 2026년 5월 과징금 2억 7,300만 원 처분을 받았어요.","status":[{"tag":"처분","text":"오발급 건 개인정보위 과징금 2억 7,300만 원","date":"2026-05-27"}],"src":[["인싸잇","https://mediawatch.kr/news/article.html?no=261208"],["바이라인네트워크","https://byline.network/2026/05/28-612/"]]},
-{"id":"tving","name":"티빙","short":"티빙","aliases":["티빙","TVING"],"domains":["tving.com"],"when":"2026년 6월 2일","scale":"약 1,953만 명 (처음 1,300만 명에서 늘어남)","items":["아이디","이름","생년월일","전화번호","이메일","비밀번호","계좌번호","CI·DI"],"note":"성별, 환불 계좌번호, CI·DI까지 포함됐어요. 회사 보상은 포인트·안심보험 등 1인당 체감 2만원 수준이라는 보도예요.","status":[{"tag":"소송","text":"법무법인 지향 공동소송 (1인 30만원 청구), 2차 모집, 누적 15만 명 넘음","date":"2026-09"},{"tag":"모집","text":"법무법인 세담 2차 원고 모집 (목표 10만 명)","date":"2026-09"}],"src":[["이투데이","https://etoday.co.kr/news/view/2595994"],["디지털데일리","https://www.ddaily.co.kr/page/view/2026091515535833834"]]},
-{"id":"ddareungi","name":"따릉이 (서울시설공단)","short":"따릉이","aliases":["따릉이","서울시설공단","서울자전거"],"domains":["bikeseoul.com","sisul.or.kr"],"when":"2026년 초 공개","scale":"약 462만 명","items":[],"note":"인증 없이 가입자 정보를 내려받을 수 있는 취약점이 원인이었고, 공단은 2년 가까이 유출을 몰랐다는 보도예요. 보상은 30일 정기권(하루 1시간) 수준이었어요.","status":[],"src":[["매일신문","https://www.imaeil.com/page/view/2026102321205971640"]]},
-{"id":"duo","name":"듀오 (결혼정보업체)","short":"듀오","aliases":["듀오정보","듀오","DUO"],"domains":["duo.co.kr"],"when":"2025년 1월 해킹","scale":"약 42만 7천 명","items":["아이디","비밀번호","이름","주민등록번호","주소","기타"],"note":"체중·직장명 같은 민감한 프로필 정보까지 포함됐어요.","status":[{"tag":"소송","text":"손해배상 소송 3차까지 1,072명 참여 (1인 100만원 청구)","date":"2026-06"}],"src":[["YTN","https://www.ytn.co.kr/_ln/0103_202606161809011929"]]},
-{"id":"coupang","name":"쿠팡","short":"쿠팡","aliases":["쿠팡","Coupang"],"domains":["coupang.com","coupangeats.com"],"when":"2025년 11월 공개","scale":"약 3,370만 명 (계정 3,756만 건)","items":["이름","이메일","전화번호","주소","공동현관 비밀번호","주문·이용내역"],"note":"개인정보위가 과징금 6,246억 원을 매겼어요(2026년 6월). 회사 자체 보상은 5만원 상당 이용권이었어요.","status":[{"tag":"결정","text":"소비자분쟁조정위 1인 10만원 배상 결정","date":"2026-07-31"},{"tag":"거부","text":"쿠팡이 조정안 거부, 신청인단은 한국소비자원 소송지원으로 공동소송 추진","date":"2026-09"},{"tag":"조정","text":"개인정보 분쟁조정위 집단분쟁조정 (1,676명, 추가 참가는 6월에 마감)","date":"2026-06"}],"src":[["SBS Biz","https://biz.sbs.co.kr/amp/article/20000334799"],["뉴시스","https://www.newsis.com/view/NISX20260731_0003731723"]]},
-{"id":"skt","name":"SK텔레콤 (유심 해킹)","short":"SK텔레콤","aliases":["SK텔레콤","SKT","에스케이텔레콤","T world","티월드"],"domains":["sktelecom.com","tworld.co.kr"],"when":"2025년 4월","scale":"약 2,324만 명","items":["유심 정보","전화번호"],"note":"유심 관련 정보 25종이 유출됐어요.","status":[{"tag":"결정","text":"개인정보 분쟁조정위 1인 30만원 배상 결정 (회사가 받지 않을 것으로 보도)","date":"2025-11"},{"tag":"거부","text":"소비자분쟁조정위 조정안 불수용, 소비자원이 소송 지원 검토","date":"2026-01-30"},{"tag":"소송","text":"여러 법무법인의 손해배상 소송 진행 중","date":"2026-01"}],"src":[["뉴시스","https://www.newsis.com/view/NISX20251119_0003409188"],["법률신문","https://www.lawtimes.co.kr/news/214746"]]},
-{"id":"kt","name":"KT","short":"KT","aliases":["KT","케이티"],"domains":["kt.com"],"when":"2025년","scale":"무단 소액결제·해킹 사고","items":[],"note":"","status":[{"tag":"준비","text":"일부 법무법인이 원고 모집 등 소송 준비","date":"2026-01"}],"src":[["법률신문","https://www.lawtimes.co.kr/news/214746"]]},
-{"id":"lottecard","name":"롯데카드","short":"롯데카드","aliases":["롯데카드"],"domains":["lottecard.co.kr"],"when":"2025년","scale":"","items":[],"note":"","status":[{"tag":"소송","text":"손해배상 소송 진행 중","date":"2026-01"}],"src":[["법률신문","https://www.lawtimes.co.kr/news/214746"]]},
-{"id":"shinhancard","name":"신한카드","short":"신한카드","aliases":["신한카드"],"domains":["shinhancard.com"],"when":"2025년","scale":"","items":[],"note":"","status":[{"tag":"준비","text":"일부 법무법인이 소송 준비","date":"2026-01"}],"src":[["법률신문","https://www.lawtimes.co.kr/news/214746"]]},
-{"id":"dayone","name":"데이원컴퍼니 (패스트캠퍼스·콜로소 등)","short":"패스트캠퍼스","aliases":["데이원컴퍼니","패스트캠퍼스","콜로소","fastcampus","coloso"],"domains":["fastcampus.co.kr","coloso.co.kr","day1company.co.kr"],"when":"2026년","scale":"브랜드 8곳","items":["이름","이메일","전화번호","비밀번호"],"note":"GitHub 키를 빼앗겨 침입당했다는 통지가 나갔어요.","status":[],"src":[["요즘IT","https://x.com/yozm_it/status/2065310431556808878"]]}
+{"id":"gov24","cat":"공공","nation":true,"name":"정부24 (행정안전부)","short":"정부24","aliases":["정부24","행정안전부","행안부","어린이포털"],"domains":["gov.kr","mois.go.kr"],"when":"2026년 8월 17일 해킹 · 2024년 4월 오발급","scale":"해킹: 대상자 100여 명 추정, 규모 미확정 / 오발급: 1,233명","items":["주민등록번호","전화번호","아이디","비밀번호"],"note":"행안부는 대상자를 특정하지 못해 개별 통지 대신 공지만 올렸고, 팝업 공지도 30일 뒤 내려갔다는 국감 지적이 있어요. 개인정보 악용이 의심되는 피해 사례는 접수한다고 밝혔어요.","tel":[["정부24 고객센터 · 평일 9~18시","1588-2188"],["정부민원안내콜센터 · 24시간","110"]],"web":[["정부24","https://www.gov.kr"],["국민신문고","https://www.epeople.go.kr"]],"status":[{"tag":"국감","text":"피해 공지가 30일 만에 내려가 구제 신청 기회가 사라졌다는 지적","date":"2026-10-06"},{"tag":"조사","text":"개인정보위가 행안부에 유출 경위 자료 제출 요구","date":"2026-09-21"},{"tag":"처분","text":"2024년 오발급 건 개인정보위 과징금 2억 7,300만 원","date":"2026-05-27"}],"src":[["디지털데일리","https://www.ddaily.co.kr/page/view/2026100617335954225"],["이데일리","https://tvm.edaily.co.kr/News/NewsRead?NewsId=02059846645583728&Kind=257"],["인싸잇","https://mediawatch.kr/news/article.html?no=261208"]]},
+{"id":"v1365","cat":"공공","nation":true,"name":"1365 자원봉사포털 (행정안전부)","short":"1365 자원봉사포털","aliases":["자원봉사포털","1365 자원봉사"],"domains":["1365.go.kr"],"when":"2026년","scale":"8,785명 (처음 796명에서 늘어남)","items":["이름","생년월일","전화번호"],"note":"","tel":[["정부민원안내콜센터 · 24시간","110"]],"web":[],"status":[],"src":[["스트레이트뉴스","https://www.straightnews.co.kr/news/articleView.html?idxno=312143"]]},
+{"id":"epost","cat":"공공","nation":true,"name":"인터넷우체국 (우정사업본부)","short":"인터넷우체국","aliases":["인터넷우체국","우정사업본부","우체국","epost"],"domains":["epost.go.kr","koreapost.go.kr"],"when":"2026년 11월 17~24일","scale":"약 73만 명","items":["이름","주소","전화번호"],"note":"등기우편 발송인·수취인 정보예요. 금융정보는 빠졌다고 발표했어요.","comp":"우편고객센터 전담팀이 피해를 접수하고, 실제 피해가 생기면 법령에 따라 배상하겠다고 밝혔어요.","tel":[["우편고객센터 · 평일 9~18시","1588-1300"]],"mail":"privacy@epost.kr","web":[["인터넷우체국","https://www.epost.go.kr"]],"status":[{"tag":"접수","text":"우편고객센터 전담팀 피해 접수 시작","date":"2026-12-01"}],"src":[["연합뉴스","https://www.koreancenter.or.kr/news/articleView.html?idxno=1447564"],["주간경향","https://weekly.khan.co.kr/article/202603180600061"]]},
+{"id":"kepco","cat":"공공","name":"한국전력 (한전ON·전자조달)","short":"한전","aliases":["한국전력","한전ON","한전 ON","한전","KEPCO","전자조달"],"domains":["kepco.co.kr"],"when":"2026년 11월","scale":"약 152만 명","items":["이름","주민등록번호","전화번호","주소","계좌번호","카드번호","이메일"],"note":"한전ON 고객 약 65만 명은 주민·외국인등록번호, 계좌·카드번호, 요금 정보까지 포함됐어요. 한전ON 홈페이지에서 내 유출 항목을 확인할 수 있어요.","comp":"유출 통지 고객에게 명의도용 차단 보안서비스 이용권을 무상 제공하고, 금융사기 피해가 나면 최대 1천만원까지 보상한다고 발표했어요.","tel":[["한전 고객센터","123"]],"web":[],"status":[{"tag":"조사","text":"개인정보위 현장 조사 착수","date":"2026-11-23"}],"src":[["연합뉴스","https://www.koreancenter.or.kr/news/articleView.html?idxno=1443334"],["파이낸셜뉴스","https://www.fnnews.com/news/202611251002140847"]]},
+{"id":"ddareungi","cat":"공공","name":"따릉이 (서울시설공단)","short":"따릉이","aliases":["따릉이","서울시설공단","서울자전거"],"domains":["bikeseoul.com","sisul.or.kr"],"when":"2026년 1월 공개 (2024년 6월 유출)","scale":"약 462만 건","items":["아이디","전화번호","생년월일","주소"],"note":"인증 없이 가입자 정보를 내려받을 수 있는 취약점이 원인이었고, 공단은 2년 가까이 유출을 몰랐다는 보도예요. 보상은 30일 정기권(하루 1시간) 수준이었어요.","tel":[],"web":[],"status":[],"src":[["매일신문","https://www.imaeil.com/page/view/2026102321205971640"]]},
+{"id":"skt","cat":"통신","name":"SK텔레콤 (유심 해킹)","short":"SK텔레콤","aliases":["SK텔레콤","SKT","에스케이텔레콤","T world","티월드"],"domains":["sktelecom.com","tworld.co.kr"],"when":"2025년 4월","scale":"약 2,324만 명","items":["유심 정보","전화번호"],"note":"유심 관련 정보 25종이 유출됐어요.","tel":[["SK텔레콤 고객센터","114"]],"web":[],"status":[{"tag":"결정","text":"개인정보 분쟁조정위 1인 30만원 배상 결정 (회사가 받지 않을 것으로 보도)","date":"2025-11"},{"tag":"거부","text":"소비자분쟁조정위 조정안 불수용, 소비자원이 소송 지원 검토","date":"2026-01-30"},{"tag":"소송","text":"여러 법무법인의 손해배상 소송 진행 중","date":"2026-01"}],"src":[["뉴시스","https://www.newsis.com/view/NISX20251119_0003409188"],["법률신문","https://www.lawtimes.co.kr/news/214746"]]},
+{"id":"kt","cat":"통신","name":"KT","short":"KT","aliases":["KT","케이티"],"domains":["kt.com"],"when":"2025년 9월","scale":"1만 6천여 명 (무단 소액결제 피해 포함)","items":["유심 정보","전화번호","기타"],"note":"","tel":[["KT 고객센터","100"]],"web":[],"status":[{"tag":"준비","text":"일부 법무법인이 원고 모집 등 소송 준비","date":"2026-01"}],"src":[["법률신문","https://www.lawtimes.co.kr/news/214746"]]},
+{"id":"freet","cat":"통신","name":"프리티 (프리텔레콤 알뜰폰)","short":"프리티","aliases":["프리티","프리텔레콤","freeT"],"domains":["freet.co.kr"],"when":"2026년 12월 4일 공개","scale":"5만 7,731명","items":["이름","주소","CI·DI","주민등록번호","계좌번호","카드번호"],"note":"이름·주소·CI·DI 등 14개 항목, 일부 고객은 주민번호·계좌·카드번호까지 포함됐어요.","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"coupang","cat":"쇼핑·생활","name":"쿠팡","short":"쿠팡","aliases":["쿠팡","Coupang"],"domains":["coupang.com","coupangeats.com"],"when":"2025년 11월 공개","scale":"약 3,370만 명 (계정 3,756만 건)","items":["이름","이메일","전화번호","주소","공동현관 비밀번호","주문·이용내역"],"note":"개인정보위가 과징금 6,246억 원을 매겼어요(2026년 6월).","comp":"회사 자체 보상은 5만원 상당 이용권이었어요.","tel":[["쿠팡 고객센터 · 24시간","1577-7011"]],"web":[],"status":[{"tag":"결정","text":"소비자분쟁조정위 1인 10만원 배상 결정","date":"2026-07-31"},{"tag":"거부","text":"쿠팡이 조정안 거부, 신청인단은 한국소비자원 소송지원으로 공동소송 추진","date":"2026-09"},{"tag":"조정","text":"개인정보 분쟁조정위 집단분쟁조정 (1,676명, 추가 참가는 6월에 마감)","date":"2026-06"}],"src":[["SBS Biz","https://biz.sbs.co.kr/amp/article/20000334799"],["뉴시스","https://www.newsis.com/view/NISX20260731_0003731723"]]},
+{"id":"cu","cat":"쇼핑·생활","name":"CU 편의점택배 (BGF네트웍스)","short":"CU 편의점택배","aliases":["CU편의점택배","CU 편의점택배","CU POST","BGF네트웍스","씨유"],"domains":["cupost.co.kr"],"when":"2026년 6월 4일","scale":"조사 중","items":["이름","전화번호","이메일","주소","아이디","비밀번호","CI·DI"],"note":"","tel":[],"web":[],"status":[],"src":[["경향신문","https://www.khan.co.kr/article/202606061329001"]]},
+{"id":"gsretail","cat":"쇼핑·생활","name":"GS리테일 (GS25·GS샵)","short":"GS리테일","aliases":["GS리테일","GS25","GS샵","GS SHOP"],"domains":["gsretail.com","gsshop.com"],"when":"2025년 1~2월","scale":"약 166만 명","items":["이름","전화번호","주소","기타"],"note":"다른 곳에서 새어 나간 아이디·비밀번호를 대입하는 공격이었어요. GS샵은 개인통관고유부호까지 포함됐어요.","tel":[],"web":[],"status":[],"src":[["청년일보","https://www.youthdaily.co.kr/news/article.html?no=207718"]]},
+{"id":"gmarket","cat":"쇼핑·생활","name":"G마켓","short":"G마켓","aliases":["G마켓","지마켓","Gmarket"],"domains":["gmarket.co.kr"],"when":"2026년 10월 28일","scale":"약 90만 명","items":[],"note":"비밀번호는 유출되지 않았다고 했어요.","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"lfmall","cat":"쇼핑·생활","name":"LF몰","short":"LF몰","aliases":["LF몰","LFmall","LF 몰"],"domains":["lfmall.co.kr"],"when":"2026년 12월 4일","scale":"15만 3,376명","items":["아이디","비밀번호","이름","생년월일","전화번호","이메일"],"note":"","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"hollys","cat":"쇼핑·생활","name":"할리스 (멤버십)","short":"할리스","aliases":["할리스","HOLLYS"],"domains":["hollys.co.kr"],"when":"2026년 9월","scale":"약 276만 건","items":["비밀번호"],"note":"","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"c29cm","cat":"쇼핑·생활","name":"29CM","short":"29CM","aliases":["29CM","이십구센티미터"],"domains":["29cm.co.kr"],"when":"2026년 8월 27일","scale":"약 16만 건","items":["주문·이용내역"],"note":"주문조회 기능을 노린 대량 조회였어요.","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"dior","cat":"쇼핑·생활","name":"디올·티파니","short":"디올","aliases":["디올","Dior","티파니","Tiffany"],"domains":["dior.com","tiffany.co.kr"],"when":"2025년 5월","scale":"디올 약 195만 명, 티파니 약 4,600명","items":[],"note":"고객관리 클라우드 접근 권한을 빼앗긴 사고예요.","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"duo","cat":"쇼핑·생활","name":"듀오 (결혼정보업체)","short":"듀오","aliases":["듀오정보","듀오","DUO"],"domains":["duo.co.kr"],"when":"2025년 1월 해킹","scale":"약 42만 7천 명","items":["아이디","비밀번호","이름","주민등록번호","주소","기타"],"note":"체중·직장명 같은 민감한 프로필 정보까지 포함됐어요.","tel":[],"web":[],"status":[{"tag":"소송","text":"손해배상 소송 3차까지 1,072명 참여 (1인 100만원 청구)","date":"2026-06"}],"src":[["YTN","https://www.ytn.co.kr/_ln/0103_202606161809011929"]]},
+{"id":"gangnam","cat":"쇼핑·생활","name":"강남언니","short":"강남언니","aliases":["강남언니"],"domains":["gangnamunni.com"],"when":"2026년 9월 4일","scale":"21만 9,700명","items":[],"note":"","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"koreanair","cat":"쇼핑·생활","name":"대한항공","short":"대한항공","aliases":["대한항공","Korean Air"],"domains":["koreanair.com"],"when":"2026년 10월 23일","scale":"약 10만 7천 건","items":["기타"],"note":"예약번호가 확인된 유출 항목이에요.","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"lottecard","cat":"금융","name":"롯데카드","short":"롯데카드","aliases":["롯데카드","LOTTE CARD"],"domains":["lottecard.co.kr"],"when":"2025년 9월","scale":"약 297만 명 (28만 명은 CVC 포함)","items":["카드번호","기타"],"note":"28만 명은 카드번호·유효기간·CVC까지 새어 나갔어요. 홈페이지·앱 '개인신용정보 유출 여부 확인' 메뉴에서 조회할 수 있어요.","comp":"부정사용 피해가 나면 전액 보상하겠다고 했어요.","tel":[["롯데카드 고객센터","1588-8100"]],"web":[],"status":[{"tag":"소송","text":"손해배상 소송 진행 중","date":"2026-01"}],"src":[["국민일보 쿠키뉴스","https://www.kukinews.com/article/view/kuk202509200014"],["한국경제","https://www.hankyung.com/article/2025091833791"]]},
+{"id":"bank2026","cat":"금융","name":"신한은행 등 금융권 해킹","short":"신한은행","aliases":["신한은행","신한 SOL","국민은행","KB국민","하나은행","부산은행","예가람","웰컴저축은행","현대캐피탈","대신증권","빗썸"],"domains":["shinhan.com","kbstar.com","hanabank.com","busanbank.co.kr","hyundaicapital.com","daishin.com","bithumb.com"],"when":"2026년 10월","scale":"신한은행 약 2만 5천 명 (금융회사 16곳 침해 확인)","items":["이름","전화번호","CI·DI","주민등록번호","기타"],"note":"신한은행은 연소득·대출 한도 같은 대출 신청 정보가 새어 나갔어요. 홈페이지 '고객정보 유출 조회' 메뉴에서 확인할 수 있어요.","comp":"은행장이 손해가 생기면 전액 보상하겠다고 했어요.","tel":[],"web":[],"status":[{"tag":"모집","text":"법무법인 세담 손해배상 원고 모집 (참가비 1만원, 성과보수 10%)","date":"2026-10-07"},{"tag":"모임","text":"네이버 '신한은행 해킹 피해자 집단소송 카페' 개설","date":"2026-10-07"}],"src":[["SBS Biz","https://biz.sbs.co.kr/amp/article/20000338607"],["YTN","https://www.ytn.co.kr/_ln/0102_202610011459090518"]]},
+{"id":"payco","cat":"금융","name":"NHN페이코","short":"페이코","aliases":["페이코","PAYCO","NHN페이코"],"domains":["payco.com"],"when":"2026년 12월 5일","scale":"606만 명 (개인 570만 명)","items":["이름","주소","전화번호","계좌번호","생년월일","CI·DI"],"note":"계좌는 암호화돼 있었다고 했어요.","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"noran","cat":"금융","name":"노란우산공제","short":"노란우산","aliases":["노란우산","노란우산공제"],"domains":["8899.or.kr"],"when":"2026년 11월 10일","scale":"36만 2천 명","items":["계좌번호","기타"],"note":"","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"hyundaicard","cat":"금융","name":"현대카드 (가맹점주)","short":"현대카드","aliases":["현대카드"],"domains":["hyundaicard.com"],"when":"2026년 12월 6일","scale":"약 80만 명 (가맹점주)","items":["이름","전화번호","주소","이메일","계좌번호"],"note":"가맹점주 정보예요.","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"shinhancard","cat":"금융","name":"신한카드","short":"신한카드","aliases":["신한카드"],"domains":["shinhancard.com"],"when":"2025년","scale":"","items":[],"note":"","tel":[],"web":[],"status":[{"tag":"준비","text":"일부 법무법인이 소송 준비","date":"2026-01"}],"src":[["법률신문","https://www.lawtimes.co.kr/news/214746"]]},
+{"id":"tving","cat":"콘텐츠·교육","name":"티빙","short":"티빙","aliases":["티빙","TVING"],"domains":["tving.com"],"when":"2026년 6월 2일","scale":"약 1,953만 명 (처음 1,300만 명에서 늘어남)","items":["아이디","이름","생년월일","전화번호","이메일","비밀번호","계좌번호","CI·DI"],"note":"앱 첫 화면 '개인정보 유출 조회'로 내 항목을 확인할 수 있어요. 악용 의심 전화·메일은 티빙 고객센터 피해 접수 창구로 알리면 돼요.","comp":"회사 보상은 포인트·안심보험 등 1인당 체감 2만원 수준이라는 보도예요.","tel":[],"web":[],"status":[{"tag":"소송","text":"법무법인 지향 공동소송 (1인 30만원 청구), 2차 모집, 누적 15만 명 넘음","date":"2026-09"},{"tag":"모집","text":"법무법인 세담 2차 원고 모집 (목표 10만 명)","date":"2026-09"},{"tag":"모집","text":"대구참여연대 원고 모집","date":"2026-07"}],"src":[["이투데이","https://etoday.co.kr/news/view/2595994"],["디지털데일리","https://www.ddaily.co.kr/page/view/2026091515535833834"]]},
+{"id":"lezhin","cat":"콘텐츠·교육","name":"레진코믹스","short":"레진코믹스","aliases":["레진코믹스","레진","Lezhin"],"domains":["lezhin.com"],"when":"2026년 12월 3일 공개","scale":"약 324만 건","items":["생년월일","이메일"],"note":"","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"netmarble","cat":"콘텐츠·교육","name":"넷마블","short":"넷마블","aliases":["넷마블","Netmarble"],"domains":["netmarble.com","netmarble.net"],"when":"2025년 11월","scale":"611만 명 (휴면 회원 포함)","items":[],"note":"PC 게임 포털 해킹이었어요.","tel":[],"web":[],"status":[],"src":[["전자신문","https://www.etnews.com/20251209000214"]]},
+{"id":"yes24","cat":"콘텐츠·교육","name":"예스24","short":"예스24","aliases":["예스24","YES24"],"domains":["yes24.com"],"when":"2025년 6월","scale":"규모 미확정 (회원 정보 조회 보도)","items":[],"note":"랜섬웨어로 서비스가 며칠 멈췄던 사고예요.","tel":[],"web":[],"status":[],"src":[["청년일보","https://www.youthdaily.co.kr/news/article.html?no=207718"]]},
+{"id":"kyowon","cat":"콘텐츠·교육","name":"교원그룹 (구몬·빨간펜 등)","short":"교원","aliases":["교원그룹","교원구몬","구몬","빨간펜"],"domains":["kyowon.co.kr"],"when":"2026년 1월 10일","scale":"약 960만 명 (추산)","items":[],"note":"전 계열사 랜섬웨어 공격이었어요.","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"jungsang","cat":"콘텐츠·교육","name":"정상어학원","short":"정상어학원","aliases":["정상어학원","정상제이엘에스","JLS"],"domains":["jls.co.kr"],"when":"2026년 8월 17일","scale":"약 26만 건","items":[],"note":"","tel":[],"web":[],"status":[],"src":[["유출 사고 일지","https://blog.iinfo.kr/finance/personal-data-breach-timeline-2025-2026/"]]},
+{"id":"dayone","cat":"콘텐츠·교육","name":"데이원컴퍼니 (패스트캠퍼스·콜로소 등)","short":"패스트캠퍼스","aliases":["데이원컴퍼니","패스트캠퍼스","콜로소","fastcampus","coloso"],"domains":["fastcampus.co.kr","coloso.co.kr","day1company.co.kr"],"when":"2026년","scale":"브랜드 8곳","items":["이름","이메일","전화번호","비밀번호"],"note":"GitHub 키를 빼앗겨 침입당했다는 통지가 나갔어요.","tel":[],"web":[],"status":[],"src":[["요즘IT","https://x.com/yozm_it/status/2065310431556808878"]]},
+{"id":"albamon","cat":"콘텐츠·교육","name":"알바몬","short":"알바몬","aliases":["알바몬"],"domains":["albamon.com"],"when":"2025년 4월","scale":"임시저장 이력서 2만 2,473건","items":["이름","전화번호","이메일"],"note":"","tel":[],"web":[],"status":[],"src":[["MTN","https://news.mtn.co.kr/news-detail/2025062511434614697"]]}
 ]
 </script>
 
@@ -275,8 +385,10 @@ textarea{width:100%;min-height:110px;padding:12px;border:1.5px solid var(--hair)
 {
 const SITE_URL = 'https://jasper8350.github.io/leak/';
 const SNS = { instagram: '', threads: '', youtube: '' };
-const K = 'leakkit.v1';
+const K = 'leakkit.v2';
+const CATS = ['공공', '통신', '쇼핑·생활', '금융', '콘텐츠·교육'];
 const DB = JSON.parse(document.getElementById('db').textContent);
+const BY = Object.fromEntries(DB.map(i => [i.id, i]));
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const enc = encodeURIComponent;
@@ -284,54 +396,45 @@ const pad = n => String(n).padStart(2, '0');
 const ymd = (y, m, d) => y + '-' + pad(m) + '-' + pad(d);
 const now = new Date();
 const TODAY = ymd(now.getFullYear(), now.getMonth() + 1, now.getDate());
+const dOf = t => { const d = new Date(t); return isNaN(d) ? '' : ymd(d.getFullYear(), d.getMonth() + 1, d.getDate()); };
 const kdate = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? (+m[1]) + '년 ' + (+m[2]) + '월 ' + (+m[3]) + '일' : '(날짜)'; };
+const say = t => { $('#msg').textContent = t; };
 
 const ITEMS = [
-  ['이름', /이름|성명|고객명/, 'l'],
-  ['주민등록번호', /주민\s?(등록)?\s?번호|외국인\s?등록\s?번호/, 'h'],
-  ['전화번호', /전화|휴대폰|핸드폰|연락처/, 'm'],
-  ['주소', /주소|배송지/, 'm'],
-  ['이메일', /이메일|e-?mail|메일\s?주소/i, 'l'],
-  ['아이디', /아이디|계정\s?정보|\bID\b/, 'm'],
-  ['비밀번호', null, 'h'],
-  ['생년월일', /생년월일/, 'm'],
-  ['계좌번호', /계좌/, 'h'],
-  ['카드번호', /카드\s?번호|카드\s?정보/, 'h'],
-  ['CI·DI', /연계\s?정보|중복\s?가입\s?확인|\bCI\b|\bDI\b/, 'h'],
-  ['공동현관 비밀번호', /공동\s?현관/, 'h'],
-  ['주문·이용내역', /주문|이용\s?내역|구매\s?내역|결제\s?내역/, 'l'],
-  ['유심 정보', /유심|USIM|IMSI/i, 'm'],
-  ['기타', null, 'l']
+  ['이름', /이름|성명|고객명/, 'l'], ['주민등록번호', /주민\s?(등록)?\s?번호|외국인\s?등록\s?번호|고유식별/, 'h'],
+  ['전화번호', /전화|휴대폰|핸드폰|연락처/, 'm'], ['주소', /주소|배송지/, 'm'], ['이메일', /이메일|e-?mail|메일\s?주소/i, 'l'],
+  ['아이디', /아이디|계정\s?정보|\bID\b/, 'm'], ['비밀번호', null, 'h'], ['생년월일', /생년월일/, 'm'], ['계좌번호', /계좌/, 'h'],
+  ['카드번호', /카드\s?번호|카드\s?정보|CVC/i, 'h'], ['CI·DI', /연계\s?정보|중복\s?가입\s?확인|\bCI\b|\bDI\b/, 'h'],
+  ['공동현관 비밀번호', /공동\s?현관/, 'h'], ['주문·이용내역', /주문|이용\s?내역|구매\s?내역|결제\s?내역/, 'l'],
+  ['유심 정보', /유심|USIM|IMSI/i, 'm'], ['기타', null, 'l']
 ];
 const LV = Object.fromEntries(ITEMS.map(x => [x[0], x[2]]));
 const SHORT = ['bit.ly','han.gl','me2.kr','url.kr','vo.la','t.ly','tinyurl.com','buly.kr','c11.kr','zrr.kr','abit.ly','t.co','goo.gl','is.gd','cutt.ly','rb.gy','shorturl.at','naver.me'];
 
 let store = {};
 try { store = JSON.parse(localStorage.getItem(K)) || {}; } catch (e) { store = {}; }
+store.cases = Array.isArray(store.cases) ? store.cases : [];
+store.common = store.common || {};
 const save = () => { try { localStorage.setItem(K, JSON.stringify(store)); } catch (e) {} };
+const FILES = new Map();
+let AI, busy = false;
 
-let files = [], picked = '', S = null, AI;
-
-/* ---------- 회사 찾기 ---------- */
+/* ---------- 찾기 ---------- */
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const aliasRe = a => /^[A-Za-z0-9 .\-]+$/.test(a) ? new RegExp('\\b' + reEsc(a) + '\\b', 'i') : new RegExp(reEsc(a));
-function matchInc(t) {
-  let best = null, bs = 0;
-  for (const inc of DB) {
-    let s = 0;
-    for (const a of inc.aliases) if (aliasRe(a).test(t)) s += a.length;
-    if (s > bs) { bs = s; best = inc; }
-  }
-  return best;
+const RE = new Map();
+const aliasRe = a => { if (!RE.has(a)) RE.set(a, /^[A-Za-z0-9 .\-]+$/.test(a) ? new RegExp('\\b' + reEsc(a) + '\\b', 'i') : new RegExp(reEsc(a))); return RE.get(a); };
+function scoreAll(t) {
+  const out = [];
+  for (const inc of DB) { let s = 0; for (const a of inc.aliases) if (aliasRe(a).test(t)) s += a.length; if (s) out.push([inc, s]); }
+  out.sort((a, b) => b[1] - a[1]);
+  return out.slice(0, 5).map(x => x[0]);
 }
+const matchOne = t => scoreAll(t)[0] || null;
 function detectItems(t) {
   const out = [];
   for (const [n, re] of ITEMS) {
-    if (n === '비밀번호') {
-      const a = (t.match(/비밀\s?번호|패스워드/g) || []).length;
-      const b = (t.match(/공동\s?현관\s?(출입\s?)?비밀\s?번호/g) || []).length;
-      if (a > b) out.push(n);
-    } else if (re && re.test(t)) out.push(n);
+    if (n === '비밀번호') { const a = (t.match(/비밀\s?번호|패스워드/g) || []).length, b = (t.match(/공동\s?현관\s?(출입\s?)?비밀\s?번호/g) || []).length; if (a > b) out.push(n); }
+    else if (re && re.test(t)) out.push(n);
   }
   return out;
 }
@@ -339,16 +442,11 @@ function findDate(t) {
   let m = t.match(/(20\d{2})\s*[.\-\/년]\s*(\d{1,2})\s*[.\-\/월]\s*(\d{1,2})/);
   if (m && +m[2] >= 1 && +m[2] <= 12 && +m[3] >= 1 && +m[3] <= 31) return ymd(+m[1], +m[2], +m[3]);
   m = t.match(/(\d{1,2})\s*월\s*(\d{1,2})\s*일/);
-  if (m && +m[1] >= 1 && +m[1] <= 12 && +m[2] >= 1 && +m[2] <= 31) {
-    let y = now.getFullYear();
-    if (new Date(y, +m[1] - 1, +m[2]) > now) y--;
-    return ymd(y, +m[1], +m[2]);
-  }
+  if (m && +m[1] >= 1 && +m[1] <= 12 && +m[2] >= 1 && +m[2] <= 31) { let y = now.getFullYear(); if (new Date(y, +m[1] - 1, +m[2]) > now) y--; return ymd(y, +m[1], +m[2]); }
   return '';
 }
 function phish(t) {
-  const w = [];
-  const body = t.replace(/[\w.+-]+@[\w.-]+/g, ' ');
+  const w = [], body = t.replace(/[\w.+-]+@[\w.-]+/g, ' ');
   const urls = body.match(/(?:https?:\/\/)?(?:[a-z0-9-]+\.)+[a-z]{2,}(?:\/[^\s)]*)?/gi) || [];
   for (const u of urls) {
     const host = u.replace(/^https?:\/\//i, '').split('/')[0].toLowerCase();
@@ -361,23 +459,136 @@ function phish(t) {
   if (/보상금|환급금|지원금/.test(t) && urls.length) w.push('보상금을 준다며 링크를 누르게 해요');
   return [...new Set(w)];
 }
-function parseLocal(t) {
-  const r = { id: '', co: '', date: '', items: [], warn: [], summary: '', contact: '' };
-  if (!t) return r;
+function parse(t) {
   const tt = t + '\n' + t.replace(/[ \t]+/g, '');
-  const inc = matchInc(tt);
-  if (inc) { r.id = inc.id; r.co = inc.short; }
-  else {
-    const m = [...t.matchAll(/\[([^\]\n]{2,24})\]/g)].map(x => x[1].trim()).find(x => !/발신|광고|안내|공지|알림/.test(x));
-    if (m) r.co = m;
-  }
-  r.items = detectItems(tt);
-  r.date = findDate(t);
-  r.warn = phish(t);
-  return r;
+  const incs = scoreAll(tt);
+  let co = '';
+  if (!incs.length) { const m = [...t.matchAll(/\[([^\]\n]{2,24})\]/g)].map(x => x[1].trim()).find(x => !/발신|광고|안내|공지|알림/.test(x)); if (m) co = m; }
+  return { incs, co, items: detectItems(tt), date: findDate(t), warn: phish(t) };
 }
 
-/* ---------- Claude로 캡처 읽기 (Claude 안에서만) ---------- */
+/* ---------- 내 피해 목록 ---------- */
+const keyOf = (id, co) => id || 'c:' + co;
+const getCase = k => store.cases.find(c => c.key === k);
+function addCase(id, co, extra) {
+  const inc = id && BY[id];
+  const key = keyOf(id, co);
+  let c = getCase(key);
+  if (!c) {
+    c = { key, id: id || '', co: inc ? inc.short : co, date: '', dateFound: false, items: [], itemsFromDb: false, warn: [], ev: [], done: {} };
+    if (inc && inc.items.length) { c.items = inc.items.slice(); c.itemsFromDb = true; }
+    store.cases.push(c);
+  }
+  if (extra) {
+    if (extra.items && extra.items.length) { c.items = c.itemsFromDb ? extra.items.slice() : [...new Set(c.items.concat(extra.items))]; c.itemsFromDb = false; }
+    if (extra.date && !c.dateFound) { c.date = extra.date; c.dateFound = true; }
+    if (extra.warn) c.warn = [...new Set(c.warn.concat(extra.warn))];
+    if (extra.ev) c.ev.push(extra.ev);
+    if (extra.summary) c.summary = extra.summary;
+  }
+  if (!c.date) c.date = TODAY;
+  return c;
+}
+function removeCase(k) {
+  store.cases = store.cases.filter(c => c.key !== k); FILES.delete(k);
+  if (store.active === k) store.active = store.cases[0] ? store.cases[0].key : '';
+  save(); renderAll();
+}
+const active = () => getCase(store.active) || store.cases[0];
+
+/* ---------- 파일 읽기 (기기 안) ---------- */
+const OCR_JS = 'https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.min.js';
+const PDF_JS = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+const PDF_WK = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+const ZIP_JS = 'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';
+const loaded = {};
+function loadScript(src) {
+  if (!loaded[src]) loaded[src] = new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = () => { delete loaded[src]; rej(new Error('load')); }; document.head.append(s); });
+  return loaded[src];
+}
+let ocrW = null, ocrNote = '';
+async function ocrCanvas(c) {
+  if (!window.Tesseract) await loadScript(OCR_JS);
+  if (!ocrW) ocrW = await window.Tesseract.createWorker(['kor', 'eng'], 1, { logger: m => { if (m.status === 'recognizing text') say(ocrNote + Math.round((m.progress || 0) * 100) + '%'); else if (/load/.test(m.status || '')) say('글자 읽기 프로그램을 준비하는 중이에요… 처음 한 번만 받아요.'); } });
+  const r = await ocrW.recognize(c);
+  return ((r && r.data && r.data.text) || '').trim();
+}
+function toCanvas(src, w, h) {
+  const sc = Math.min(1, 1600 / w), c = document.createElement('canvas');
+  c.width = Math.round(w * sc); c.height = Math.round(h * sc);
+  const x = c.getContext('2d', { willReadFrequently: true });
+  x.drawImage(src, 0, 0, c.width, c.height);
+  const d = x.getImageData(0, 0, c.width, c.height), p = d.data;
+  let sum = 0;
+  for (let i = 0; i < p.length; i += 4) { const g = (p[i] * 299 + p[i + 1] * 587 + p[i + 2] * 114) / 1000; p[i] = p[i + 1] = p[i + 2] = g; sum += g; }
+  if (sum / (p.length / 4) < 110) for (let i = 0; i < p.length; i += 4) p[i] = p[i + 1] = p[i + 2] = 255 - p[i];
+  x.putImageData(d, 0, 0);
+  return c;
+}
+async function readImage(f) {
+  const url = URL.createObjectURL(f);
+  try {
+    const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = url; });
+    try { return await ocrCanvas(toCanvas(img, img.naturalWidth, img.naturalHeight)); }
+    catch (e) { if (AI && AI.img) return await aiImageText(f); throw e; }
+  } finally { URL.revokeObjectURL(url); }
+}
+async function readPdf(f) {
+  await loadScript(PDF_JS);
+  const lib = window.pdfjsLib;
+  lib.GlobalWorkerOptions.workerSrc = PDF_WK;
+  const doc = await lib.getDocument({ data: new Uint8Array(await f.arrayBuffer()) }).promise;
+  let t = '';
+  for (let i = 1; i <= Math.min(doc.numPages, 6); i++) { const pg = await doc.getPage(i); const tc = await pg.getTextContent(); t += tc.items.map(x => x.str).join(' ') + '\n'; }
+  if (t.replace(/\s/g, '').length < 20) {
+    for (let i = 1; i <= Math.min(doc.numPages, 2); i++) {
+      const pg = await doc.getPage(i), vp = pg.getViewport({ scale: 2 }), c = document.createElement('canvas');
+      c.width = vp.width; c.height = vp.height;
+      await pg.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+      t += await ocrCanvas(toCanvas(c, c.width, c.height)) + '\n';
+    }
+  }
+  return t;
+}
+const binStr = buf => { const b = new Uint8Array(buf); let s = ''; for (let i = 0; i < b.length; i += 8192) s += String.fromCharCode.apply(null, b.subarray(i, i + 8192)); return s; };
+const binBytes = s => { const b = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) b[i] = s.charCodeAt(i) & 255; return b; };
+const decodeAs = (bytes, cs) => { try { return new TextDecoder(cs || 'utf-8').decode(bytes); } catch (e) { return new TextDecoder('utf-8').decode(bytes); } };
+const qp = s => s.replace(/=\r?\n/g, '').replace(/=([0-9A-F]{2})/gi, (m, h) => String.fromCharCode(parseInt(h, 16)));
+const stripHtml = h => new DOMParser().parseFromString(h, 'text/html').body.textContent || '';
+const words = h => h.replace(/=\?([^?]+)\?([BbQq])\?([^?]*)\?=/g, (m, cs, e, t) => { try { return decodeAs(binBytes(e.toUpperCase() === 'B' ? atob(t) : qp(t.replace(/_/g, ' '))), cs); } catch (x) { return t; } });
+function mime(raw) {
+  const i = raw.search(/\r?\n\r?\n/), head = i < 0 ? raw : raw.slice(0, i), body = i < 0 ? '' : raw.slice(i).replace(/^\r?\n\r?\n/, '');
+  const h = head.replace(/\r?\n[ \t]+/g, ' ');
+  const get = n => { const m = h.match(new RegExp('^' + n + ':\\s*(.*)$', 'im')); return m ? m[1] : ''; };
+  const ct = get('Content-Type'), te = get('Content-Transfer-Encoding').trim().toLowerCase();
+  const cs = (ct.match(/charset="?([^";\s]+)/i) || [])[1], bd = (ct.match(/boundary="?([^";]+)"?/i) || [])[1];
+  const out = { subject: words(get('Subject')), from: words(get('From')), date: get('Date'), text: '', html: false };
+  if (/multipart/i.test(ct) && bd) {
+    let plain = '', html = '';
+    for (const p of body.split('--' + bd)) { if (!p.trim() || p.trim() === '--') continue; const s = mime(p.replace(/^\r?\n/, '')); if (s.html) html = html || s.text; else if (s.text) plain += s.text + '\n'; }
+    out.text = plain || html;
+  } else {
+    let bytes;
+    if (te === 'base64') bytes = binBytes(atob(body.replace(/[^A-Za-z0-9+/=]/g, ''))); else if (te === 'quoted-printable') bytes = binBytes(qp(body)); else bytes = binBytes(body);
+    let t = decodeAs(bytes, cs);
+    if (/html/i.test(ct)) { out.html = true; t = stripHtml(t); }
+    out.text = t;
+  }
+  return out;
+}
+async function readTextFile(f) {
+  const buf = await f.arrayBuffer();
+  let t;
+  try { t = new TextDecoder('utf-8', { fatal: true }).decode(buf); } catch (e) { t = decodeAs(new Uint8Array(buf), 'euc-kr'); }
+  return /\.html?$/i.test(f.name) ? stripHtml(t) : t;
+}
+async function readEml(f) {
+  const m = mime(binStr(await f.arrayBuffer()));
+  return { text: [m.subject, m.from, m.text].filter(Boolean).join('\n'), date: dOf(m.date) };
+}
+const kindOf = f => /^image\//.test(f.type) && !/heic|heif/i.test(f.type) ? 'img' : /\.pdf$/i.test(f.name) ? 'pdf' : /\.eml$/i.test(f.name) ? 'eml' : /\.(txt|html?|md)$/i.test(f.name) ? 'txt' : /\.(heic|heif)$/i.test(f.name) ? 'heic' : '';
+
+/* ---------- Claude (Claude 안에서만) ---------- */
 const aiP = (async () => {
   try {
     if (!window.claude || !window.claude.use) return null;
@@ -388,167 +599,62 @@ const aiP = (async () => {
     return { s, img };
   } catch (e) { return null; }
 })();
-aiP.then(v => { if (AI === undefined) AI = v; hint(); });
-function hint() {
-  const h = $('#dropHint');
-  if (AI && AI.img) h.textContent = '캡처를 고르면 Claude가 글자를 읽어 회사·날짜·항목을 채워요. 최대 3장.';
+aiP.then(v => { AI = v; });
+async function aiImageText(f) {
+  const prompt = '이 캡처는 한국 회사·기관의 개인정보 유출 안내일 수 있다. 보이는 글자를 그대로 옮겨 적어. 설명은 붙이지 마.';
+  const r = await AI.s(prompt, { images: [f] });
+  return (r && r.text) || '';
 }
 
-/* ---------- 기기 안에서 글자 읽기 (Tesseract.js, 캡처는 밖으로 안 나감) ---------- */
-const OCR_JS = 'https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.min.js';
-const readDone = new WeakSet();
-let ocrW = null;
-function loadScript(src) {
-  return new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = () => rej(new Error('load')); document.head.append(s); });
-}
-async function prep(f) {
-  const url = URL.createObjectURL(f);
-  try {
-    const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = url; });
-    const sc = Math.min(1, 1600 / img.naturalWidth);
-    const c = document.createElement('canvas');
-    c.width = Math.round(img.naturalWidth * sc); c.height = Math.round(img.naturalHeight * sc);
-    const x = c.getContext('2d', { willReadFrequently: true });
-    x.drawImage(img, 0, 0, c.width, c.height);
-    const d = x.getImageData(0, 0, c.width, c.height), p = d.data;
-    let sum = 0;
-    for (let i = 0; i < p.length; i += 4) { const g = (p[i] * 299 + p[i + 1] * 587 + p[i + 2] * 114) / 1000; p[i] = p[i + 1] = p[i + 2] = g; sum += g; }
-    if (sum / (p.length / 4) < 110) for (let i = 0; i < p.length; i += 4) { p[i] = p[i + 1] = p[i + 2] = 255 - p[i]; }
-    x.putImageData(d, 0, 0);
-    return c;
-  } finally { URL.revokeObjectURL(url); }
-}
-async function ocrFiles(list) {
-  if (!window.Tesseract) { say('글자 읽기 프로그램을 내려받는 중이에요… 처음 한 번만 받아요.'); await loadScript(OCR_JS); }
-  if (!ocrW) {
-    ocrW = await window.Tesseract.createWorker(['kor', 'eng'], 1, {
-      logger: m => {
-        if (m.status === 'recognizing text') say('캡처 글자를 읽는 중이에요… ' + Math.round((m.progress || 0) * 100) + '%');
-        else if (/load/.test(m.status || '')) say('글자 읽기 프로그램을 준비하는 중이에요… 처음 한 번만 받아요.');
-      }
-    });
+/* ---------- 증빙 처리 ---------- */
+let evRows = [];
+async function processFiles(list) {
+  if (busy) { say('지금 읽는 중이에요. 끝난 뒤 다시 넣어 주세요.'); return; }
+  const fs = [...list].filter(f => !/^\./.test(f.name)).slice(0, 60);
+  if (!fs.length) { say('읽을 파일이 없어요.'); return; }
+  busy = true;
+  if (AI === undefined) { const v = await Promise.race([aiP, new Promise(r => setTimeout(() => r(undefined), 2500))]); if (v !== undefined) AI = v; }
+  let n = 0, hit = 0;
+  for (const f of fs) {
+    n++;
+    const row = { name: f.webkitRelativePath || f.name, st: '읽는 중', keys: [], file: f };
+    evRows.unshift(row); drawEv();
+    ocrNote = '증빙 읽는 중 ' + n + '/' + fs.length + ' — ' + f.name + ' ';
+    say(ocrNote);
+    try {
+      const k = kindOf(f);
+      let text = '', date = '';
+      if (k === 'img') text = await readImage(f);
+      else if (k === 'pdf') text = await readPdf(f);
+      else if (k === 'eml') { const r = await readEml(f); text = r.text; date = r.date; }
+      else if (k === 'txt') text = await readTextFile(f);
+      else { row.st = k === 'heic' ? 'HEIC 사진은 못 읽어요. JPG로 바꾸거나 캡처해 주세요' : '이 형식은 못 읽어요'; drawEv(); continue; }
+      const p = parse(text);
+      const evd = date || p.date || dOf(f.lastModified);
+      const ev = { name: f.name, kind: k, date: evd };
+      row.date = evd; row.items = p.items; row.warn = p.warn;
+      if (p.incs.length) {
+        for (const inc of p.incs) { addCase(inc.id, '', { items: p.items, date: p.date || date, warn: p.warn, ev }); keepFile(inc.id, f, evd); row.keys.push(inc.id); }
+        row.st = '완료'; hit++;
+      } else if (p.co) { const c = addCase('', p.co, { items: p.items, date: p.date || date, warn: p.warn, ev }); keepFile(c.key, f, evd); row.keys.push(c.key); row.st = '완료'; hit++; }
+      else row.st = text.trim() ? '회사를 못 찾았어요' : '글자를 못 찾았어요';
+    } catch (e) { row.st = '읽지 못했어요'; }
+    drawEv(); save();
   }
-  const out = [];
-  for (const f of list) {
-    const res = await ocrW.recognize(await prep(f));
-    out.push(((res && res.data && res.data.text) || '').trim());
-    readDone.add(f);
-  }
-  return out.filter(Boolean).join('\n');
+  busy = false;
+  if (!store.active && store.cases[0]) store.active = store.cases[0].key;
+  save(); renderAll();
+  say(fs.length + '개 중 ' + hit + '개에서 회사를 찾았어요.' + (hit < fs.length ? ' 못 찾은 파일은 아래에서 회사를 골라 주세요.' : ''));
+  if (hit) $('#cases').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
-async function readAI(text, imgs) {
-  const list = DB.map(i => i.id + ' = ' + i.aliases.slice(0, 4).join('/')).join('\n');
-  const prompt = '너는 한국어 개인정보 유출 안내문을 읽는 도우미다. ' + (imgs.length ? '첨부한 캡처' : '아래 글') + '을 읽고 JSON 객체 하나만 출력해. 글자로 보이지 않는 내용은 지어내지 마.\n' +
-    '{"is_notice": true 또는 false, "company": "보낸 회사·기관 이름", "incident_id": "아래 목록의 id 중 맞는 것, 없으면 빈 문자열", "notice_date": "안내를 보낸 날짜 YYYY-MM-DD, 없으면 빈 문자열", "items": ["유출 항목"], "contact": "안내에 적힌 문의처", "summary": "무슨 일인지 한 문장", "phishing_signals": ["사칭·사기로 의심되는 근거"]}\n' +
-    'items에는 다음 이름만 써: ' + ITEMS.map(x => x[0]).join(', ') + '\n사고 목록:\n' + list + (text ? '\n\n붙여 넣은 글:\n' + text.slice(0, 4000) : '');
-  const opts = {};
-  if (imgs.length && AI.img) opts.images = imgs.slice(0, 3);
-  if (typeof AI.s.json === 'function') return await AI.s.json(prompt, opts);
-  const r = await AI.s(prompt, opts);
-  const m = ((r && r.text) || '').match(/\{[\s\S]*\}/);
-  return m ? JSON.parse(m[0]) : null;
-}
-function mergeAI(v, text) {
-  const r = parseLocal(text || '');
-  if (!v || typeof v !== 'object') return r;
-  const inc = DB.find(i => i.id === String(v.incident_id || ''));
-  if (inc) { r.id = inc.id; r.co = inc.short; }
-  else if (v.company) {
-    const c = String(v.company).slice(0, 40);
-    const m = matchInc(c);
-    if (m) { r.id = m.id; r.co = m.short; } else if (!r.id) r.co = c;
-  }
-  if (/^\d{4}-\d{2}-\d{2}$/.test(v.notice_date || '')) r.date = v.notice_date;
-  if (Array.isArray(v.items)) {
-    const it = v.items.map(String).filter(x => x in LV);
-    if (it.length) r.items = [...new Set(it.concat(r.items))];
-  }
-  if (Array.isArray(v.phishing_signals)) r.warn = [...new Set(r.warn.concat(v.phishing_signals.map(String).slice(0, 4)))];
-  r.summary = String(v.summary || '').slice(0, 200);
-  r.contact = String(v.contact || '').slice(0, 120);
-  if (v.is_notice === false) r.notNotice = true;
-  return r;
+function keepFile(key, f, d) { const a = FILES.get(key) || []; if (!a.some(x => x.f === f)) a.push({ f, d }); FILES.set(key, a); }
+function drawEv() {
+  const opts = '<option value="">회사 고르기</option>' + DB.map(i => '<option value="' + esc(i.id) + '">' + esc(i.short) + '</option>').join('');
+  $('#evList').innerHTML = evRows.map((r, i) => '<li><span class="nm">' + esc(r.name) + '</span><span class="mute">' + esc(r.st) + '</span>' +
+    (r.keys.length ? r.keys.map(k => '<span class="tg" style="cursor:default">' + esc((getCase(k) || {}).co || k) + '</span>').join('') : (r.st === '회사를 못 찾았어요' || r.st === '글자를 못 찾았어요' ? '<select data-assign="' + i + '" aria-label="이 파일의 회사">' + opts + '</select>' : '')) + '</li>').join('');
 }
 
-/* ---------- 입력 ---------- */
-const say = t => { $('#msg').textContent = t; };
-function addFiles(list) {
-  let n = 0;
-  for (const f of list) if (f.type && f.type.startsWith('image/') && files.length < 3) { files.push(f); n++; }
-  if (list.length && !n && files.length >= 3) say('캡처는 3장까지 올릴 수 있어요.');
-  drawThumbs();
-  if (n) run();
-}
-function drawThumbs() {
-  const box = $('#thumbs');
-  box.querySelectorAll('img').forEach(i => URL.revokeObjectURL(i.src));
-  box.innerHTML = '';
-  files.forEach((f, i) => {
-    const fig = document.createElement('figure');
-    const img = document.createElement('img');
-    img.src = URL.createObjectURL(f); img.alt = '올린 캡처 ' + (i + 1);
-    const b = document.createElement('button');
-    b.type = 'button'; b.textContent = '×'; b.setAttribute('aria-label', '캡처 ' + (i + 1) + ' 빼기');
-    b.addEventListener('click', () => { files.splice(i, 1); drawThumbs(); });
-    fig.append(img, b); box.append(fig);
-  });
-}
-function drawChips() {
-  $('#coChips').innerHTML = DB.map(i => '<button type="button" class="chip" data-co="' + esc(i.id) + '" aria-pressed="' + (picked === i.id) + '">' + esc(i.short) + '</button>').join('');
-}
-
-let busy = false;
-async function run() {
-  if (busy) return;
-  let text = $('#txt').value.trim();
-  if (!text && !files.length && !picked) { say('캡처를 올리거나, 문자 내용을 붙여 넣거나, 회사를 골라 주세요.'); return; }
-  const btn = $('#run');
-  busy = true; btn.disabled = true;
-  try {
-    if ((files.length || text) && AI === undefined) {
-      const v = await Promise.race([aiP, new Promise(res => setTimeout(() => res(undefined), 3000))]);
-      if (v !== undefined) AI = v;
-    }
-    const aiImg = !!(AI && AI.img);
-    const fresh = files.filter(f => !readDone.has(f));
-    let ocred = false;
-    if (fresh.length && !aiImg) {
-      try {
-        const got = await ocrFiles(fresh);
-        if (got) { text = (text ? text + '\n' : '') + got; $('#txt').value = text; ocred = true; }
-        else say('캡처에서 글자를 찾지 못했어요. 글자가 잘 보이게 다시 캡처하거나, 내용을 붙여 넣어 주세요.');
-      } catch (e) {
-        say('이 화면에서는 캡처 글자를 못 읽었어요. 캡처 속 글자를 길게 눌러 복사해 위 칸에 붙여 넣거나, 회사를 골라 주세요.');
-      }
-    }
-    if (!text && !picked && !(aiImg && files.length)) return;
-    let r = parseLocal(text);
-    if (AI && ((aiImg && files.length) || (text && !r.id))) {
-      say(aiImg && files.length ? '캡처를 읽는 중이에요… 10초쯤 걸려요.' : '내용을 읽는 중이에요…');
-      try { r = mergeAI(await readAI(text, aiImg ? files : []), text); say(''); }
-      catch (e) {
-        if (e && e.code === 'not_granted') { AI = null; hint(); }
-        say(e && e.code === 'rate_limited' ? '잠시 뒤에 다시 눌러 주세요. 지금은 붙여 넣은 글로만 정리했어요.' : '캡처를 읽지 못했어요. 글자를 붙여 넣거나 회사를 골라 주세요.');
-        if (!text && !picked) return;
-      }
-    } else say(ocred ? '캡처에서 읽은 글자로 정리했어요. 틀린 곳은 아래 접수증에서 고칠 수 있어요.' : '');
-    finish(r);
-  } finally { busy = false; btn.disabled = false; }
-}
-function finish(r) {
-  if (picked && !r.id && !r.co) { const inc = DB.find(i => i.id === picked); r.id = inc.id; r.co = inc.short; }
-  else if (picked) { picked = ''; drawChips(); }
-  const inc = DB.find(i => i.id === r.id);
-  if (inc && !r.items.length && inc.items.length) { r.items = inc.items.slice(); r.itemsFromDb = true; }
-  r.dateFound = !!r.date;
-  if (!r.date) r.date = TODAY;
-  S = r;
-  store.last = r; save();
-  show(true);
-}
-
-/* ---------- 결과 ---------- */
-function curInc() { return S && DB.find(i => i.id === S.id); }
+/* ---------- 결과 그리기 ---------- */
 function riskOf(items) {
   const lv = items.map(x => LV[x]);
   if (lv.includes('h')) return '<b style="color:var(--red)">높음</b> — 명의도용이나 금융사기에 쓰일 수 있는 정보가 섞여 있어요.';
@@ -556,173 +662,238 @@ function riskOf(items) {
   if (lv.length) return '<b>낮음~보통</b> — 피싱 메일과 스팸을 조심하세요.';
   return '<span class="mute">유출 항목을 골라 주세요.</span>';
 }
-function show(scroll) {
-  const inc = curInc();
-  $('#rCo').value = S.co || '';
-  $('#h-out').textContent = S.co ? S.co + ' 유출 대응' : '회사 이름을 적어 주세요';
-  $('#rInc').innerHTML = inc
-    ? '<b>' + esc(inc.when) + '</b>' + (inc.scale ? ' · ' + esc(inc.scale) : '') + (inc.note ? '<div class="sm mute" style="margin-top:4px">' + esc(inc.note) + '</div>' : '')
-    : (S.summary ? esc(S.summary) : '<span class="mute">모아 둔 목록에 없는 사고예요. 아래 단계는 그대로 쓸 수 있어요.</span>');
-  $('#rDate').value = S.date;
-  $('#rDateNote').textContent = S.dateFound ? '안내에 적힌 날짜를 넣었어요. 실제로 받은 날과 다르면 고쳐 주세요.' : '날짜를 못 찾아 오늘로 넣었어요. 안내 받은 날로 고쳐 주세요.';
-  drawItems();
-  drawStatus();
+const lk = (href, t, sub, cls) => '<a class="lk' + (cls ? ' ' + cls : '') + '" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(t) + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</a>';
+const telA = (n, label) => '<a class="tel" href="tel:' + esc(n.replace(/[^0-9]/g, '')) + '"><span class="n">' + esc(n) + '</span> <small>' + esc(label) + '</small></a>';
+const doc = (k, title, rows) => '<div class="doc"><b>' + esc(title) + '</b><textarea id="d-' + k + '" readonly rows="' + (rows || 9) + '"></textarea><button type="button" class="btn" data-copy="d-' + k + '">복사</button></div>';
+function badges(c) {
+  const inc = BY[c.id], b = [];
+  if (inc && inc.nation) b.push('<span class="bd r">국가배상 가능</span>');
+  const st = inc ? inc.status : [];
+  if (st.some(s => /소송|모집/.test(s.tag))) b.push('<span class="bd r">공동소송·모집 있음</span>');
+  else if (st.some(s => /조정|결정/.test(s.tag))) b.push('<span class="bd">분쟁조정 소식</span>');
+  else b.push('<span class="bd">개인 절차로</span>');
+  return b.join('');
+}
+const caseSteps = c => (BY[c.id] && BY[c.id].nation) ? 5 : 4;
+const doneN = c => Object.values(c.done || {}).filter(Boolean).length;
+function renderCases() {
+  const cs = store.cases;
+  $('#cases').classList.toggle('hide', !cs.length);
+  $('#common').classList.toggle('hide', !cs.length);
+  $('#out').classList.toggle('hide', !cs.length);
+  if (!cs.length) return;
+  const evN = cs.reduce((a, c) => a + c.ev.length, 0), dn = cs.filter(c => doneN(c) >= caseSteps(c)).length;
+  $('#casesSum').textContent = cs.length + '곳 · 증빙 ' + evN + '개 · 다 끝낸 곳 ' + dn + '곳. 목록과 체크는 이 기기에만 남아요.';
+  $('#caseGrid').innerHTML = cs.map(c => {
+    const inc = BY[c.id], pct = Math.round(100 * Math.min(1, doneN(c) / caseSteps(c)));
+    return '<div class="cc" role="button" tabindex="0" data-open="' + esc(c.key) + '" aria-current="' + (active() === c) + '"><button type="button" class="x" data-del="' + esc(c.key) + '" aria-label="' + esc(c.co) + ' 빼기">빼기</button><h3>' + esc(c.co) + '</h3>' +
+      '<span class="sm mute">' + esc(inc ? inc.when : '목록에 없는 사고') + (c.ev.length ? ' · 증빙 ' + c.ev.length + '개' : '') + '</span><div>' + badges(c) + '</div><div class="pg"><i style="width:' + pct + '%"></i></div></div>';
+  }).join('');
+  $('#caseTabs').innerHTML = cs.map(c => '<button type="button" data-open="' + esc(c.key) + '" aria-pressed="' + (active() === c) + '">' + esc(c.co) + '</button>').join('');
+}
+function renderDetail(scroll) {
+  const c = active();
+  if (!c) return;
+  store.active = c.key;
+  const inc = BY[c.id];
+  $('#rCo').value = c.co;
+  $('#h-out').textContent = c.co + ' 유출 대응';
+  $('#rInc').innerHTML = inc ? '<b>' + esc(inc.when) + '</b>' + (inc.scale ? ' · ' + esc(inc.scale) : '') + (inc.note ? '<div class="sm mute" style="margin-top:4px">' + esc(inc.note) + '</div>' : '') + (inc.comp ? '<div class="sm" style="margin-top:4px"><b>회사 조치:</b> ' + esc(inc.comp) + '</div>' : '')
+    : (c.summary ? esc(c.summary) : '<span class="mute">모아 둔 목록에 없는 사고예요. 아래 절차는 그대로 쓸 수 있어요.</span>');
+  const tels = inc && inc.tel.length ? inc.tel.map(t => telA(t[1], t[0])).join('') : '';
+  $('#rTel').innerHTML = (tels || '<span class="mute sm">확인된 전용 번호가 없어요. 통지문에 적힌 문의처나 아래 검색으로 찾으세요.</span>') + (inc && inc.mail ? '<div class="sm" style="margin-top:6px">개인정보 문의 메일: ' + esc(inc.mail) + '</div>' : '') +
+    '<div class="links">' + (inc ? inc.web.map(w => lk(w[1], w[0])).join('') : '') + lk('https://search.naver.com/search.naver?query=' + enc(c.co + ' 개인정보 유출 조회 고객센터'), '유출 조회·고객센터 찾기', '네이버') + '</div>';
+  $('#rDate').value = c.date;
+  $('#rDateNote').textContent = c.dateFound ? '안내에 적힌 날짜예요. 실제로 받은 날과 다르면 고쳐 주세요.' : '날짜를 몰라 오늘로 넣었어요. 안내 받은 날(또는 유출 사실을 안 날)로 고쳐 주세요.';
+  drawItems(c);
+  $('#rEv').innerHTML = c.ev.length ? '<ul class="st">' + c.ev.slice(0, 12).map(e => '<li>' + esc(e.date || '') + ' · ' + esc(e.name) + '</li>').join('') + (c.ev.length > 12 ? '<li class="mute">외 ' + (c.ev.length - 12) + '개</li>' : '') + '</ul>' : '<span class="mute sm">아직 없어요. 위 \'증빙 폴더·파일\'로 넣으면 여기 모여요.</span>';
+  $('#rStat').innerHTML = inc && inc.status.length ? '<ul class="st">' + inc.status.map(s => '<li><b>' + esc(s.tag) + '</b>' + esc(s.text) + ' <span class="sm mute">' + esc(s.date) + '</span></li>').join('') + '</ul><div class="sm">' + inc.src.map(s => '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + '</a>').join(' · ') + '</div>'
+    : '<span class="mute">모아 둔 공동소송 소식이 없어요. 아래 개인 절차로 바로 처리하고, 모집 글은 검색 링크로 찾아보세요.</span>' + (inc ? '<div class="sm">' + inc.src.map(s => '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + '</a>').join(' · ') + '</div>' : '');
   const w = $('#rWarn');
-  const lines = [];
-  if (S.notNotice) lines.push('유출 안내문이 아닌 것 같아요. 맞는 캡처인지 확인해 주세요.');
-  if (S.warn.length) {
-    w.innerHTML = '<b>사칭 문자일 수 있어요.</b><ul>' + S.warn.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>링크는 누르지 말고, 회사 앱이나 직접 검색한 공식 홈페이지에서 공지를 확인하세요.' + lines.map(x => '<div style="margin-top:6px">' + esc(x) + '</div>').join('');
-    w.classList.remove('hide');
-  } else if (lines.length) { w.textContent = lines[0]; w.classList.remove('hide'); }
+  if (c.warn.length) { w.innerHTML = '<b>사칭 문자일 수 있는 것도 섞여 있어요.</b><ul>' + c.warn.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>링크는 누르지 말고, 회사 앱이나 직접 검색한 공식 홈페이지에서 공지를 확인하세요.'; w.classList.remove('hide'); }
   else w.classList.add('hide');
-  $('#out').classList.remove('hide');
-  $('#steps').classList.remove('hide');
   const st = $('#stamp'); st.style.animation = 'none'; void st.offsetWidth; st.style.animation = '';
-  drawSteps();
+  drawSteps(c);
+  save();
   if (scroll) $('#out').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
-function drawItems() {
-  $('#rItems').innerHTML = ITEMS.map(([n, , l]) => '<button type="button" class="tg ' + l + '" data-item="' + esc(n) + '" aria-pressed="' + S.items.includes(n) + '">' + esc(n) + '</button>').join('') + (S.itemsFromDb ? '<div class="sm mute">통지문에서 항목을 못 찾아 사고 공지 기준으로 채웠어요.</div>' : '');
-  $('#rRisk').innerHTML = riskOf(S.items);
-  drawDue();
-}
-function drawDue() {
-  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(S.date || '');
-  $('#rDue').innerHTML = m ? '<b>' + esc(kdate(ymd(+m[1] + 3, +m[2], +m[3]))) + '</b>까지 <span class="sm mute">(안내 받은 날부터 3년, 참고용)</span>' : '';
-}
-function drawStatus() {
-  const inc = curInc();
-  $('#rStat').innerHTML = inc && inc.status.length
-    ? '<ul class="st">' + inc.status.map(s => '<li><b>' + esc(s.tag) + '</b>' + esc(s.text) + ' <span class="sm mute">' + esc(s.date) + '</span></li>').join('') + '</ul><div class="sm">' + inc.src.map(s => '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + '</a>').join(' · ') + '</div>'
-    : '<span class="mute">모아 둔 단체 대응이 아직 없어요. 6단계 검색 링크로 찾아보세요.</span>';
+function drawItems(c) {
+  $('#rItems').innerHTML = ITEMS.map(([n, , l]) => '<button type="button" class="tg ' + l + '" data-item="' + esc(n) + '" aria-pressed="' + c.items.includes(n) + '">' + esc(n) + '</button>').join('') + (c.itemsFromDb ? '<div class="sm mute">사고 공지 기준으로 채웠어요. 내 통지문과 다르면 고쳐 주세요.</div>' : '');
+  $('#rRisk').innerHTML = riskOf(c.items);
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(c.date || ''), nat = BY[c.id] && BY[c.id].nation;
+  $('#rDue').innerHTML = m ? '<b>' + esc(kdate(ymd(+m[1] + 3, +m[2], +m[3]))) + '</b>까지 <span class="sm mute">(안 날부터 3년' + (nat ? ', 국가배상은 사고 날부터 5년도 함께' : '') + ', 참고용)</span>' : '';
 }
 
 /* ---------- 문서 ---------- */
 const val = id => ($(id).value || '').trim();
-function me() {
-  return { name: val('#pName') || '(이름)', phone: val('#pPhone') || '(휴대폰 번호)', email: val('#pEmail') || '(이메일)', uid: val('#pId') || '(가입 아이디 또는 가입한 휴대폰 번호)', amt: Math.max(0, +val('#pAmt') || 100000) };
-}
-function docs() {
-  const p = me(), co = S.co || '(회사 이름)', d = kdate(S.date), items = S.items.length ? S.items.join(', ') : '(유출 항목)';
-  const high = S.items.filter(x => LV[x] === 'h');
-  const opt = k => { const e = document.getElementById('o-' + k); return e ? e.checked : false; };
+const me = () => ({ name: val('#pName') || '(이름)', phone: val('#pPhone') || '(휴대폰 번호)', email: val('#pEmail') || '(이메일)', uid: val('#pId') || '(가입 아이디 또는 가입한 휴대폰 번호)', amt: Math.max(0, +val('#pAmt') || 100000) });
+function docsFor(c, opt) {
+  const p = me(), co = c.co || '(회사 이름)', inc = BY[c.id], d = kdate(c.date), items = c.items.length ? c.items.join(', ') : '(유출 항목)';
+  const high = c.items.filter(x => LV[x] === 'h'), o = opt || { see: true };
   let n = 2;
-  const req = [
-    co + ' 개인정보 보호책임자님께',
-    '',
-    '저는 ' + co + ' 이용자 ' + p.name + '입니다(가입 정보: ' + p.uid + '). ' + d + '에 개인정보 유출 안내를 받았습니다. 「개인정보 보호법」에 따라 아래 사항을 요구합니다.',
-    '',
-    '1. 유출 내용 확인(제34조): 제 정보 가운데 실제로 유출된 항목, 유출된 시점과 경위, 회사가 취한 피해 최소화 조치, 피해 구제 절차와 담당 부서 연락처를 서면으로 알려 주십시오.',
-    opt('see') ? (n++) + '. 개인정보 열람(제35조): 회사가 처리 중인 제 개인정보 항목, 처리 목적, 보유 기간, 제3자 제공과 처리위탁 현황을 열람하게 해 주십시오.' : '',
-    opt('del') ? (n++) + '. 삭제(제36조): 서비스 제공에 꼭 필요하지 않은 제 개인정보(주민등록번호, 계좌번호 등)를 삭제해 주십시오.' : '',
-    opt('stop') ? (n++) + '. 처리정지(제37조): 제 개인정보를 마케팅 등 서비스 제공 외 목적으로 처리하는 것을 정지해 주십시오.' : '',
-    opt('quit') ? (n++) + '. 탈퇴와 파기: 회원 탈퇴를 요청합니다. 법령상 보존 의무가 없는 정보는 지체 없이 파기하고 그 결과를 알려 주십시오.' : '',
-    '',
-    '법령이 정한 기간 안에 회신해 주시기 바랍니다. 이번 유출로 생긴 손해의 배상을 청구할 권리는 별도로 유지합니다.',
-    '',
-    kdate(TODAY),
-    p.name + ' / 연락처 ' + p.phone + ' / 이메일 ' + p.email
-  ].filter((x, i, a) => x !== '' || (a[i - 1] !== '' && i > 0)).join('\n');
-  const rep = [
-    '[신고 대상] ' + co,
-    '[신고 내용] ' + d + '에 ' + co + '(으)로부터 개인정보 유출 안내를 받았습니다. 유출 항목은 ' + items + '입니다.',
-    '「개인정보 보호법」 제29조(안전조치의무) 위반 여부를 조사해 주시고, 유출 경위와 범위, 이용자 보호 조치가 적정했는지 확인해 주시기 바랍니다.' + (high.length ? ' 특히 ' + high.join(', ') + '이(가) 포함되어 명의도용·금융사기 같은 2차 피해가 걱정됩니다.' : ''),
-    '[첨부] 유출 안내 문자(또는 메일) 캡처, 회사 공지 화면 캡처',
-    '[신고인] ' + p.name + ' / ' + p.phone
-  ].join('\n');
-  const med = [
-    '[피신청인] ' + co,
-    '[신청 취지] 피신청인은 신청인에게 개인정보 유출로 인한 손해배상금 ' + p.amt.toLocaleString('ko-KR') + '원을 지급하고, 재발 방지 대책을 마련하라.',
-    '[신청 이유]',
-    '1. 신청인은 ' + co + '의 이용자로, ' + d + '에 개인정보 유출 안내를 받았습니다.',
-    '2. 유출된 항목은 ' + items + '입니다.',
+  const req = [co + ' 개인정보 보호책임자님께', '',
+    '저는 ' + co + ' 이용자 ' + p.name + '입니다(가입 정보: ' + p.uid + '). ' + d + '에 개인정보 유출 사실을 알게 되었습니다. 「개인정보 보호법」에 따라 아래 사항을 요구합니다.', '',
+    '1. 유출 내용 확인(제34조): 제 정보가 유출 대상에 포함되는지, 실제로 유출된 항목, 유출된 시점과 경위, 피해 최소화 조치, 피해 구제 절차와 담당 부서 연락처를 서면으로 알려 주십시오.',
+    o.see ? (n++) + '. 개인정보 열람(제35조): 처리 중인 제 개인정보 항목, 처리 목적, 보유 기간, 제3자 제공과 처리위탁 현황을 열람하게 해 주십시오.' : '',
+    o.del ? (n++) + '. 삭제(제36조): 서비스 제공에 꼭 필요하지 않은 제 개인정보(주민등록번호, 계좌번호 등)를 삭제해 주십시오.' : '',
+    o.stop ? (n++) + '. 처리정지(제37조): 제 개인정보를 서비스 제공 외 목적으로 처리하는 것을 정지해 주십시오.' : '',
+    o.quit ? (n++) + '. 탈퇴와 파기: 회원 탈퇴를 요청합니다. 법령상 보존 의무가 없는 정보는 지체 없이 파기하고 결과를 알려 주십시오.' : '', '',
+    '법령이 정한 기간 안에 회신해 주시기 바랍니다. 이번 유출로 생긴 손해의 배상을 청구할 권리는 별도로 유지합니다.', '',
+    kdate(TODAY), p.name + ' / 연락처 ' + p.phone + ' / 이메일 ' + p.email].filter((x, i, a) => x !== '' || (i > 0 && a[i - 1] !== '')).join('\n');
+  const rep = ['[신고 대상] ' + co,
+    '[신고 내용] ' + d + '에 ' + co + '의 개인정보 유출 사실을 알게 되었습니다. 유출(추정) 항목은 ' + items + '입니다.',
+    '「개인정보 보호법」 제29조(안전조치의무) 위반 여부를 조사해 주시고, 유출 경위와 범위, 정보주체 통지와 보호 조치가 적정했는지 확인해 주시기 바랍니다.' + (high.length ? ' 특히 ' + high.join(', ') + '이(가) 포함되어 명의도용·금융사기 같은 2차 피해가 걱정됩니다.' : ''),
+    '[첨부] 유출 안내 문자·메일 캡처, 회사 공지 화면 캡처', '[신고인] ' + p.name + ' / ' + p.phone].join('\n');
+  const med = ['[피신청인] ' + co,
+    '[신청 취지] 피신청인은 신청인에게 개인정보 유출로 인한 손해배상금 ' + p.amt.toLocaleString('ko-KR') + '원을 지급하고, 재발 방지 대책을 마련하라.', '[신청 이유]',
+    '1. 신청인은 ' + co + '의 이용자로, ' + d + '에 개인정보 유출 사실을 알게 되었습니다.', '2. 유출(추정) 항목은 ' + items + '입니다.',
     '3. 「개인정보 보호법」 제39조에 따라 개인정보처리자는 고의나 과실이 없음을 입증하지 못하면 책임을 면할 수 없습니다.',
-    '4. 신청인은 이번 유출로 스미싱·명의도용 같은 2차 피해에 대한 불안과 정신적 고통을 겪고 있고, 비밀번호 변경 등 대응에 시간을 들였습니다.',
-    '[증거] 유출 안내 캡처, 회사 공지 화면 캡처' + (S.items.length ? '' : ', (있으면) 피해 내역')
-  ].join('\n');
+    '4. 신청인은 스미싱·명의도용 같은 2차 피해에 대한 불안과 정신적 고통을 겪고 있고, 비밀번호 변경 등 대응에 시간을 들였습니다.',
+    '[증거] 유출 안내 캡처, 회사 공지 화면 캡처' + (c.ev.length ? ', 증빙 ' + c.ev.length + '개' : '')].join('\n');
+  const gov = ['[배상 신청] 국가배상법 제2조',
+    '[신청인] ' + p.name + ' / 연락처 ' + p.phone, '[배상 책임 기관] ' + (inc ? inc.name : co), '[신청 금액] ' + p.amt.toLocaleString('ko-KR') + '원 (위자료)', '[신청 원인]',
+    '1. 신청인은 ' + co + ' 이용자로, ' + d + '에 개인정보 유출 사실을 알게 되었습니다. 유출(추정) 항목은 ' + items + '입니다.',
+    '2. 운영 기관이 「개인정보 보호법」 제29조의 안전조치의무를 다하지 못해 신청인의 개인정보가 외부로 새어 나갔습니다.',
+    '3. 신청인은 명의도용·스미싱 같은 2차 피해에 대한 불안과 대응 부담으로 정신적 손해를 입었습니다.',
+    '[입증 자료] 기관 공지·통지 캡처, 문의·피해 접수 기록, 열람 청구 결과, (있으면) 피해 내역'].join('\n');
   const cmt = co + ' 개인정보 유출 피해자입니다. 참여 방법 DM 부탁드려요.';
-  const dm = [
-    '안녕하세요. ' + co + ' 개인정보 유출 안내를 ' + d + '에 받은 피해자입니다(유출 항목: ' + items + ').',
+  const dm = ['안녕하세요. ' + co + ' 개인정보 유출 사실을 ' + d + '에 알게 된 피해자입니다(유출 항목: ' + items + ').',
     '공동소송(또는 분쟁조정) 참여 방법을 알고 싶습니다. 아래 내용을 알려 주세요.',
-    '1) 담당 변호사 이름과 소속 법무법인',
-    '2) 참가비와 성과보수',
-    '3) 1인당 청구 금액',
-    '4) 접수 마감일',
-    '5) 공식 접수 페이지 주소',
-    '신분증 같은 서류는 공식 접수 페이지로만 제출하겠습니다. 감사합니다.'
-  ].join('\n');
-  return { req, rep, med, cmt, dm };
+    '1) 담당 변호사 이름과 소속 법무법인', '2) 참가비와 성과보수', '3) 1인당 청구 금액', '4) 접수 마감일', '5) 공식 접수 페이지 주소',
+    '신분증 같은 서류는 공식 접수 페이지로만 제출하겠습니다. 감사합니다.'].join('\n');
+  return { req, rep, med, gov, cmt, dm };
 }
+const optNow = () => { const g = k => { const e = document.getElementById('o-' + k); return e ? e.checked : k === 'see'; }; return { see: g('see'), del: g('del'), stop: g('stop'), quit: g('quit') }; };
 function fillDocs() {
-  if (!S) return;
-  const d = docs();
-  for (const k in d) { const e = document.getElementById('d-' + k); if (e) e.value = d[k]; }
+  const c = active();
+  if (c) { const d = docsFor(c, optNow()); for (const k in d) { const e = document.getElementById('d-' + k); if (e) e.value = d[k]; } }
+  const p = me();
+  $('#d-g24ask').value = ['정부24 해킹(2026년 8월 17일) 관련 문의 및 피해 접수입니다.',
+    '제 개인정보(주민등록번호, 전화번호, 정부24 아이디·비밀번호)가 유출 추정 대상에 포함되는지 확인해 주십시오.',
+    '포함됐다면 유출 항목과 시점, 피해 접수 절차, 담당 부서 연락처를 알려 주시고, 이 문의를 피해 접수 기록으로 남겨 주십시오.',
+    '이름: ' + p.name + ' / 연락처: ' + p.phone + ' / 정부24 아이디: ' + p.uid].join('\n');
 }
 
-/* ---------- 7단계 ---------- */
-const lk = (href, t, sub, cls) => '<a class="lk' + (cls ? ' ' + cls : '') + '" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(t) + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</a>';
-const doc = (k, title, rows) => '<div class="doc"><b>' + esc(title) + '</b><textarea id="d-' + k + '" readonly rows="' + (rows || 9) + '"></textarea><button type="button" class="btn" data-copy="d-' + k + '">복사</button></div>';
-function stepKey() { return 'done:' + (S.id || S.co || 'x'); }
-function drawSteps() {
-  const inc = curInc(), co = S.co || '회사', it = S.items, has = (...a) => a.some(x => it.includes(x));
-  const q = S.co || '';
-  const tagN = q.replace(/\s+/g, '');
-  const p1 = ['<li>회사 공식 앱이나 직접 검색한 홈페이지가 아니면 문자·메일 속 링크를 누르지 마세요. 유출 직후에 사칭 문자가 가장 많아요.</li>'];
-  if (has('비밀번호', '아이디', '이메일')) p1.push('<li>' + esc(co) + ' 비밀번호를 바꾸고, 같은 비밀번호를 쓰는 다른 곳도 바꾸세요. 2단계 인증을 켜 두세요.</li>');
-  if (has('주민등록번호', 'CI·DI', '생년월일')) p1.push('<li>내 명의로 휴대폰을 몰래 개통하지 못하게 엠세이퍼에서 <b>가입제한</b>을 걸어 두세요.</li><li>은행 앱이나 어카운트인포 앱에서 <b>여신거래 안심차단</b>(대출·카드론·카드 발급 막기)과 <b>비대면 계좌개설 안심차단</b>을 신청하세요.</li><li>금감원 파인에 <b>개인정보노출자</b>로 등록하면 은행·카드사가 내 명의 거래에서 본인 확인을 더 꼼꼼히 해요.</li>');
+/* ---------- 단계 ---------- */
+function drawCommon() {
+  const all = [...new Set(store.cases.flatMap(c => c.items))], has = (...a) => a.some(x => all.includes(x));
+  const p1 = ['<li>공식 앱이나 직접 검색한 홈페이지가 아니면 문자·메일 속 링크를 누르지 마세요. 유출 직후에 사칭 문자가 가장 많아요.</li>'];
+  if (has('비밀번호', '아이디', '이메일')) p1.push('<li>고른 곳들의 비밀번호를 바꾸고, 같은 비밀번호를 쓰는 다른 곳도 바꾸세요. 2단계 인증을 켜 두세요.</li>');
+  if (has('주민등록번호', 'CI·DI', '생년월일')) p1.push('<li>엠세이퍼에서 <b>가입제한</b>을 걸어 내 명의 휴대폰 개통을 막으세요.</li><li>은행 앱이나 어카운트인포 앱에서 <b>여신거래 안심차단</b>(대출·카드론·카드 발급 막기)과 <b>비대면 계좌개설 안심차단</b>을 신청하세요.</li><li>금감원 파인에 <b>개인정보노출자</b>로 등록하면 금융사가 내 명의 거래에서 본인 확인을 더 꼼꼼히 해요.</li>');
   if (has('계좌번호', '카드번호')) p1.push('<li>카드사에 재발급을 요청하고, 결제·출금 알림을 켜 두세요.</li>');
-  if (has('전화번호', '주소')) p1.push('<li>택배·검찰·은행·우체국을 사칭한 전화와 문자를 조심하세요. 헷갈리면 118(개인정보침해 신고센터)에 물어보세요.</li>');
+  if (has('전화번호', '주소')) p1.push('<li>택배·검찰·은행·우체국을 사칭한 전화와 문자를 조심하세요. 헷갈리면 118에 물어보세요.</li>');
   if (has('공동현관 비밀번호')) p1.push('<li>관리사무소에 공동현관 비밀번호를 바꿔 달라고 요청하세요.</li>');
   if (has('유심 정보')) p1.push('<li>통신사 유심보호서비스를 켜거나 유심을 바꾸세요.</li>');
-  p1.push('<li>안 쓰는 사이트는 개인정보 포털에서 본인확인 기록이 남은 곳을 찾아 한 번에 탈퇴를 신청할 수 있어요.</li>');
-  p1.push('<li><b>돈이 빠져나갔다면</b> 바로 112나 은행 고객센터에 지급정지를 요청하고, 경찰청 사이버범죄 신고(☎ 182)로 신고하세요. 금융 피해 상담은 금융감독원 ☎ 1332예요.</li>');
-  const L1 = [lk('https://kidc.eprivacy.go.kr', '털린 내정보 찾기', '개인정보위')];
-  if (has('주민등록번호', 'CI·DI', '생년월일')) L1.push(lk('https://www.msafer.or.kr', '엠세이퍼 가입제한'), lk('https://www.payinfo.or.kr', '어카운트인포', '안심차단'), lk('https://fine.fss.or.kr', '파인 노출자 등록', '금감원'));
-  L1.push(lk('https://www.privacy.go.kr', '개인정보 포털', '사이트 탈퇴'), lk('https://ecrm.police.go.kr', '사이버범죄 신고', '☎ 182'));
-  const stat = inc ? inc.status : [];
-  const med = stat.filter(s => /조정|결정|거부/.test(s.tag));
-  const suit = stat.filter(s => /소송|모집|모임|준비/.test(s.tag));
-  const STEPS = [
-    ['2차 피해부터 막기', '<ul>' + p1.join('') + '</ul><div class="links">' + L1.join('') + '</div>'],
-    ['증빙 챙기기', '<ul><li>유출 안내 원본을 캡처해 두세요. 보낸 번호와 받은 시각이 보이게요. 메일은 PDF로 저장하세요.</li><li>회사 홈페이지의 공지·사과문 화면을 날짜가 보이게 캡처하세요.</li><li>위 접수증 화면도 캡처해 두세요.</li><li>스팸·사칭 전화가 늘었다면 날짜별로 캡처해서 한 폴더에 모으세요.</li><li>돈 피해가 생기면 거래 내역서와 경찰 신고 접수증을 받아 두세요.</li></ul>'],
-    ['회사에 요구서 보내기', '<p style="margin:0 0 6px">회사 개인정보 처리방침 맨 아래 <b>개인정보 보호책임자</b> 이메일이나 고객센터 1:1 문의로 보내세요. 보낸 화면도 캡처해 두세요.</p><div class="opt"><label><input type="checkbox" id="o-see" checked> 열람</label><label><input type="checkbox" id="o-del"> 삭제</label><label><input type="checkbox" id="o-stop"> 처리정지</label><label><input type="checkbox" id="o-quit"> 탈퇴·파기</label></div>' + doc('req', '회사에 보낼 요구서', 14) + '<div class="links">' + lk('https://www.google.com/search?q=' + enc(q + ' 개인정보처리방침 개인정보 보호책임자'), '보호책임자 연락처 찾기', '구글') + '</div>'],
-    ['개인정보 침해 신고', '<p style="margin:0 0 6px">무료예요. 개인정보위에 조사를 요청하는 절차라 돈을 받는 절차는 아니에요(돈은 5·6단계). 신고센터 누리집에서 본인인증 후 아래 문구를 붙여 넣으세요.</p>' + doc('rep', '신고 내용', 8) + '<div class="links">' + lk('https://privacy.kisa.or.kr', '개인정보침해 신고센터', '☎ 118', 'r') + '</div>'],
-    ['분쟁조정 신청', '<p style="margin:0 0 6px">변호사 없이 무료로 신청해요. 회사가 조정안을 받아들이면 재판상 화해와 같은 효력이 생기고, 거부하면 소송으로 가야 해요. 같은 피해자가 50명 넘게 모이면 집단분쟁조정으로 한 번에 다룰 수 있어요. 청구 금액은 위 \'내 정보 넣기\'에서 바꿀 수 있어요.</p>' + (med.length ? '<div class="note"><b>이 사고의 조정 소식</b><ul class="st">' + med.map(s => '<li>' + esc(s.text) + ' <span class="sm mute">' + esc(s.date) + '</span></li>').join('') + '</ul></div>' : '') + doc('med', '신청 취지와 이유', 11) + '<div class="links">' + lk('https://www.kopico.go.kr', '개인정보 분쟁조정위원회', '☎ 1833-6972', 'r') + lk('https://www.kca.go.kr', '소비자분쟁조정위원회', '한국소비자원') + '</div>'],
-    ['공동소송·참여 모집 찾기', (suit.length ? '<div class="note"><b>모아 둔 소송·모집 소식</b><ul class="st">' + suit.map(s => '<li>' + esc(s.text) + ' <span class="sm mute">' + esc(s.date) + '</span></li>').join('') + '</ul></div>' : '') + '<p style="margin:0 0 6px">아래 링크로 진행 중인 모집 글을 찾아보세요. 인스타·쓰레드의 \'댓글 남기면 DM 드려요\' 게시물에는 아래 댓글을 달면 돼요. 게시물이 정해 둔 단어가 있으면 그 단어를 쓰세요.</p><div class="links">' +
-      (q ? lk('https://www.instagram.com/explore/search/keyword/?q=' + enc(q + ' 소송'), '인스타 검색') + lk('https://www.instagram.com/explore/tags/' + enc(tagN + '소송') + '/', '#' + tagN + '소송') + lk('https://www.threads.com/search?q=' + enc(q + ' 개인정보 소송'), '쓰레드 검색') + lk('https://www.youtube.com/results?search_query=' + enc(q + ' 개인정보 유출 소송'), '유튜브') + lk('https://search.naver.com/search.naver?where=article&query=' + enc(q + ' 집단소송'), '네이버 카페') + lk('https://www.google.com/search?q=' + enc(q + ' 개인정보 유출 공동소송 원고 모집'), '구글') : '<span class="mute sm">회사 이름을 적으면 검색 링크가 생겨요.</span>') +
-      lk('https://www.angrypeople.co.kr', '화난사람들', '공동소송 플랫폼') + '</div>' + doc('cmt', '댓글 문구', 2) + doc('dm', 'DM 문구', 10) +
-      '<p style="margin:4px 0 6px">혼자 소송을 낼지 고민되면 대한법률구조공단에서 무료 법률상담부터 받아 보세요.</p><div class="links">' + lk('https://www.klac.or.kr', '대한법률구조공단', '☎ 132') + '</div>'],
-    ['참여하기 전에 사기 확인', '<ul><li>대한변협 \'변호사 찾기\'에 담당 변호사 이름이 나오는지 보세요.</li><li>그 법무법인 공식 홈페이지에도 같은 모집 공지가 있는지 확인하세요.</li><li>참가비·성과보수·청구 금액·마감일을 글로 받아 두세요. 예를 들어 참가비 1만원에 성과보수 10% 같은 조건을 서로 비교해 보세요.</li><li>신분증·주민번호를 DM이나 메신저로 보내라고 하면 멈추세요. 위임장과 신분증은 공식 접수 페이지로만 내세요.</li><li>\'오늘 마감\', \'무조건 승소\', \'보상금 먼저 지급\' 같은 말은 의심하세요.</li></ul><div class="links">' + lk('https://www.koreanbar.or.kr', '대한변협 변호사 찾기') + '</div>']
+  p1.push('<li>안 쓰는 사이트는 개인정보 포털에서 본인확인 기록이 남은 곳을 찾아 한 번에 탈퇴를 신청할 수 있어요.</li><li><b>돈이 빠져나갔다면</b> 바로 112나 은행 고객센터에 지급정지를 요청하고, 경찰청 사이버범죄 신고(☎ 182)로 신고하세요. 금융 피해 상담은 금융감독원 ☎ 1332예요.</li>');
+  const L = [lk('https://kidc.eprivacy.go.kr', '털린 내정보 찾기', '개인정보위')];
+  if (has('주민등록번호', 'CI·DI', '생년월일')) L.push(lk('https://www.msafer.or.kr', '엠세이퍼 가입제한'), lk('https://www.payinfo.or.kr', '어카운트인포', '안심차단'), lk('https://fine.fss.or.kr', '파인 노출자 등록', '금감원'));
+  L.push(lk('https://www.privacy.go.kr', '개인정보 포털', '사이트 탈퇴'), lk('https://ecrm.police.go.kr', '사이버범죄 신고', '☎ 182'));
+  const S = [
+    ['2차 피해부터 막기', '<ul>' + p1.join('') + '</ul><div class="links">' + L.join('') + '</div>'],
+    ['증빙 챙기기', '<ul><li>유출 안내 원본을 캡처해 두세요. 보낸 번호와 받은 시각이 보이게요. 메일은 PDF나 .eml로 저장하세요.</li><li>회사·기관 홈페이지의 공지·사과문을 날짜가 보이게 캡처하세요. 정부24처럼 공지가 내려가는 경우가 있어요.</li><li>스팸·사칭 전화가 늘었다면 날짜별로 캡처해서 한 폴더에 모으세요. 그 폴더를 위 \'증빙 폴더·파일\'에 넣으면 회사별로 나눠 줘요.</li><li>돈 피해가 생기면 거래 내역서와 경찰 신고 접수증을 받아 두세요.</li></ul>'],
+    ['공동소송 참여 전에 사기 확인', '<ul><li>대한변협 \'변호사 찾기\'에 담당 변호사 이름이 나오는지 보세요.</li><li>그 법무법인 공식 홈페이지에도 같은 모집 공지가 있는지 확인하세요.</li><li>참가비·성과보수·청구 금액·마감일을 글로 받아 서로 비교하세요.</li><li>신분증·주민번호를 DM이나 메신저로 보내라고 하면 멈추세요. 위임장과 신분증은 공식 접수 페이지로만 내세요.</li><li>\'오늘 마감\', \'무조건 승소\', \'보상금 먼저 지급\' 같은 말은 의심하세요.</li></ul><div class="links">' + lk('https://www.koreanbar.or.kr', '대한변협 변호사 찾기') + '</div>']
   ];
-  const done = store[stepKey()] || {};
-  $('#stepList').innerHTML = STEPS.map((s, i) => '<article class="step' + (done[i] ? ' done' : '') + '" id="st' + i + '"><div class="num">' + (i + 1) + '</div><div><h3>' + esc(s[0]) + '</h3>' + s[1] + '<label class="chk"><input type="checkbox" data-step="' + i + '"' + (done[i] ? ' checked' : '') + '> 했어요</label></div></article>').join('');
+  const dn = store.common;
+  $('#commonList').innerHTML = S.map((s, i) => '<article class="step' + (dn[i] ? ' done' : '') + '" id="cm' + i + '"><div class="num">' + (i + 1) + '</div><div><h3>' + esc(s[0]) + '</h3>' + s[1] + '<label class="chk"><input type="checkbox" data-cstep="' + i + '"' + (dn[i] ? ' checked' : '') + '> 했어요</label></div></article>').join('');
+}
+function drawSteps(c) {
+  const inc = BY[c.id], q = c.co, tagN = q.replace(/\s+/g, ''), st = inc ? inc.status : [];
+  const med = st.filter(s => /조정|결정|거부/.test(s.tag)), suit = st.filter(s => /소송|모집|모임|준비/.test(s.tag));
+  const nat = inc && inc.nation;
+  const S = [];
+  S.push(['회사·기관에 내 정보 확인하고 요구하기', '<p style="margin:0 0 6px">' + (nat ? '국가기관은 개인정보 포털 \'개인정보 열람등요구\'로 온라인 청구하면 공식 기록이 남아요. 전화 문의도 같이 해 두세요.' : '회사 개인정보 처리방침 맨 아래 <b>개인정보 보호책임자</b> 이메일이나 고객센터 1:1 문의로 보내세요. 보낸 화면도 캡처해 두세요.') + '</p><div class="opt"><label><input type="checkbox" id="o-see" checked> 열람</label><label><input type="checkbox" id="o-del"> 삭제</label><label><input type="checkbox" id="o-stop"> 처리정지</label><label><input type="checkbox" id="o-quit"> 탈퇴·파기</label></div>' + doc('req', '보낼 요구서', 14) + '<div class="links">' + (nat ? lk('https://www.privacy.go.kr', '개인정보 포털', '열람등요구', 'r') + lk('https://www.epeople.go.kr', '국민신문고') : lk('https://www.google.com/search?q=' + enc(q + ' 개인정보처리방침 개인정보 보호책임자'), '보호책임자 연락처 찾기', '구글')) + '</div>']);
+  S.push(['개인정보 침해 신고', '<p style="margin:0 0 6px">무료예요. 조사를 요청하는 절차라 돈을 받는 절차는 아니에요. 신고센터에서 본인인증 후 아래 문구를 붙여 넣으세요.</p>' + doc('rep', '신고 내용', 8) + '<div class="links">' + lk('https://privacy.kisa.or.kr', '개인정보침해 신고센터', '☎ 118', 'r') + '</div>']);
+  S.push(['분쟁조정 신청', '<p style="margin:0 0 6px">변호사 없이 무료로 배상을 요구하는 절차예요. 양쪽이 받아들이면 재판상 화해와 같은 효력이 생기고, 거부하면 소송으로 가야 해요. 같은 피해자가 50명 넘게 모이면 집단분쟁조정으로 한 번에 다룰 수 있어요.</p>' + (med.length ? '<div class="note"><b>이 사고의 조정 소식</b><ul class="st">' + med.map(s => '<li>' + esc(s.text) + ' <span class="sm mute">' + esc(s.date) + '</span></li>').join('') + '</ul></div>' : '') + doc('med', '신청 취지와 이유', 11) + '<div class="links">' + lk('https://www.kopico.go.kr', '개인정보 분쟁조정위원회', '☎ 1833-6972', 'r') + (nat ? '' : lk('https://www.kca.go.kr', '소비자분쟁조정위원회', '한국소비자원')) + '</div>']);
+  if (nat) S.push(['국가배상 신청', '<p style="margin:0 0 6px">국가기관이 털렸으니 나라에 배상을 청구할 수 있어요. 사는 곳을 맡는 지구배상심의회(검찰청)에 신청서와 입증 자료를 내거나, 심의회를 거치지 않고 바로 국가배상 소송을 낼 수 있어요. 안 날부터 3년, 사고 날부터 5년 안에 해야 해요.</p>' + doc('gov', '배상 신청 이유 초안', 11) + '<div class="links">' + lk('https://www.easylaw.go.kr/CSA/template/hwp/csm/2862/3-3-1-1/parsed/content.view.html', '국가배상 안내', '생활법령', 'r') + lk('https://www.klac.or.kr', '대한법률구조공단', '☎ 132') + '</div>']);
+  S.push(['공동소송·참여 모집 찾기', (suit.length ? '<div class="note"><b>모아 둔 소송·모집 소식</b><ul class="st">' + suit.map(s => '<li>' + esc(s.text) + ' <span class="sm mute">' + esc(s.date) + '</span></li>').join('') + '</ul></div>' : '<div class="note">아직 모아 둔 공동소송이 없어요. 위 개인 절차(요구서·신고·분쟁조정' + (nat ? '·국가배상' : '') + ')만으로도 기록과 청구가 남아요. 모집 글이 새로 올라왔는지 아래 링크로 확인하세요.</div>') +
+    '<p style="margin:0 0 6px">인스타·쓰레드의 \'댓글 남기면 DM 드려요\' 게시물에는 아래 댓글을 달면 돼요. 게시물이 정해 둔 단어가 있으면 그 단어를 쓰세요.</p><div class="links">' +
+    lk('https://www.instagram.com/explore/search/keyword/?q=' + enc(q + ' 소송'), '인스타 검색') + lk('https://www.instagram.com/explore/tags/' + enc(tagN + '소송') + '/', '#' + tagN + '소송') + lk('https://www.threads.com/search?q=' + enc(q + ' 개인정보 소송'), '쓰레드 검색') + lk('https://www.youtube.com/results?search_query=' + enc(q + ' 개인정보 유출 소송'), '유튜브') + lk('https://search.naver.com/search.naver?where=article&query=' + enc(q + ' 집단소송'), '네이버 카페') + lk('https://www.google.com/search?q=' + enc(q + ' 개인정보 유출 공동소송 원고 모집'), '구글') + lk('https://www.angrypeople.co.kr', '화난사람들', '공동소송 플랫폼') +
+    '</div>' + doc('cmt', '댓글 문구', 2) + doc('dm', 'DM 문구', 10) + '<div class="links">' + lk('https://www.klac.or.kr', '대한법률구조공단', '무료 법률상담 ☎ 132') + '</div>']);
+  $('#stepList').innerHTML = S.map((s, i) => '<article class="step' + (c.done[i] ? ' done' : '') + '" id="st' + i + '"><div class="num">' + (i + 1) + '</div><div><h3>' + esc(s[0]) + '</h3>' + s[1] + '<label class="chk"><input type="checkbox" data-step="' + i + '"' + (c.done[i] ? ' checked' : '') + '> 했어요</label></div></article>').join('');
   fillDocs();
-  drawProg();
 }
-function drawProg() {
-  const done = store[stepKey()] || {};
-  const n = Object.values(done).filter(Boolean).length;
-  $('#prog').innerHTML = Array.from({ length: 7 }, (_, i) => '<i class="' + (done[i] ? 'on' : '') + '"></i>').join('');
-  $('#progTxt').textContent = '7단계 중 ' + n + '단계 했어요. 체크한 진행 상황은 이 기기에만 남아요.';
-}
+function renderAll(scroll) { renderCases(); drawChips(); drawList(); if (store.cases.length) { drawCommon(); renderDetail(scroll); } }
 
-/* ---------- 사고 목록 ---------- */
+/* ---------- 회사 고르기 ---------- */
+function drawChips() {
+  const f = ($('#coQ').value || '').trim().toLowerCase();
+  const has = id => !!getCase(id);
+  $('#coChips').innerHTML = CATS.map(cat => {
+    const xs = DB.filter(i => i.cat === cat && (!f || (i.name + ' ' + i.aliases.join(' ')).toLowerCase().includes(f)));
+    return xs.length ? '<div class="grp">' + esc(cat) + '</div><div class="chips">' + xs.map(i => '<button type="button" class="chip" data-co="' + esc(i.id) + '" aria-pressed="' + has(i.id) + '">' + esc(i.short) + '</button>').join('') + '</div>' : '';
+  }).join('') || '<p class="mute sm">찾는 회사가 없어요. 아래에서 직접 추가하세요.</p>';
+}
 function drawList() {
   const f = ($('#q').value || '').trim().toLowerCase();
   const rows = DB.filter(i => !f || (i.name + ' ' + i.aliases.join(' ')).toLowerCase().includes(f));
-  $('#incList').innerHTML = rows.length ? rows.map(i => '<div class="inc"><h3>' + esc(i.name) + '</h3><div class="meta">' + esc(i.when) + (i.scale ? ' · ' + esc(i.scale) : '') + '</div>' +
-    (i.items.length ? '<div>' + i.items.map(x => '<span class="tg ' + LV[x] + '" style="cursor:default" aria-pressed="' + (LV[x] === 'h') + '">' + esc(x) + '</span>').join('') + '</div>' : '') +
+  $('#incList').innerHTML = rows.length ? rows.map(i => '<div class="inc"><h3>' + esc(i.name) + '</h3><div class="meta">' + esc(i.cat) + ' · ' + esc(i.when) + (i.scale ? ' · ' + esc(i.scale) : '') + '</div>' +
+    (i.items.length ? '<div>' + i.items.map(x => '<span class="tg ' + LV[x] + '" aria-pressed="' + (LV[x] === 'h') + '">' + esc(x) + '</span>').join('') + '</div>' : '') +
     (i.status.length ? '<div class="sm">' + i.status.map(s => esc(s.text)).join(' / ') + '</div>' : '') +
-    '<div class="row"><button type="button" class="btn" data-pick="' + esc(i.id) + '">이 사고로 정리하기</button>' + i.src.map(s => '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + '</a>').join('') + '</div></div>').join('')
-    : '<p class="mute">찾는 회사가 없어요. 위에 유출 안내를 넣으면 목록에 없어도 정리해 드려요.</p>';
+    '<div class="row"><button type="button" class="btn" data-pick="' + esc(i.id) + '">' + (getCase(i.id) ? '내 목록에서 열기' : '내 목록에 넣기') + '</button>' + i.src.map(s => '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + '</a>').join('') + '</div></div>').join('')
+    : '<p class="mute">찾는 회사가 없어요. 위에서 직접 추가하면 목록에 없어도 정리해 드려요.</p>';
+}
+
+/* ---------- AI에게 맡기기 ---------- */
+function aiPrompt() {
+  return ['내 컴퓨터의 이 폴더에 있는 개인정보 유출 안내 증빙(문자·메일 캡처, PDF, 메일 파일)을 모두 읽어 줘.',
+    '회사·기관별로 묶어서 아래 형식의 JSON 배열 하나만 출력해. 설명 문장은 붙이지 마.',
+    '주민등록번호·계좌번호·카드번호 같은 실제 값은 절대 적지 말고 항목 이름만 적어.',
+    '[{"company":"회사·기관 이름","notice_date":"안내 받은 날짜 YYYY-MM-DD, 모르면 빈 문자열","items":["유출 항목"],"files":["해당 파일 이름"],"contact":"안내에 적힌 문의처","summary":"무슨 일인지 한 문장"}]',
+    'items에는 다음 이름만 써: ' + ITEMS.map(x => x[0]).join(', '),
+    '가능하면 파일 이름도 "날짜_회사_원래이름" 형식으로 바꿔서 회사별 하위 폴더로 정리해 줘.'].join('\n');
+}
+function importAI() {
+  const raw = $('#aiOut').value, m = raw.match(/\[[\s\S]*\]/);
+  let arr;
+  try { arr = JSON.parse(m ? m[0] : raw); } catch (e) { say('AI 결과를 읽지 못했어요. [ 로 시작해서 ] 로 끝나는 부분만 붙여 넣어 주세요.'); return; }
+  if (!Array.isArray(arr)) arr = [arr];
+  let n = 0;
+  for (const r of arr) {
+    if (!r || typeof r !== 'object' || !r.company) continue;
+    const comp = String(r.company).slice(0, 40), inc = matchOne(comp);
+    const items = Array.isArray(r.items) ? r.items.map(String).filter(x => x in LV) : [];
+    const date = /^\d{4}-\d{2}-\d{2}$/.test(r.notice_date || '') ? r.notice_date : '';
+    const c = addCase(inc ? inc.id : '', inc ? '' : comp, { items, date, summary: String(r.summary || '').slice(0, 200) });
+    for (const fn of (Array.isArray(r.files) ? r.files : []).slice(0, 50)) c.ev.push({ name: String(fn).slice(0, 120), kind: 'ai', date });
+    n++;
+  }
+  if (!n) { say('회사 이름이 있는 결과를 찾지 못했어요.'); return; }
+  if (!store.active) store.active = store.cases[0].key;
+  save(); renderAll(); say('AI 결과에서 ' + n + '곳을 가져왔어요.');
+  $('#cases').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/* ---------- 묶음 내려받기 ---------- */
+async function zipAll() {
+  if (!store.cases.length) return;
+  const btn = $('#zipBtn'); btn.disabled = true; say('묶음을 만드는 중이에요…');
+  try {
+    await loadScript(ZIP_JS);
+    const z = new window.JSZip(), safe = s => String(s).replace(/[\\/:*?"<>|]+/g, '_').slice(0, 80);
+    const rows = [];
+    store.cases.forEach((c, i) => {
+      const dir = z.folder(pad(i + 1) + '_' + safe(c.co)), d = docsFor(c, { see: true });
+      dir.file('1_요구서.txt', d.req); dir.file('2_침해신고.txt', d.rep); dir.file('3_분쟁조정.txt', d.med);
+      if (BY[c.id] && BY[c.id].nation) dir.file('4_국가배상.txt', d.gov);
+      dir.file('5_DM문구.txt', d.dm);
+      (FILES.get(c.key) || []).forEach(x => dir.file('증빙/' + safe((x.d || '') + '_' + c.co + '_' + x.f.name), x.f));
+      const inc = BY[c.id];
+      rows.push('<tr><td>' + esc(c.co) + '</td><td>' + esc(c.date) + '</td><td>' + esc(c.items.join(', ')) + '</td><td>' + esc(inc && inc.tel.length ? inc.tel.map(t => t[1] + ' ' + t[0]).join(', ') : '') + '</td><td>' + c.ev.length + '</td><td>' + doneN(c) + '/' + caseSteps(c) + '</td></tr>');
+    });
+    z.file('00_내 피해 목록.html', '<!DOCTYPE html><meta charset="utf-8"><title>내 피해 목록</title><style>body{font:15px/1.6 sans-serif;margin:24px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:6px 8px;text-align:left}</style><h1>내 개인정보 유출 피해 목록</h1><p>만든 날 ' + esc(kdate(TODAY)) + '</p><table><tr><th>회사·기관</th><th>안내 받은 날</th><th>유출 항목</th><th>연락처</th><th>증빙</th><th>진행</th></tr>' + rows.join('') + '</table><p>개인정보 침해 신고 118 · 분쟁조정 1833-6972 · 무료 법률상담 132</p>');
+    const blob = await z.generateAsync({ type: 'blob' }), name = '개인정보유출_증빙묶음_' + TODAY + '.zip';
+    let dl = null;
+    try { if (window.claude && window.claude.use) dl = await Promise.race([window.claude.use('downloads'), new Promise(r => setTimeout(() => r(null), 1500))]); } catch (e) { dl = null; }
+    if (dl) await dl.save({ filename: name, data: blob });
+    else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+    say('묶음을 내려받았어요: ' + name);
+  } catch (e) { say('묶음을 만들지 못했어요. 이 화면에서는 내려받기가 막혀 있을 수 있어요. 공개 주소(' + SITE_URL + ')에서 다시 해 보세요.'); }
+  btn.disabled = false;
 }
 
 /* ---------- 공유 ---------- */
 function drawShare() {
-  let url = SITE_URL;
-  if (!url && /^https?:/.test(location.protocol) && !/claudeusercontent|claude\.site|localhost/.test(location.host)) url = location.href.split('#')[0];
-  $('#shareTxt').value = '회사가 털렸는데 신고·신청은 각자 하라고 해서, 3분 만에 끝나게 정리해 주는 무료 도구를 만들었어요. 유출 안내 문자만 넣으면 할 일, 요구서, 신고 문구, 공동소송 찾는 링크까지 나와요. 입력한 내용은 저장 안 해요.' + (url ? '\n' + url : '');
-  $('#shareNote').classList.toggle('hide', !!url);
+  $('#shareTxt').value = '정부24·쿠팡·티빙·한전까지 털렸는데 신고·배상 신청은 각자 하라고 해서, 털린 곳을 고르거나 유출 안내만 넣으면 할 일·연락처·신고 문구·공동소송 찾기까지 정리해 주는 무료 도구를 만들었어요. 입력한 내용은 저장 안 해요.\n' + SITE_URL;
   const s = [];
   if (SNS.instagram) s.push(lk(SNS.instagram, '인스타그램'));
   if (SNS.threads) s.push(lk(SNS.threads, '쓰레드'));
@@ -731,27 +902,52 @@ function drawShare() {
 }
 
 /* ---------- 이벤트 ---------- */
-const drop = $('#drop'), fileIn = $('#file');
-fileIn.addEventListener('change', () => { addFiles([...fileIn.files]); fileIn.value = ''; });
-drop.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fileIn.click(); } });
-['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add('on'); }));
-['dragleave', 'drop'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove('on'); }));
-drop.addEventListener('drop', e => addFiles([...(e.dataTransfer ? e.dataTransfer.files : [])]));
+document.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('[data-tab]').forEach(x => x.setAttribute('aria-selected', x === b));
+  document.querySelectorAll('[data-panel]').forEach(p => { p.hidden = p.dataset.panel !== b.dataset.tab; });
+}));
+const dirIn = $('#dirIn'), fileIn = $('#fileIn');
+dirIn.addEventListener('change', () => { const fs = [...dirIn.files]; dirIn.value = ''; processFiles(fs); });
+fileIn.addEventListener('change', () => { const fs = [...fileIn.files]; fileIn.value = ''; processFiles(fs); });
+[['#dropDir', dirIn], ['#dropFile', fileIn]].forEach(([s, inp]) => {
+  const d = $(s);
+  d.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); inp.click(); } });
+  ['dragenter', 'dragover'].forEach(t => d.addEventListener(t, e => { e.preventDefault(); d.classList.add('on'); }));
+  ['dragleave', 'drop'].forEach(t => d.addEventListener(t, e => { e.preventDefault(); d.classList.remove('on'); }));
+  d.addEventListener('drop', e => processFiles([...(e.dataTransfer ? e.dataTransfer.files : [])]));
+});
 document.addEventListener('paste', e => {
   const fs = [...((e.clipboardData && e.clipboardData.files) || [])].filter(f => f.type.startsWith('image/'));
-  if (fs.length) { e.preventDefault(); addFiles(fs); say('붙여 넣은 캡처를 올렸어요.'); }
+  if (fs.length) { e.preventDefault(); processFiles(fs); }
 });
-$('#run').addEventListener('click', run);
-$('#again').addEventListener('click', () => { if (store.last) { S = store.last; show(true); } });
+$('#runPaste').addEventListener('click', () => {
+  const t = $('#txt').value.trim();
+  if (!t) { say('받은 문자나 메일 내용을 붙여 넣어 주세요.'); return; }
+  const p = parse(t);
+  if (!p.incs.length && !p.co) { say('회사 이름을 못 찾았어요. \'털린 곳 고르기\'에서 회사를 고르거나 직접 추가해 주세요.'); return; }
+  const ev = { name: '붙여 넣은 글', kind: 'paste', date: p.date || TODAY };
+  const keys = p.incs.length ? p.incs.map(i => addCase(i.id, '', { items: p.items, date: p.date, warn: p.warn, ev }).key) : [addCase('', p.co, { items: p.items, date: p.date, warn: p.warn, ev }).key];
+  store.active = keys[0]; save(); renderAll(true);
+  say(keys.length + '곳을 정리했어요.');
+});
+$('#aiImport').addEventListener('click', importAI);
+$('#coQ').addEventListener('input', drawChips);
 $('#q').addEventListener('input', drawList);
-$('#rCo').addEventListener('input', e => {
-  S.co = e.target.value.trim();
-  const m = S.co ? matchInc(S.co) : null;
-  S.id = m ? m.id : '';
-  $('#h-out').textContent = S.co ? S.co + ' 유출 대응' : '회사 이름을 적어 주세요';
+$('#coAdd').addEventListener('click', () => {
+  const n = val('#coNew');
+  if (!n) return;
+  const inc = matchOne(n), c = addCase(inc ? inc.id : '', inc ? '' : n.slice(0, 40));
+  $('#coNew').value = ''; store.active = c.key; save(); renderAll(); drawList(); say(c.co + '을(를) 내 목록에 넣었어요.');
 });
-$('#rCo').addEventListener('change', () => { show(false); store.last = S; save(); });
-$('#rDate').addEventListener('change', e => { S.date = e.target.value || TODAY; S.dateFound = true; drawDue(); fillDocs(); store.last = S; save(); });
+$('#g24go').addEventListener('click', () => { const c = addCase('gov24'); store.active = c.key; save(); renderAll(true); drawList(); });
+$('#zipBtn').addEventListener('click', zipAll);
+$('#clearAll').addEventListener('click', () => { store.cases = []; store.active = ''; FILES.clear(); evRows = []; drawEv(); save(); renderAll(); drawList(); say('목록을 비웠어요.'); });
+$('#rCo').addEventListener('change', e => {
+  const c = active(); if (!c) return;
+  const v = e.target.value.trim(); if (!v) return;
+  c.co = v; save(); renderCases(); renderDetail(false);
+});
+$('#rDate').addEventListener('change', e => { const c = active(); if (!c) return; c.date = e.target.value || TODAY; c.dateFound = true; save(); drawItems(c); fillDocs(); });
 ['#pName', '#pPhone', '#pEmail', '#pId', '#pAmt'].forEach(id => $(id).addEventListener('input', () => { fillDocs(); keepMe(); }));
 $('#remember').addEventListener('change', keepMe);
 function keepMe() {
@@ -759,30 +955,44 @@ function keepMe() {
   else delete store.me;
   save();
 }
-document.addEventListener('click', e => {
-  const t = e.target.closest('button,input');
-  if (!t) return;
-  if (t.dataset.co !== undefined) { picked = picked === t.dataset.co ? '' : t.dataset.co; drawChips(); return; }
-  if (t.dataset.item !== undefined && S) {
-    const n = t.dataset.item;
-    S.items = S.items.includes(n) ? S.items.filter(x => x !== n) : S.items.concat(n);
-    S.itemsFromDb = false; store.last = S; save();
-    drawItems(); drawSteps(); return;
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.dataset && t.dataset.assign !== undefined) {
+    const r = evRows[+t.dataset.assign]; if (!r || !t.value) return;
+    const ev = { name: r.file.name, kind: kindOf(r.file), date: r.date || dOf(r.file.lastModified) };
+    const c = addCase(t.value, '', { items: r.items || [], warn: r.warn || [], ev });
+    keepFile(c.key, r.file, ev.date); r.keys = [c.key]; r.st = '완료';
+    save(); drawEv(); renderAll();
   }
-  if (t.dataset.pick !== undefined) { picked = t.dataset.pick; drawChips(); $('#txt').value = ''; files = []; drawThumbs(); run(); return; }
+});
+document.addEventListener('keydown', e => { const t = e.target.closest && e.target.closest('.cc'); if (t && (e.key === 'Enter' || e.key === ' ') && e.target === t) { e.preventDefault(); store.active = t.dataset.open; renderAll(true); } });
+document.addEventListener('click', e => {
+  const t = e.target.closest('button,input,.cc');
+  if (!t) return;
+  if (t.dataset.del !== undefined) { e.stopPropagation(); removeCase(t.dataset.del); drawList(); return; }
+  if (t.dataset.open !== undefined) { store.active = t.dataset.open; renderAll(t.classList.contains('cc')); return; }
+  if (t.dataset.co !== undefined) {
+    const id = t.dataset.co;
+    if (getCase(id)) { const c = getCase(id); if (!c.ev.length) removeCase(id); else { store.active = id; renderAll(true); } }
+    else { addCase(id); if (!store.active) store.active = id; save(); renderAll(); }
+    drawList(); return;
+  }
+  if (t.dataset.pick !== undefined) { const c = addCase(t.dataset.pick); store.active = c.key; save(); renderAll(true); drawList(); return; }
+  if (t.dataset.item !== undefined) {
+    const c = active(); if (!c) return; const n = t.dataset.item;
+    c.items = c.items.includes(n) ? c.items.filter(x => x !== n) : c.items.concat(n); c.itemsFromDb = false;
+    save(); drawItems(c); drawCommon(); fillDocs(); return;
+  }
   if (t.dataset.copy !== undefined) {
-    const ta = document.getElementById(t.dataset.copy);
-    const old = t.textContent;
+    const ta = document.getElementById(t.dataset.copy), old = t.textContent;
     navigator.clipboard.writeText(ta.value).then(() => { t.textContent = '복사했어요'; }, () => { ta.focus(); ta.select(); t.textContent = '길게 눌러 복사하세요'; });
-    setTimeout(() => { t.textContent = old; }, 1800);
-    return;
+    setTimeout(() => { t.textContent = old; }, 1800); return;
   }
   if (t.dataset.step !== undefined) {
-    const k = stepKey(), i = +t.dataset.step;
-    store[k] = store[k] || {}; store[k][i] = t.checked; save();
-    document.getElementById('st' + i).classList.toggle('done', t.checked);
-    drawProg(); return;
+    const c = active(); if (!c) return; const i = +t.dataset.step;
+    c.done[i] = t.checked; save(); document.getElementById('st' + i).classList.toggle('done', t.checked); renderCases(); return;
   }
+  if (t.dataset.cstep !== undefined) { const i = +t.dataset.cstep; store.common[i] = t.checked; save(); document.getElementById('cm' + i).classList.toggle('done', t.checked); return; }
   if (/^o-/.test(t.id || '')) fillDocs();
 });
 
@@ -791,8 +1001,9 @@ if (store.me) {
   $('#pName').value = store.me.n || ''; $('#pPhone').value = store.me.p || ''; $('#pEmail').value = store.me.e || ''; $('#pId').value = store.me.i || ''; $('#pAmt').value = store.me.a || '100000';
   $('#remember').checked = true;
 }
-if (store.last && store.last.items) $('#again').hidden = false;
-drawChips(); drawList(); drawShare();
+$('#d-aiprompt').value = aiPrompt();
+drawChips(); drawList(); drawShare(); fillDocs();
+if (store.cases.length) renderAll();
 }
 </script>
 </body>
