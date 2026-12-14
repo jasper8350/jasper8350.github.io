@@ -1,0 +1,12 @@
+인주당 공개 주소 — 결제대행(PG) 심사 양식, 카카오·구글 로그인 설정, 인스타 프로필 링크에 그대로 쓴다
+
+서비스 주소                 https://deukhyeondang.lsj8350.workers.dev  (클라우드플레어에서 워커 이름을 injudang 으로 바꾼 뒤 새 주소로 고친다)
+소개 페이지                 https://jasper8350.github.io/injudang/
+이용약관·환불 규정           https://jasper8350.github.io/injudang/terms.html
+환불 규정만                 https://jasper8350.github.io/injudang/terms.html#refund
+개인정보처리방침             https://jasper8350.github.io/injudang/privacy.html
+데이터 삭제                  https://jasper8350.github.io/injudang/account-deletion.html
+문의                       kidcatlab@gmail.com
+
+서비스 화면 바닥글과 로그인 화면이 위 주소로 연결된다.
+사업자 등록을 마치면 대표자·사업자등록번호·통신판매업 신고번호·주소를 네 파일의 바닥글과 terms.html 12항, privacy.html 9항에 채운다.
