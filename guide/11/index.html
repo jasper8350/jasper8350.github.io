@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>와이파이 비번, 불러 주지 말고 QR 보여 주세요 | G.infomer 따라 하기</title>
+<meta name="description" content="갤럭시·아이폰·픽셀에서 와이파이 QR을 띄우는 순서와, QR 사진을 보내면 안 되는 이유.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="와이파이 비번, 불러 주지 말고 QR 보여 주세요">
+<meta property="og:description" content="갤럭시·아이폰·픽셀에서 와이파이 QR을 띄우는 순서와, QR 사진을 보내면 안 되는 이유.">
+<meta property="og:image" content="https://jasper8350.github.io/guide/11/og.jpg">
+<meta property="og:url" content="https://jasper8350.github.io/guide/11/">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--ink:#14182b;--sub:#4a5068;--line:#e3e1d6;--paper:#f7f6f0;--navy:#0f1630;--blue:#2f5bea;--yellow:#ffd84d;--red:#d64545;--green:#1f9d63}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:18px;line-height:1.7;word-break:keep-all;
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px}
+a{color:var(--blue)}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px 48px}
+.top{background:var(--navy);color:#fff}
+.top .wrap{padding-top:18px;padding-bottom:34px}
+.prompt{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;color:#c9cfe8;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.prompt b{color:var(--yellow);font-weight:600}
+.tag{border:1.5px solid var(--yellow);color:var(--yellow);border-radius:6px;padding:1px 8px;font-size:12px;letter-spacing:.06em}
+.kicker{margin:26px 0 6px;color:#c9cfe8;font-size:15px}
+h1{margin:0;font-size:34px;line-height:1.3;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--yellow)}
+.lead{margin:12px 0 0;color:#e7eaf6;font-size:17px}
+.meta{margin-top:14px;font-size:13px;color:#9aa3c7}
+section{margin-top:30px}
+h2{font-size:24px;line-height:1.35;margin:0 0 10px;letter-spacing:-.01em}
+h2 .n{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--blue);margin-right:6px}
+.hl{background:linear-gradient(transparent 58%,var(--yellow) 58%)}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;box-shadow:0 1px 0 rgba(20,24,43,.04)}
+.easy{background:#fffbe6;border-color:#f3e3a0}
+.easy h2{font-size:20px}
+.check{list-style:none;margin:0;padding:0}
+.check li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px dashed var(--line)}
+.check li:first-child{border-top:0}
+.check input{width:24px;height:24px;margin-top:4px;accent-color:var(--blue);flex:none}
+.check label{cursor:pointer}
+.check b{display:block;font-size:19px}
+.check span{color:var(--sub);font-size:16px}
+.done{display:none;margin-top:10px;padding:10px 14px;border-radius:10px;background:#e8f6ee;color:#14603d;font-weight:600;font-size:16px}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{counter-increment:s;position:relative;padding:6px 0 6px 44px;min-height:36px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:6px;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.pill{display:inline-block;background:#eef2ff;border:1px solid #d5ddff;border-radius:999px;padding:0 10px;font-size:15px;color:#2440b8;white-space:nowrap}
+figure{margin:14px 0 0}
+figure img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+figcaption{font-size:13px;color:var(--sub);margin-top:6px}
+.warn{border-left:4px solid var(--red)}
+.warn h2{color:var(--red)}
+.share{background:var(--navy);color:#fff;border:0}
+.share p{margin:0 0 10px}
+.quote{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 14px;font-size:18px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+button{font:inherit;font-size:16px;font-weight:700;border-radius:12px;border:0;padding:12px 16px;cursor:pointer}
+.b1{background:var(--yellow);color:var(--navy)}
+.b2{background:#fff;color:var(--navy)}
+.toast{font-size:14px;color:var(--yellow);min-height:20px;margin-top:6px}
+details{border-top:1px dashed var(--line);padding:10px 0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:6px 0 0;color:var(--sub);font-size:16px}
+.src{font-size:14px;color:var(--sub)}
+.src li{margin:2px 0}
+.call{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.call a{flex:1 1 140px;text-align:center;text-decoration:none;background:#fff;border:1.5px solid var(--ink);color:var(--ink);border-radius:12px;padding:10px 8px;font-weight:700}
+.call a small{display:block;font-weight:400;font-size:13px;color:var(--sub)}
+footer{margin-top:36px;padding-top:18px;border-top:2px solid var(--ink);font-size:14px;color:var(--sub)}
+footer .sig{font-weight:700;color:var(--ink);font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0}
+@media (max-width:420px){h1{font-size:29px}body{font-size:17px}}
+
+.code{background:#0f1630;color:#e7eaf6;border-radius:12px;padding:14px 16px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;line-height:1.7;white-space:pre-wrap;margin:0}
+.vs{display:grid;grid-template-columns:1fr;gap:10px}
+.bad{border-left:4px solid var(--red)}
+.good{border-left:4px solid var(--green)}
+.tip{background:#eef7f1;border-color:#cfe9da}
+.dev{margin-top:12px}
+.dev h3{font-size:18px;margin:0 0 4px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="prompt"><span>~/g.infomer $ <b>guide/11</b></span><span class="tag">LIFE IT</span></div>
+    <p class="kicker">와이파이 QR로 공유하기 따라 하기</p>
+    <h1>와이파이 비번,<br>불러 주지 말고 <em>QR</em> 보여 주세요</h1>
+    <p class="lead">손님 올 때마다 긴 비밀번호 불러 주지 마세요. 폰에서 <b>QR</b>을 띄우면 손님은 카메라로 찍기만 하면 돼요.</p>
+    <p class="meta">릴스 REEL 11 · 내용 확인 2026년 12월 · 읽는 데 2분</p>
+  </div>
+</header>
+<main class="wrap">
+<section class="card easy">
+  <h2>🧺 쉽게 말하면</h2>
+  <p style="margin:0">와이파이 QR은 <b>'비밀번호가 적힌 쪽지'를 그림으로 바꾼 것</b>이에요. 손님은 카메라로 쪽지를 읽기만 하면 돼요.</p><p style="margin:8px 0 0">그래서 QR 사진을 단톡방에 올리면, 비밀번호 쪽지를 복사해서 뿌리는 것과 같아요. 화면으로 잠깐 보여 주고 끄면, 쪽지를 보여 주고 다시 주머니에 넣는 셈이에요.</p>
+</section>
+<section><h2><span class="n">01</span>내 폰에서 QR 띄우기</h2><div class="card"><div class="dev"><h3>📱 갤럭시</h3><ol class="steps"><li><span class="pill">설정</span> → <span class="pill">연결</span> → <span class="pill">Wi‑Fi</span></li><li>지금 연결된 와이파이 이름(네트워크) 옆 <b>톱니</b> → <b>QR 코드</b></li><li>기종에 따라 화면 잠금을 한 번 더 확인해요.</li></ol></div><div class="dev"><h3>🍎 아이폰 (iOS 18 이상)</h3><ol class="steps"><li><span class="pill">암호</span> 앱 → <span class="pill">Wi‑Fi</span> → 연결된 네트워크</li><li><b>'네트워크 QR 코드 보기'</b></li></ol></div><div class="dev"><h3>🤖 구글 픽셀·다른 안드로이드</h3><ol class="steps"><li><span class="pill">설정</span> → <span class="pill">네트워크 및 인터넷</span> → <span class="pill">인터넷</span></li><li>네트워크 옆 설정 → <b>공유</b></li></ol></div><p style="margin:10px 0 0;color:var(--sub);font-size:16px">메뉴 이름은 앱 버전에 따라 조금 다를 수 있어요.</p></div><figure><img src="card2.jpg" width="720" height="900" loading="lazy" alt="① 갤럭시 톱니 → QR: 설정, 연결, Wi-Fi, 톱니, QR 코드. 기종에 따라 화면 잠금을 한 번 더 확인해요."><figcaption>영상 속 카드 ① 갤럭시</figcaption></figure><figure><img src="card3.jpg" width="720" height="900" loading="lazy" alt="② 아이폰 암호 앱: 아이폰 iOS 18 이상, 암호 앱, Wi-Fi, 네트워크 QR 코드 보기. 아이폰끼리는 근처에서 암호 공유 버튼도 떠요."><figcaption>영상 속 카드 ② 아이폰</figcaption></figure></section>
+<section><h2><span class="n">02</span>손님은 카메라로 끝</h2><div class="card"><ol class="steps"><li>카메라로 QR을 비추고, <b>뜨는 링크만</b> 누르면 연결돼요.</li><li>아이폰끼리는 근처에서 <b>'암호 공유'</b> 버튼도 떠요. 연락처에 서로 저장돼 있어야 해요.</li></ol></div><figure><img src="card4.jpg" width="720" height="900" loading="lazy" alt="손님은 카메라로 끝: 카메라로 QR을 비추고 뜨는 링크만 누르면 연결돼요. 픽셀·다른 안드로이드: 인터넷, 네트워크 설정, 공유."><figcaption>영상 속 카드 ③ 손님</figcaption></figure></section>
+<section class="card warn"><h2>⚠️ QR 사진은 보내지 않기</h2><ol class="steps"><li>QR 안에 <b>비밀번호가 들어 있어요</b>.</li><li>QR 사진을 단톡방에 올리면 <b>비밀번호도 같이 퍼져요</b>.</li><li>비밀번호를 바꾸면 <b>QR도 새로</b> 띄우세요.</li></ol><figure><img src="card5.jpg" width="720" height="900" loading="lazy" alt="QR 사진은 보내지 않기: QR 안에 비밀번호가 들어 있어요. 단톡방에 올리면 비번도 퍼져요. 비번 바꾸면 QR도 새로. 화면으로만 보여 주세요."><figcaption>영상 속 카드 ④ 조심할 것</figcaption></figure></section>
+<section class="card tip"><h2 style="font-size:20px">💡 제 기준</h2><p style="margin:0">'화면으로만 보여 주기'예요. 사진으로 보내는 순간 비밀번호를 보내는 거랑 같아요.</p></section>
+<section>
+  <div class="card share">
+    <p><b>📤 가족 단톡방에 이 한 줄만 보내 주세요</b></p>
+    <div class="quote">"와이파이는 QR을 화면으로만 보여 주고, 사진으로는 보내지 마."</div>
+    <div class="btns"><button class="b1" id="copy">한 줄 복사</button><button class="b2" id="share">이 페이지 공유</button></div>
+    <div class="toast" id="toast" aria-live="polite"></div>
+  </div>
+</section>
+<section><h2>자주 막히는 곳</h2><div class="card"><details><summary>아이폰에 '암호' 앱이 안 보여요.</summary><p>암호 앱은 iOS 18부터 있어요. 설정에서 소프트웨어 업데이트를 확인해 보세요.</p></details><details><summary>손님이 QR을 찍었는데 연결이 안 돼요.</summary><p>카메라에 뜨는 링크(알림)를 눌러야 연결돼요. 사진만 찍으면 연결되지 않아요.</p></details><details><summary>비밀번호를 바꿨어요.</summary><p>예전 QR은 더 이상 맞지 않아요. 바꾼 뒤에 QR을 새로 띄워서 보여 주세요.</p></details><details><summary>가게 카운터에 QR을 붙여 두면요?</summary><p>QR에 비밀번호가 들어 있어서, 붙여 둔 QR을 찍은 사진도 비밀번호와 같아요. 손님용 와이파이를 따로 두는 게 안전해요.</p></details></div></section>
+<section><h2>출처</h2><ul class="src"><li>Samsung 지원</li><li>Apple 지원 '암호 앱·Wi‑Fi 암호 공유'</li><li>Google Android 도움말</li></ul><p class="src">2026년 12월에 확인했어요. 메뉴 이름은 앱 버전에 따라 조금 다를 수 있어요. 카드 그림은 순서를 보여 주는 그림이에요.</p></section>
+<footer>
+  <div class="sig">▍G.infomer · 개발자가 대신 정리한 IT 노트</div>
+  <p style="margin:6px 0">✍️ 통신장교 출신 10년차 보안·인프라·DevOps 엔지니어가 직접 확인한 것만 정리해요. 이 페이지는 조건 없이 누구나 볼 수 있어요. 주소를 그대로 보내도 돼요.</p>
+  <div class="links">
+    <a href="https://www.instagram.com/g.infomer/" rel="noopener">인스타 @g.infomer</a>
+    <a href="https://www.threads.com/@g.infomer" rel="noopener">쓰레드 @g.infomer</a>
+    <a href="https://www.youtube.com/channel/UCCuSk8EjhMb63q5nLPrQWGA" rel="noopener">유튜브 정보다식가</a>
+  </div>
+  <p style="margin:6px 0 0">🙋 궁금한 건 릴스 댓글로 남겨 주세요. 3일 안에 직접 해 보고 검증한 것만 콘텐츠로 답해요.</p>
+</footer>
+</main>
+<script>
+(function(){
+  [].slice.call(document.querySelectorAll('ul.check')).forEach(function(ul){
+    var boxes=[].slice.call(ul.querySelectorAll('input')), done=ul.parentNode.querySelector('.done'), mode=ul.getAttribute('data-mode');
+    boxes.forEach(function(b){b.addEventListener('change',function(){
+      var on = mode==='all' ? boxes.every(function(x){return x.checked}) : boxes.some(function(x){return x.checked});
+      done.style.display = on ? 'block' : 'none';});});
+  });
+  function toast(id,t){var el=document.getElementById(id); if(!el) return; el.textContent=t; setTimeout(function(){el.textContent='';},2500);}
+  function copy(text,id,ok){
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){toast(id,ok);},function(){toast(id,'복사가 안 되면 글을 길게 눌러 복사하세요.');});}
+    else toast(id,'글을 길게 눌러 복사하세요.');
+  }
+  var line="와이파이는 QR을 화면으로만 보여 주고, 사진으로는 보내지 마.";
+  document.getElementById('copy').addEventListener('click',function(){copy(line,'toast','복사했어요. 단톡방에 붙여넣으세요.');});
+  var cp=document.getElementById('copyp');
+  if(cp) cp.addEventListener('click',function(){copy(document.getElementById('prompt').innerText,'toastp','지시문을 복사했어요. AI 대화창에 붙여넣고 내 메일 두 줄로 바꾸세요.');});
+  document.getElementById('share').addEventListener('click',function(){
+    var url=location.href.split('#')[0];
+    if(navigator.share){navigator.share({title:document.title,text:"와이파이 비번, 불러 주지 말고 QR 보여 주세요",url:url}).catch(function(){});}
+    else copy(url,'toast','주소를 복사했어요.');
+  });
+})();
+</script>
+</body>
+</html>
