@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>잠금화면 인증번호, 남도 읽어요 | G.infomer 따라 하기</title>
+<meta name="description" content="아이폰·갤럭시 잠금화면에 인증번호·메시지 내용이 보이지 않게 숨기는 법과, 바꾼 뒤 확인하는 법.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="잠금화면 인증번호, 남도 읽어요">
+<meta property="og:description" content="아이폰·갤럭시 잠금화면에 인증번호·메시지 내용이 보이지 않게 숨기는 법과, 바꾼 뒤 확인하는 법.">
+<meta property="og:image" content="https://jasper8350.github.io/guide/13/og.jpg">
+<meta property="og:url" content="https://jasper8350.github.io/guide/13/">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--ink:#14182b;--sub:#4a5068;--line:#e3e1d6;--paper:#f7f6f0;--navy:#0f1630;--blue:#2f5bea;--yellow:#ffd84d;--red:#d64545;--green:#1f9d63}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:18px;line-height:1.7;word-break:keep-all;
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px}
+a{color:var(--blue)}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px 48px}
+.top{background:var(--navy);color:#fff}
+.top .wrap{padding-top:18px;padding-bottom:34px}
+.prompt{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;color:#c9cfe8;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.prompt b{color:var(--yellow);font-weight:600}
+.tag{border:1.5px solid var(--yellow);color:var(--yellow);border-radius:6px;padding:1px 8px;font-size:12px;letter-spacing:.06em}
+.kicker{margin:26px 0 6px;color:#c9cfe8;font-size:15px}
+h1{margin:0;font-size:34px;line-height:1.3;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--yellow)}
+.lead{margin:12px 0 0;color:#e7eaf6;font-size:17px}
+.meta{margin-top:14px;font-size:13px;color:#9aa3c7}
+section{margin-top:30px}
+h2{font-size:24px;line-height:1.35;margin:0 0 10px;letter-spacing:-.01em}
+h2 .n{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--blue);margin-right:6px}
+.hl{background:linear-gradient(transparent 58%,var(--yellow) 58%)}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;box-shadow:0 1px 0 rgba(20,24,43,.04)}
+.easy{background:#fffbe6;border-color:#f3e3a0}
+.easy h2{font-size:20px}
+.check{list-style:none;margin:0;padding:0}
+.check li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px dashed var(--line)}
+.check li:first-child{border-top:0}
+.check input{width:24px;height:24px;margin-top:4px;accent-color:var(--blue);flex:none}
+.check label{cursor:pointer}
+.check b{display:block;font-size:19px}
+.check span{color:var(--sub);font-size:16px}
+.done{display:none;margin-top:10px;padding:10px 14px;border-radius:10px;background:#e8f6ee;color:#14603d;font-weight:600;font-size:16px}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{counter-increment:s;position:relative;padding:6px 0 6px 44px;min-height:36px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:6px;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.pill{display:inline-block;background:#eef2ff;border:1px solid #d5ddff;border-radius:999px;padding:0 10px;font-size:15px;color:#2440b8;white-space:nowrap}
+figure{margin:14px 0 0}
+figure img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+figcaption{font-size:13px;color:var(--sub);margin-top:6px}
+.warn{border-left:4px solid var(--red)}
+.warn h2{color:var(--red)}
+.share{background:var(--navy);color:#fff;border:0}
+.share p{margin:0 0 10px}
+.quote{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 14px;font-size:18px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+button{font:inherit;font-size:16px;font-weight:700;border-radius:12px;border:0;padding:12px 16px;cursor:pointer}
+.b1{background:var(--yellow);color:var(--navy)}
+.b2{background:#fff;color:var(--navy)}
+.toast{font-size:14px;color:var(--yellow);min-height:20px;margin-top:6px}
+details{border-top:1px dashed var(--line);padding:10px 0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:6px 0 0;color:var(--sub);font-size:16px}
+.src{font-size:14px;color:var(--sub)}
+.src li{margin:2px 0}
+.call{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.call a{flex:1 1 140px;text-align:center;text-decoration:none;background:#fff;border:1.5px solid var(--ink);color:var(--ink);border-radius:12px;padding:10px 8px;font-weight:700}
+.call a small{display:block;font-weight:400;font-size:13px;color:var(--sub)}
+footer{margin-top:36px;padding-top:18px;border-top:2px solid var(--ink);font-size:14px;color:var(--sub)}
+footer .sig{font-weight:700;color:var(--ink);font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0}
+@media (max-width:420px){h1{font-size:29px}body{font-size:17px}}
+
+.code{background:#0f1630;color:#e7eaf6;border-radius:12px;padding:14px 16px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;line-height:1.7;white-space:pre-wrap;margin:0}
+.vs{display:grid;grid-template-columns:1fr;gap:10px}
+.bad{border-left:4px solid var(--red)}
+.good{border-left:4px solid var(--green)}
+.tip{background:#eef7f1;border-color:#cfe9da}
+.dev{margin-top:12px}
+.dev h3{font-size:18px;margin:0 0 4px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="prompt"><span>~/g.infomer $ <b>guide/13</b></span><span class="tag">PHONE</span></div>
+    <p class="kicker">잠금화면 알림 숨기기 따라 하기</p>
+    <h1>잠금화면 인증번호,<br><em>남도</em> 읽어요</h1>
+    <p class="lead">잠긴 폰이어도 알림 <b>미리보기</b>가 켜져 있으면 인증번호와 메시지 내용이 잠금화면에 그대로 보여요. 알림은 그대로 받고, <b>내용만 숨기면</b> 돼요.</p>
+    <p class="meta">릴스 REEL 13 · 내용 확인 2026년 12월 · 읽는 데 2분</p>
+  </div>
+</header>
+<main class="wrap">
+<section class="card easy">
+  <h2>🧺 쉽게 말하면</h2>
+  <p style="margin:0">잠금화면 미리보기는 <b>봉투 없이 꽂아 둔 엽서</b>예요. 지나가는 누구나 읽을 수 있어요.</p><p style="margin:8px 0 0">'내용 숨기기'는 엽서를 <b>봉투에 넣는 것</b>이에요. 편지가 온 건 알지만, 열어야(잠금을 풀어야) 읽혀요.</p>
+</section>
+<section class="card warn"><h2>🔒 왜 숨겨야 해요?</h2><ol class="steps"><li>잠긴 폰이어도 미리보기가 켜져 있으면 <b>인증번호 6자리</b>와 메시지 내용이 잠금화면에 떠요.</li><li>옆 사람도, 폰을 주운 사람도 <b>잠금을 풀지 않고</b> 읽을 수 있어요.</li></ol><figure><img src="card2.jpg" width="720" height="900" loading="lazy" alt="왜 위험해요: 잠긴 폰이어도 미리보기가 켜져 있으면 인증번호 6자리와 메시지 내용이 잠금화면에 떠요. 옆 사람도, 주운 사람도 잠금을 풀지 않고 읽을 수 있어요."><figcaption>영상 속 카드 ① 왜 위험해요</figcaption></figure></section>
+<section><h2><span class="n">01</span>🍎 아이폰</h2><div class="card"><ol class="steps"><li><b>설정</b> 앱을 열어요.</li><li><b>알림</b> → <b>미리보기 표시</b>를 눌러요.</li><li><b>'잠겨있지 않을 때'</b>를 골라요. 잠금을 푼 뒤에만 내용이 보여요.</li><li>아예 안 보이게 하려면 <b>'안 함'</b>을 골라요.</li></ol></div><figure><img src="card3.jpg" width="720" height="900" loading="lazy" alt="아이폰: 설정 → 알림 → 미리보기 표시 → &#x27;잠겨있지 않을 때&#x27; 고르기. 아예 안 보이게 하려면 &#x27;안 함&#x27;."><figcaption>영상 속 카드 ② 아이폰</figcaption></figure></section>
+<section><h2><span class="n">02</span>📱 갤럭시</h2><div class="card"><ol class="steps"><li><b>설정</b> 앱을 열어요.</li><li><b>알림</b> → <b>잠겨 있을 때 알림 내용 숨기기</b>를 눌러요(One UI 8).</li><li><b>'잠겼을 때 알림 내용 숨기기'</b>를 골라요.</li><li>예전 버전은 알림 → <b>잠금화면 알림</b> → <b>알림 내용 숨기기</b>예요.</li></ol></div><figure><img src="card4.jpg" width="720" height="900" loading="lazy" alt="갤럭시: 설정 → 알림 → 잠겨 있을 때 알림 내용 숨기기 → &#x27;잠겼을 때 알림 내용 숨기기&#x27;. 예전 버전은 잠금화면 알림 → 알림 내용 숨기기."><figcaption>영상 속 카드 ③ 갤럭시</figcaption></figure></section>
+<section><h2><span class="n">03</span>바꾼 뒤 확인</h2><div class="card"><p style="margin:0 0 4px;color:var(--sub);font-size:15px">화면을 잠그고 나에게 문자를 하나 보낸 뒤 체크해 보세요.</p><ul class="check" data-mode="all"><li><input type="checkbox" id="c3_0"><label for="c3_0"><b>잠금화면에 메시지 내용이 안 보인다</b><span>보낸 사람·내용 대신 알림이 왔다는 표시만 보이면 돼요.</span></label></li><li><input type="checkbox" id="c3_1"><label for="c3_1"><b>잠금을 풀면 내용이 보인다</b><span>알림 자체를 끈 게 아니라 내용만 숨긴 거예요.</span></label></li></ul><div class="done">끝났어요. 부모님 폰도 같이 바꿔 드리세요.</div></div><figure><img src="card5.jpg" width="720" height="900" loading="lazy" alt="바꾼 뒤 확인: 화면을 잠그고 나에게 문자를 보내 보세요. 잠금화면에 내용이 안 보이면 끝, 잠금을 풀면 내용이 보여요."><figcaption>영상 속 카드 ④ 확인</figcaption></figure></section>
+<section class="card tip"><h2 style="font-size:20px">💡 앱 하나만 숨기려면</h2><p style="margin:0">문자·카톡처럼 인증번호가 오는 앱만 따로 숨길 수도 있어요. 아이폰은 설정 → 알림 → 앱 이름 → 미리보기 표시, 갤럭시는 설정 → 알림 → 앱 알림 → 앱 이름 → 잠긴 상태에서 알림 내용 표시.</p></section>
+<section>
+  <div class="card share">
+    <p><b>📤 부모님에 이 한 줄만 보내 주세요</b></p>
+    <div class="quote">"잠금화면에 인증번호가 그대로 보이면 남도 읽을 수 있대요. 설정에서 내용만 숨기는 법이에요."</div>
+    <div class="btns"><button class="b1" id="copy">한 줄 복사</button><button class="b2" id="share">이 페이지 공유</button></div>
+    <div class="toast" id="toast" aria-live="polite"></div>
+  </div>
+</section>
+<section><h2>자주 막히는 곳</h2><div class="card"><details><summary>알림이 아예 안 오게 되나요?</summary><p>아니요. 알림은 그대로 오고, 잠금화면에서 내용만 가려져요. 잠금을 풀면 보여요.</p></details><details><summary>얼굴 인식(Face ID)을 쓰면요?</summary><p>아이폰은 '잠겨있지 않을 때'로 두면 내가 화면을 보고 잠금이 풀린 뒤에 내용이 보여요.</p></details><details><summary>메뉴 이름이 달라요</summary><p>운영체제 버전에 따라 이름이 조금 달라요. 설정 앱 맨 위 검색창에 '미리보기'나 '알림 내용'을 쳐 보세요.</p></details></div></section>
+<section><h2>출처</h2><ul class="src"><li>Apple 지원 'iPhone 잠금 화면에서 기능에 접근하기', 'iPhone에서 알림 설정 변경하기'</li><li>삼성전자서비스 '갤럭시 One UI 8, 변경된 알림 설정 및 사용 방법 안내'</li></ul><p class="src">2026년 12월에 확인했어요. 카드 그림은 이해를 돕는 그림이에요.</p></section>
+<footer>
+  <div class="sig">▍G.infomer · 개발자가 대신 정리한 IT 노트</div>
+  <p style="margin:6px 0">✍️ 통신장교 출신 10년차 보안·인프라·DevOps 엔지니어가 직접 확인한 것만 정리해요. 이 페이지는 조건 없이 누구나 볼 수 있어요. 주소를 그대로 보내도 돼요.</p>
+  <div class="links">
+    <a href="https://www.instagram.com/g.infomer/" rel="noopener">인스타 @g.infomer</a>
+    <a href="https://www.threads.com/@g.infomer" rel="noopener">쓰레드 @g.infomer</a>
+    <a href="https://www.youtube.com/channel/UCCuSk8EjhMb63q5nLPrQWGA" rel="noopener">유튜브 정보다식가</a>
+  </div>
+  <p style="margin:6px 0 0">🙋 궁금한 건 릴스 댓글로 남겨 주세요. 3일 안에 직접 해 보고 검증한 것만 콘텐츠로 답해요.</p>
+</footer>
+</main>
+<script>
+(function(){
+  [].slice.call(document.querySelectorAll('ul.check')).forEach(function(ul){
+    var boxes=[].slice.call(ul.querySelectorAll('input')), done=ul.parentNode.querySelector('.done'), mode=ul.getAttribute('data-mode');
+    boxes.forEach(function(b){b.addEventListener('change',function(){
+      var on = mode==='all' ? boxes.every(function(x){return x.checked}) : boxes.some(function(x){return x.checked});
+      done.style.display = on ? 'block' : 'none';});});
+  });
+  function toast(id,t){var el=document.getElementById(id); if(!el) return; el.textContent=t; setTimeout(function(){el.textContent='';},2500);}
+  function copy(text,id,ok){
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){toast(id,ok);},function(){toast(id,'복사가 안 되면 글을 길게 눌러 복사하세요.');});}
+    else toast(id,'글을 길게 눌러 복사하세요.');
+  }
+  var line="잠금화면에 인증번호가 그대로 보이면 남도 읽을 수 있대요. 설정에서 내용만 숨기는 법이에요.";
+  document.getElementById('copy').addEventListener('click',function(){copy(line,'toast','복사했어요. 단톡방에 붙여넣으세요.');});
+  var cp=document.getElementById('copyp');
+  if(cp) cp.addEventListener('click',function(){copy(document.getElementById('prompt').innerText,'toastp','지시문을 복사했어요. AI 대화창에 붙여넣고 내 메일 두 줄로 바꾸세요.');});
+  document.getElementById('share').addEventListener('click',function(){
+    var url=location.href.split('#')[0];
+    if(navigator.share){navigator.share({title:document.title,text:"잠금화면 인증번호, 남도 읽어요",url:url}).catch(function(){});}
+    else copy(url,'toast','주소를 복사했어요.');
+  });
+})();
+</script>
+</body>
+</html>
